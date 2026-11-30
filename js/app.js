@@ -433,6 +433,7 @@ async function loadIndex() {
     state.history = { ...state.history, error: error.message || 'Unknown error.' };
   }
   updateDayBar();
+  if (typeof onHistoryIndexUpdated === 'function') onHistoryIndexUpdated();
 }
 
 function isSavedDay(date) {
@@ -563,6 +564,12 @@ function render(payload, { fromDemoFile, missingReason, archiveDate = null }) {
   renderSection('ycombinator', sections.ycombinator, renderYcCard);
   renderSection('founders', sections.founders, renderFounderCard);
   renderLinkedIn(sections.linkedin, { fromDemoFile });
+
+  // Intelligence sections (Brief, Radar, Content Ideas) live in js/intel.js.
+  // Files without them (for example the 29 Nov archive) still render; see intel.js.
+  if (typeof renderIntelSections === 'function') {
+    renderIntelSections(payload, { fromDemoFile, archiveDate, missingReason });
+  }
 }
 
 /** When there is no data at all (first load failed). */
@@ -731,7 +738,7 @@ function sourcesList(sources, s) {
   const list = Array.isArray(sources) ? sources.filter((x) => x && typeof x === 'object') : [];
   if (!list.length) return unavailableText('No sources listed');
   return el('ul', { className: 'mini-list' }, list.map((src) => {
-    const typeLabels = { x_post: 'Post on X', news: 'News article' }; // friendlier names for source types
+    const typeLabels = { x_post: 'Post on X', news: 'News article', press_release: 'Press release', official: 'Official page', linkedin_post: 'Public LinkedIn post' }; // friendlier names for source types
     const typeText = typeLabels[src.type] || src.type;
     const hint = [typeText, formatDate(src.publishedAt, { exampleDate: s.isDemo })].filter(hasText).join(' · ');
     return el('li', {},
@@ -864,7 +871,9 @@ function renderFounderCard(item, index, s) {
     field('Supporting sources', sourcesList(item.sources, s)),
     el('p', { className: 'state-text' },
       hasText(item.availabilityNote) ? item.availabilityNote
-        : 'Availability and willingness to attend have not been confirmed.'));
+        : 'Availability and willingness to attend have not been confirmed.'),
+    // "Add to outreach shortlist" (js/intel.js). Saved only in this browser.
+    typeof shortlistButtonForGuest === 'function' ? shortlistButtonForGuest(item, s) : null);
 }
 
 /* ----- Section 4: LinkedIn tracker ----- */
@@ -894,20 +903,29 @@ function renderTracker(t, index) {
     el('div', { className: 'tracker-head' },
       el('div', {},
         el('p', { className: 'card-rank' }, isCompanyUrl(t.raw.profileUrl) || t.raw.kind === 'company' ? 'COMPANY PAGE' : 'PERSONAL PROFILE'),
-        el('h3', { id: headingId }, trackerLabel(t))),
+        el('h3', { id: headingId }, trackerLabel(t)),
+        // One short status line for a live tracker (e.g. how recent the latest post is).
+        t.status === 'live' && hasText(t.statusReason) ? el('p', { className: 'hint card-sub' }, t.statusReason) : null),
       el('div', { className: 'section-status' },
         statusBadge(t.status),
         el('span', {}, 'Last successful update: ', dateOrUnavailable(t.lastSuccessfulUpdate, { exampleDate: t.isDemo }, 'Never')),
         el('span', {}, 'Last attempt: ', dateOrUnavailable(t.lastAttemptAt, { exampleDate: t.isDemo }, 'None yet')))),
     trackerPanel(t),
-    sectionMessage(t),
-    t.items.length ? postList(t) : null);
+    // No empty "Awaiting first update" box for a tracker that has no posts yet;
+    // its status badge above already says so. Other notices still show.
+    (t.status === 'awaiting_first_update' && t.items.length === 0) ? null : sectionMessage(t),
+    t.items.length ? postList(t) : null,
+    // Analytics for this tracker only (js/linkedin.js): Buffer data or hand-made summary files.
+    // Not shown when every post is old-style hand-copied text.
+    t.items.length && typeof liInsightsPanel === 'function' && t.items.some((i) => !hasText(i.text))
+      ? liInsightsPanel(t, `${trackerLabel(t)} (${t.raw.kind === 'company' || isCompanyUrl(t.raw.profileUrl) ? 'company page' : 'personal profile'})`) : null);
 }
 
 /** The posts of one tracker, in a single readable column. */
 function postList(t) {
+  const stats = typeof liPostStats === 'function' && t.raw && t.raw.accessMode ? liPostStats(t) : null;
   return el('div', { className: 'card-grid post-list' },
-    t.items.map((item, i) => wrapCard(renderLinkedInCard(item, i, t), t)));
+    t.items.map((item, i) => wrapCard(renderLinkedInCard(item, i, t, stats), t)));
 }
 
 /** Profile/page box + new-posts counter. Works for a tracker or an old-style section. */
@@ -945,6 +963,7 @@ function trackerPanel(t) {
 function accessModeLabel(mode) {
   if (mode === 'manual') return 'manually maintained data file';
   if (mode === 'official_api') return 'LinkedIn Community Management API (official, read on the server)';
+  if (mode === 'buffer') return 'Buffer (read-only)';
   return hasText(mode) ? String(mode) : 'unknown';
 }
 
@@ -970,28 +989,7 @@ function countNewPosts(s) {
   return { count, explanation };
 }
 
-function renderLinkedInCard(item, index, s) {
-  const m = item.metrics && typeof item.metrics === 'object' ? item.metrics : {};
-  const metricDefs = [['Reactions', m.reactionCount], ['Comments', m.commentCount], ['Reposts', m.repostCount]];
-  // The card shows the post's own words ("text"), with its line breaks kept (CSS pre-wrap).
-  // "summary" is never shown in place of the post, and text is never made up from it.
-  return el('article', { className: 'card' },
-    el('div', { className: 'card-head' },
-      el('p', { className: 'card-rank' }, `POST ${index + 1}`),
-      el('span', { className: 'card-date' }, dateOrUnavailable(item.publishedAt, { exampleDate: s.isDemo }))),
-    hasText(item.text) ? el('p', { className: 'card-text post-text' }, item.text) : unavailableText('Post text unavailable'),
-    field(s.raw.accessMode === 'official_api'
-      ? 'Engagement (not requested from the LinkedIn API)'
-      : 'Engagement (only if visible to the person who recorded it)',
-      el('div', { className: 'metrics' }, metricDefs.map(([label, value]) => {
-        const shown = formatMetric(value);
-        return el('div', { className: 'metric' },
-          el('span', { className: 'metric-label' }, label),
-          shown ? el('span', { className: 'metric-value' }, shown) : unavailableText());
-      }))),
-    el('div', { className: 'card-actions' },
-      safeUrl(item.url) ? externalLink(item.url, 'Open post on LinkedIn ↗', 'link-btn') : field('Link', unavailableText())));
-}
+// renderLinkedInCard and the LinkedIn insights panel live in js/linkedin.js.
 
 /* ---------- 7. Loading indicators, notices and announcements ---------- */
 
@@ -1012,6 +1010,7 @@ function setLoading(isLoading, { showSkeletons = false } = {}) {
       const status = document.querySelector(`[data-status-for="${key}"]`);
       status.replaceChildren(el('span', { className: 'badge tone-neutral' }, 'Loading…'));
     }
+    if (typeof intelSkeletons === 'function') intelSkeletons();
   }
 }
 
@@ -1136,6 +1135,7 @@ function init() {
     } else {
       showView({ kind: 'latest' }, { history: 'replace' });
     }
+    if (typeof onModeChanged === 'function') onModeChanged();
   });
 
   // Day picker controls.
@@ -1177,6 +1177,9 @@ function init() {
     }, { rootMargin: '-40% 0px -55% 0px' });
     document.querySelectorAll('.dash-section').forEach((section) => observer.observe(section));
   }
+
+  // Intelligence features (js/intel.js): outreach tracker, history, radar filters.
+  if (typeof initIntel === 'function') initIntel();
 
   // First load: the list of saved days, and either Latest or the day in the address bar.
   loadIndex();

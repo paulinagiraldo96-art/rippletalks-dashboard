@@ -1,0 +1,2305 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-30T14:50:00Z",
+  "updatedBy": "grok-bot-manual",
+  "dataMode": "live",
+  "notes": "First live fill, done by Grok Bot on request on 29 Nov 2026. This was a one-off manual research run, not the daily routine (which is not set up yet). X posts were read through Grok Bot's authorised X access (not the paid X API). Founder research used public web sources. Nothing was invented. Fields that could not be verified are null. On 29 Nov 2026 after the fill, the Rocket topic summary was edited to include TechCrunch's report that Rocket disputes the revenue figures and attributes the cancelled round to the co-founder's medical emergency. Post IDs, dates and other items were not changed. Later on 29 Nov 2026, on request, the LinkedIn tracker target was changed from Ricardo Garcia-Amaya's personal profile to the RippleTalks Company Page (https://www.linkedin.com/company/rippletalks-inc/posts/?feedView=all). No posts were added. Other sections were not changed. On 29 Nov 2026 at about 5:50 PM COT, five LinkedIn posts (text, links and screenshots) that were provided were added to sections.linkedin only. The links are to Ricardo Garcia-Amaya’s personal-profile posts. The tracked page is still the RippleTalks Company Page. generatedAt and the other sections were not changed. The 29 Nov history file was not rewritten. On 29 Nov 2026 the LinkedIn section was split into two trackers (Ricardo Garcia-Amaya’s personal profile and the RippleTalks Company Page). The five pasted posts were moved under Ricardo and are shown as the actual post text, not a paraphrase. Company Page posts were not recorded. generatedAt and the other sections were not changed. History was not rewritten. Ricardo’s tracker headline and location were taken from a screenshot of his profile provided on 29 Nov 2026. PREVIEW (30 Nov 2026): schemaVersion 2 adds sections.brief, sections.radar and sections.contentIdeas, researched by Grok Bot on 30 Nov 2026 from public X news and posts (authorised X access) and public web pages. Every item links its sources. The four existing sections were not re-collected; they still carry their 29 Nov 2026 data and dates. generatedAt was set to the time of this preview fill. PREVIEW (30 Nov 2026, 2026-11-30T17:11:36Z): sections.linkedin now comes from Buffer (read-only). Each card shows a short summary written by Grok Bot, the date, a LinkedIn link and Buffer metrics; full post text is no longer stored in this file. PREVIEW (2026-11-30T17:48:07Z): LinkedIn analytics added (category, topics, key takeaway, repurposing idea, video embed link, repost counts where Buffer has them, posting-day list for cadence, labelled hypotheses). Still no post text or media URLs.",
+  "sections": {
+    "trending": {
+      "status": "live",
+      "statusReason": "Five topics from posts by tech founders and operators on X, collected on 29 Nov 2026. Two topics include some posts from 28 Nov, as noted in their summaries.",
+      "lastSuccessfulUpdate": "2026-11-29T20:58:27Z",
+      "lastAttemptAt": "2026-11-29T20:58:27Z",
+      "source": {
+        "name": "Public posts on X",
+        "method": "Collected by Grok Bot using its authorised X access (not the paid X API), one-off manual run",
+        "url": "https://x.com"
+      },
+      "items": [
+        {
+          "id": "x-2127123010494865813",
+          "headline": "Long-running AI agents: big opportunity, still hard to run in production",
+          "summary": "a16z's Martin Casado posted (28 Nov) that agents are still not ready for generalized, long-running tasks, listing problems such as context rot, forgetfulness, unreliable scheduled tasks, flaky third-party integrations, reward hacking and manual upgrades. Box CEO Aaron Levie quoted it today, arguing that agent platforms will emerge for almost every domain of work, but that each use case needs integrations, evals, human-in-the-loop decisions and change management, creating a lot of forward-deployed engineering work. Y Combinator also published (28 Nov) a Full Stack episode on YC Labs' persistent agent harness, QM.",
+          "founders": [
+            {
+              "name": "Aaron Levie",
+              "xHandle": "@levie",
+              "xProfileUrl": "https://x.com/levie",
+              "verificationNote": "X bio reads 'ceo @box'. The bio names him as CEO of Box; it does not use the word founder."
+            }
+          ],
+          "whyRelevant": "Moving agents from demos to dependable, long-running work is where much of today's applied-AI startup opportunity sits: vertical agent platforms, evaluation tooling, integrations and implementation services.",
+          "sources": [
+            {
+              "label": "Aaron Levie (@levie) on X",
+              "url": "https://x.com/levie/status/2127123010494865813",
+              "type": "x_post",
+              "publishedAt": "2026-11-29T19:30:20Z"
+            },
+            {
+              "label": "Martin Casado (@martin_casado) on X, the post Levie quoted (28 Nov)",
+              "url": "https://x.com/martin_casado/status/2126750247309426780",
+              "type": "x_post",
+              "publishedAt": "2026-11-28T18:49:06Z"
+            },
+            {
+              "label": "Y Combinator (@ycombinator) on X: Full Stack episode on persistent agents (28 Nov)",
+              "url": "https://x.com/ycombinator/status/2126719032439292126",
+              "type": "x_post",
+              "publishedAt": "2026-11-28T16:45:04Z"
+            }
+          ],
+          "publishedAt": "2026-11-29T19:30:20Z"
+        },
+        {
+          "id": "x-2127109161745895732",
+          "headline": "\"Speedrunning enshittification\": founders debate competition and trust among AI platforms",
+          "summary": "Epic Games founder and CEO Tim Sweeney posted that AI companies are speedrunning enshittification and anticompetitive behaviour, but argued that AI is an intensely competitive market with several independent players, so developers should stay vigilant and vocal and switch providers quickly. He cited 'the Anthropic nerfing and Google account ban hell' as test cases. Sunny Madra quoted it, saying that a vibrant, competitive open-source ecosystem keeps everything in balance, and Elon Musk quoted the post with 'Fair points'. Separately, Ruby on Rails creator DHH asked whether Opus 5.5 had been nerfed after seeing unusual mistakes.",
+          "founders": [
+            {
+              "name": "Tim Sweeney",
+              "xHandle": "@TimSweeneyEpic",
+              "xProfileUrl": "https://x.com/TimSweeneyEpic",
+              "verificationNote": "X bio reads 'Epic Games founder and CEO.'"
+            },
+            {
+              "name": "Sunny Madra",
+              "xHandle": "@sundeep",
+              "xProfileUrl": "https://x.com/sundeep",
+              "verificationNote": "X bio says he co-founded Definitive (acquired by Groq), Autonomic (acquired by Ford) and Xtreme Labs (acquired by Pivotal/VMware). His current role per the bio is VP at Nvidia."
+            }
+          ],
+          "whyRelevant": "Startups building on third-party AI models depend on stable quality, fair access and the ability to switch providers. Pricing, model changes and account policies are now strategic risks for founders.",
+          "sources": [
+            {
+              "label": "Tim Sweeney (@TimSweeneyEpic) on X",
+              "url": "https://x.com/TimSweeneyEpic/status/2127109161745895732",
+              "type": "x_post",
+              "publishedAt": "2026-11-29T18:35:18Z"
+            },
+            {
+              "label": "Sunny Madra (@sundeep) quoting Sweeney on X",
+              "url": "https://x.com/sundeep/status/2127111490205573415",
+              "type": "x_post",
+              "publishedAt": "2026-11-29T18:44:33Z"
+            },
+            {
+              "label": "Elon Musk (@elonmusk) quoting Sweeney on X",
+              "url": "https://x.com/elonmusk/status/2127117166172377465",
+              "type": "x_post",
+              "publishedAt": "2026-11-29T19:07:06Z"
+            },
+            {
+              "label": "DHH (@dhh) on X: was Opus 5.5 nerfed?",
+              "url": "https://x.com/dhh/status/2127133986421981644",
+              "type": "x_post",
+              "publishedAt": "2026-11-29T20:13:57Z"
+            }
+          ],
+          "publishedAt": "2026-11-29T18:35:18Z"
+        },
+        {
+          "id": "x-2127105354647642279",
+          "headline": "AI and the shape of companies: fewer pure managers, and who gets control",
+          "summary": "Boom Supersonic founder and CEO Blake Scholl posted that 'middle managers are cooked' and that great companies will no longer have pure managers or executives, quoting a post that said 'Looks like Pilots are safe according to Grok.' Hiten Shah warned that the same AI that could give people more control over their lives could also enable 'the most controlling employers in history', adding that it is still early enough to choose which kinds of companies get built. He was quoting a new essay by Li Jin, previously a co-founder of the venture firm Variant, on how much the world itself must change for new technology visions to materialise.",
+          "founders": [
+            {
+              "name": "Blake Scholl",
+              "xHandle": "@bscholl",
+              "xProfileUrl": "https://x.com/bscholl",
+              "verificationNote": "X bio reads 'Founder/CEO @boomsupersonic'."
+            },
+            {
+              "name": "Hiten Shah",
+              "xHandle": "@hnshah",
+              "xProfileUrl": "https://x.com/hnshah",
+              "verificationNote": "X bio reads 'Founder & CEO building SaaS for 20+ years. Built Crazy Egg (2005), KISSmetrics (2008), Nira (2020).'"
+            },
+            {
+              "name": "Li Jin",
+              "xHandle": "@ljin18",
+              "xProfileUrl": "https://x.com/ljin18",
+              "verificationNote": "X bio reads 'prev: cofounder @VariantFund' (a past co-founder of a venture firm)."
+            }
+          ],
+          "whyRelevant": "How AI changes team structure, management layers and employee autonomy affects how startups hire, organise and compete, and what kinds of companies founders choose to build.",
+          "sources": [
+            {
+              "label": "Blake Scholl (@bscholl) on X",
+              "url": "https://x.com/bscholl/status/2127105354647642279",
+              "type": "x_post",
+              "publishedAt": "2026-11-29T18:20:10Z"
+            },
+            {
+              "label": "Hiten Shah (@hnshah) on X",
+              "url": "https://x.com/hnshah/status/2127114621102461229",
+              "type": "x_post",
+              "publishedAt": "2026-11-29T18:57:00Z"
+            },
+            {
+              "label": "Li Jin (@ljin18) on X: essay announcement",
+              "url": "https://x.com/ljin18/status/2127065554968039834",
+              "type": "x_post",
+              "publishedAt": "2026-11-29T15:42:01Z"
+            }
+          ],
+          "publishedAt": "2026-11-29T18:20:10Z"
+        },
+        {
+          "id": "x-2126746126858739860",
+          "headline": "Data centers in orbit? Founders push back on Yann LeCun's skepticism about space compute",
+          "summary": "Starcloud co-founder and CEO Philip Johnston posted a point-by-point rebuttal of Yann LeCun's case against orbital data centers, arguing that LeCun used the International Space Station as an unrealistic benchmark and overestimated radiator mass, solar-panel area, spacecraft mass and launch costs. Elon Musk replied criticising LeCun. These posts are from 28 Nov (previous day). Today, Musk posted that SpaceX's Colossus 2 is being connected to the TVA grid at half a megavolt to add almost a gigawatt of power, a reminder of how much energy AI compute now needs.",
+          "founders": [
+            {
+              "name": "Philip Johnston",
+              "xHandle": "@PhilipJohnston",
+              "xProfileUrl": "https://x.com/PhilipJohnston",
+              "verificationNote": "X bio reads 'Co-Founder & CEO of @Starcloud_ | Co-Founder & CEO of @FermiExplorer'."
+            }
+          ],
+          "whyRelevant": "Energy, not only chips, is becoming a bottleneck for AI. Startups are exploring new answers, from orbital compute to on-site power, and investors are debating whether the economics work.",
+          "sources": [
+            {
+              "label": "Philip Johnston (@PhilipJohnston) on X: rebuttal to LeCun (28 Nov)",
+              "url": "https://x.com/PhilipJohnston/status/2126746126858739860",
+              "type": "x_post",
+              "publishedAt": "2026-11-28T18:32:44Z"
+            },
+            {
+              "label": "Elon Musk (@elonmusk) reply on X (28 Nov)",
+              "url": "https://x.com/elonmusk/status/2126786762378977454",
+              "type": "x_post",
+              "publishedAt": "2026-11-28T21:14:12Z"
+            },
+            {
+              "label": "Elon Musk (@elonmusk) on X: Colossus 2 power connection (29 Nov)",
+              "url": "https://x.com/elonmusk/status/2127108500866126131",
+              "type": "x_post",
+              "publishedAt": "2026-11-29T18:32:41Z"
+            }
+          ],
+          "publishedAt": "2026-11-28T18:32:44Z"
+        },
+        {
+          "id": "x-2126951540309307528",
+          "headline": "Rocket's shutdown puts founder honesty and investor due diligence in the spotlight",
+          "summary": "Rocket (formerly DhiWise), an Indian AI 'vibe coding' app builder, told users it is shutting down by 31 December. Moneycontrol's Chandra R. Srikanth posted that a proposed $40-50 million raise at about a $500 million valuation collapsed after EY's financial due diligence reportedly found annual recurring revenue in the single-digit millions, versus the roughly $60 million presented to investors. TechCrunch reported that Rocket, backed by Accel and Salesforce Ventures, disputes that revenue account. Rocket says there was no mismatch, that diligence was incomplete, and that investors cancelled the round after co-founder and CEO Vishal Virani had a serious medical emergency in late September, leaving the company with only a couple of months of runway. Nischal Shetty, founder of WazirX and Shardeum, quoted the Moneycontrol post, called for supporting Indian startups, and urged entrepreneurs to be honest with VCs. Angel investor Sanket Shah wrote that, if the reported discrepancies are true, it is unacceptable.",
+          "founders": [
+            {
+              "name": "Nischal Shetty",
+              "xHandle": "@NischalShetty",
+              "xProfileUrl": "https://x.com/NischalShetty",
+              "verificationNote": "X bio reads 'Founder @WazirXIndia @Shardeum'."
+            }
+          ],
+          "whyRelevant": "A live case of how reported metrics, investor due diligence and founder circumstances can decide whether a funding round closes, even in a hot sector like AI coding tools. Rocket and Moneycontrol give different accounts, so both are linked.",
+          "sources": [
+            {
+              "label": "Chandra R. Srikanth (@chandrarsrikant, Moneycontrol) on X",
+              "url": "https://x.com/chandrarsrikant/status/2126951540309307528",
+              "type": "x_post",
+              "publishedAt": "2026-11-29T08:08:58Z"
+            },
+            {
+              "label": "Moneycontrol: Rocket informs users it is shutting down",
+              "url": "https://www.moneycontrol.com/news/business/startup/ai-vibe-coding-startup-rocket-new-informs-users-it-is-shutting-down-by-end-of-year-14091142.html",
+              "type": "news",
+              "publishedAt": null
+            },
+            {
+              "label": "TechCrunch (@TechCrunch) on X",
+              "url": "https://x.com/TechCrunch/status/2127064813691904240",
+              "type": "x_post",
+              "publishedAt": "2026-11-29T15:39:05Z"
+            },
+            {
+              "label": "TechCrunch: Rocket, an Indian rival to Lovable and Replit, is shutting down",
+              "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+              "type": "news",
+              "publishedAt": "2026-11-29"
+            },
+            {
+              "label": "Nischal Shetty (@NischalShetty) on X",
+              "url": "https://x.com/NischalShetty/status/2126967376629674328",
+              "type": "x_post",
+              "publishedAt": "2026-11-29T09:11:54Z"
+            },
+            {
+              "label": "Sanket Shah (@_sankyy) on X",
+              "url": "https://x.com/_sankyy/status/2126974194307227690",
+              "type": "x_post",
+              "publishedAt": "2026-11-29T09:38:59Z"
+            }
+          ],
+          "publishedAt": "2026-11-29T08:08:58Z"
+        }
+      ]
+    },
+    "ycombinator": {
+      "status": "live",
+      "statusReason": "The five most recent original posts from @ycombinator, read from X on 29 Nov 2026. Retweets are excluded, as are short thread follow-ups that only contained a link. Metrics are the public counts X returned at that moment.",
+      "lastSuccessfulUpdate": "2026-11-29T20:58:27Z",
+      "lastAttemptAt": "2026-11-29T20:58:27Z",
+      "source": {
+        "name": "Y Combinator on X (@ycombinator)",
+        "method": "Collected by Grok Bot using its authorised X access (not the paid X API), one-off manual run on 29 Nov 2026. The daily routine is not set up yet. Planned fallback: YC blog RSS (items labelled as blog posts).",
+        "url": "https://x.com/ycombinator",
+        "fallbackUrl": "https://www.ycombinator.com/blog/feed"
+      },
+      "items": [
+        {
+          "id": "x-2126719032439292126",
+          "sourceType": "x",
+          "text": "The way people work with AI agents is starting to change. Instead of an agent living on one person’s computer and handling one task at a time, teams can now give persistent agents access to shared tools, context, and workflows so they can operate more like coworkers inside the organization.\n\nOn Full Stack, Josh and Regan walk through how YC Labs thinks about this new kind of agent harness, using QM, the open-source system they built internally, as an example.\n\nThey show how agents can work across Slack and internal systems, why giving them goals and context matters as much as giving them tools, and how the role of the human starts to shift from doing every task directly to setting direction, reviewing work, and stepping in when something goes off track.\n\n00:00 — How YC Uses Agents at Work\n01:13 — What a Persistent Agent Harness Looks Like\n03:08 — Using Agents Inside Slack\n05:17 — Giving Agents Goals and Compute Budgets\n08:01 — What Teams Use Agents For\n09:47 — Where Agents Still Break Down\n12:01 — How the Engineer’s Job Is Changing",
+          "summary": "A new Full Stack episode: YC Labs' Josh and Regan show how teams can give persistent AI agents shared tools, context and workflows so they work more like coworkers, using QM, the open-source agent system YC built internally. The thread's follow-up post links the YouTube video 'We Built An AI Coworker At YC That You Can Use For Free'.",
+          "url": "https://x.com/ycombinator/status/2126719032439292126",
+          "publishedAt": "2026-11-28T16:45:04Z",
+          "metrics": {
+            "likeCount": 488,
+            "repostCount": 54,
+            "replyCount": 87,
+            "quoteCount": 14,
+            "bookmarkCount": 457,
+            "impressionCount": 54427
+          }
+        },
+        {
+          "id": "x-2126027889695228228",
+          "sourceType": "x",
+          "text": "happy thanksgiving fam",
+          "summary": "A short Thanksgiving greeting from Y Combinator.",
+          "url": "https://x.com/ycombinator/status/2126027889695228228",
+          "publishedAt": "2026-11-26T18:58:43Z",
+          "metrics": {
+            "likeCount": 1686,
+            "repostCount": 83,
+            "replyCount": 107,
+            "quoteCount": 6,
+            "bookmarkCount": 28,
+            "impressionCount": 53024
+          }
+        },
+        {
+          "id": "x-2125560146629914733",
+          "sourceType": "x",
+          "text": "Startup School is coming to the UK!\n\nHear directly from @paulg, @garrytan, and founders from @posthog, @Starcloud_, and @GoCardless.\n\nAnd join the best builders and hackers from across Europe for a day of talks and sessions with YC partners in London on February 6. https://t.co/HrzEa0po9y",
+          "summary": "Announces Startup School in London on 6 February with @paulg, @garrytan, sessions with YC partners, and founders from PostHog, Starcloud and GoCardless. A follow-up post in the thread links to the application page for Startup School Europe.",
+          "url": "https://x.com/ycombinator/status/2125560146629914733",
+          "publishedAt": "2026-11-25T12:00:04Z",
+          "metrics": {
+            "likeCount": 914,
+            "repostCount": 89,
+            "replyCount": 79,
+            "quoteCount": 23,
+            "bookmarkCount": 373,
+            "impressionCount": 98433
+          }
+        },
+        {
+          "id": "x-2125245555978928381",
+          "sourceType": "x",
+          "text": "On November 21, 2026, @boomsupersonic (W16) fired their prototype engine core for the first time. \n\nThey're developing a shared core for two products: Superpower, a natural-gas turbine for AI data centers, and Symphony, the engine intended for the Overture supersonic airliner. The turbine business could help fund Overture while giving Symphony years of real-world operating data before it ever flies.\n\nIn this episode of Hard Tech, Boom founder and CEO @bscholl shows @snowmaker around their new Superpower Superfactory in Colorado and explains how they’re building a jet engine from scratch.\n\nOn the factory floor, we explore in-house manufacturing, the challenge of making turbine blades survive extreme heat, and the custom software Boom uses to design and iterate on engine parts.\n\n00:00 — Boom’s New Engine Core\n01:37 — Why They Built Their Own Engine\n03:37 — How AI Could Fund Supersonic Flight\n06:27 — The Turbine Supply Bottleneck\n08:45 — Inside the Superpower Superfactory\n11:04 — Making Blades for Extreme Heat\n12:21 — Software, Speed, and Small Teams\n13:59 — First Fire and What’s Next",
+          "summary": "Hard Tech episode: Boom Supersonic (W16) fired its prototype engine core for the first time on 21 November. Founder and CEO Blake Scholl shows YC's @snowmaker around Superpower Superfactory in Colorado, where one core powers both a natural-gas turbine for AI data centers and the Symphony engine for the Overture airliner.",
+          "url": "https://x.com/ycombinator/status/2125245555978928381",
+          "publishedAt": "2026-11-24T15:10:00Z",
+          "metrics": {
+            "likeCount": 998,
+            "repostCount": 145,
+            "replyCount": 70,
+            "quoteCount": 38,
+            "bookmarkCount": 451,
+            "impressionCount": 215502
+          }
+        },
+        {
+          "id": "x-2124935359314477371",
+          "sourceType": "x",
+          "text": "Tennr (W23) is building a patient orchestration platform that helps healthcare providers move patients through complex referrals, procedures, therapies, and devices faster and with fewer denials.\n\nMuch of that process still runs on faxes, PDFs, and manual admin work, leaving patients waiting weeks or falling through the cracks entirely.\n\nTennr processed more than 10 million patients in the last year and now works across 430,000 referring providers. They now handle a double-digit percentage of complex procedures, therapies, and devices in the U.S.\n\nIn this fireside, co-founder and CEO @TreyHolterman sat down with YC’s @gustaf to talk about nearly giving up after 16 ideas, stepping away from coding to listen to customers, and walking away from three-quarters of the business to focus on referrals. He also covers reliable healthcare AI and selling to providers, from understanding incentives to earning trust and getting software live.\n\n00:00 — What Tennr Does\n04:11 — Finding the Referral Problem\n06:30 — Why Patients Fall Through the Cracks\n09:09 — How Tennr Got Started\n10:50 — 16 Ideas and Nearly Giving Up\n13:50 — What YC Changed\n15:29 — Learning to Talk to Customers\n17:55 — Finding Product-Market Fit\n24:24 — Building the Healthcare Network\n26:36 — Building AI for Healthcare\n30:07 — How to Sell Enterprise Healthcare Software\n35:02 — Going Live With Health Systems",
+          "summary": "Founder fireside with Tennr (W23) co-founder and CEO Trey Holterman: a patient orchestration platform that says it processed more than 10 million patients in the last year. Covers nearly giving up after 16 ideas, learning to talk to customers, and walking away from three-quarters of the business to focus on referrals.",
+          "url": "https://x.com/ycombinator/status/2124935359314477371",
+          "publishedAt": "2026-11-23T18:37:23Z",
+          "metrics": {
+            "likeCount": 87,
+            "repostCount": 11,
+            "replyCount": 20,
+            "quoteCount": 2,
+            "bookmarkCount": 37,
+            "impressionCount": 14228
+          }
+        }
+      ]
+    },
+    "founders": {
+      "status": "live",
+      "statusReason": "Research-based recommendations compiled on 29 Nov 2026 from public sources. Nobody listed has been contacted, and no availability is confirmed.",
+      "lastSuccessfulUpdate": "2026-11-29T20:58:27Z",
+      "lastAttemptAt": "2026-11-29T20:58:27Z",
+      "source": {
+        "name": "Public news, company websites and founder activity on X",
+        "method": "Researched by Grok Bot (web search and page fetches, plus X posts). Every claim links to a source.",
+        "url": null
+      },
+      "items": [
+        {
+          "id": "founder-philip-johnston",
+          "fullName": "Philip Johnston",
+          "role": "Co-Founder & CEO",
+          "company": "Starcloud",
+          "industry": "Space infrastructure / AI compute (orbital data centers)",
+          "recentNews": "Starcloud added a $250 million extension to its Series A in August 2026, valuing the company at $2.3 billion (TechCrunch). On The Peel podcast (20 Nov 2026), Johnston said Starcloud-2 launches in January, and described a tranched Series A that came together after 40 VCs had said no. Starcloud-1 put an NVIDIA H100 GPU into orbit in November 2025.",
+          "whyInteresting": "A second-time founder who went from founding to orbit in 21 months and is debating some of AI's biggest names in public. His story of persistence through dozens of investor rejections, and his clear explanations of the energy limits on AI, suit both founders and students.",
+          "suggestedTopic": "Energy is the new bottleneck: building data centers in space, and raising after 40 VCs said no",
+          "profileUrl": "https://www.starcloud.com",
+          "profileUrlType": "website",
+          "sources": [
+            {
+              "label": "TechCrunch: Starcloud raises $250 million for orbital data centers",
+              "url": "https://techcrunch.com/2026/08/21/starcloud-raises-200-million-for-orbital-data-centers-as-launch-options-dry-up/",
+              "publishedAt": "2026-08-21"
+            },
+            {
+              "label": "The Peel podcast: How Starcloud went $0 to $2.3B in 31 months",
+              "url": "https://www.thespl.it/p/how-starcloud-went-0-to-23b-in-31",
+              "publishedAt": "2026-11-20"
+            },
+            {
+              "label": "Harvard ALI Social Impact Review: Q&A with Philip Johnston",
+              "url": "https://www.sir.advancedleadership.harvard.edu/articles/data-centers-space-powering-ai-beyond-earths-limits",
+              "publishedAt": null
+            },
+            {
+              "label": "Starcloud official website (founders page)",
+              "url": "https://www.starcloud.com",
+              "publishedAt": null
+            },
+            {
+              "label": "Philip Johnston on X: rebuttal to Yann LeCun (28 Nov)",
+              "url": "https://x.com/PhilipJohnston/status/2126746126858739860",
+              "publishedAt": "2026-11-28T18:32:44Z"
+            }
+          ],
+          "priority": "high",
+          "priorityReason": "Recommendation only. A highly topical unicorn founder (AI plus space), already active in YC's founder community (YC's Startup School London announcement features Starcloud founders), and a strong match for RippleTalks' VC-backed audience.",
+          "availabilityNote": "Not contacted. RippleTalks has not invited this founder, and their availability and willingness to attend in February 2027 have not been confirmed."
+        },
+        {
+          "id": "founder-trey-holterman",
+          "fullName": "Trey Holterman",
+          "role": "Co-Founder & CEO",
+          "company": "Tennr",
+          "industry": "Healthcare AI (patient referrals and orchestration)",
+          "recentNews": "In a YC fireside published 23 Nov 2026, Holterman said Tennr processed more than 10 million patients in the last year and works with 430,000 referring providers. On 16 Nov 2026 Tennr announced a pilot with OpenAI to evaluate computer-using agents for prior authorization.",
+          "whyInteresting": "An emerging founder with a very honest journey: nearly two years and 16 ideas without revenue, stepping away from coding to sell, then walking away from about 75% of the business to focus. That journey is practical and inspiring for aspiring entrepreneurs and students, and it shows applied AI solving a real-world problem.",
+          "suggestedTopic": "16 ideas, then focus: finding product-market fit with AI in healthcare",
+          "profileUrl": "https://www.tennr.com",
+          "profileUrlType": "website",
+          "sources": [
+            {
+              "label": "Y Combinator on X: Tennr founder fireside",
+              "url": "https://x.com/ycombinator/status/2124935359314477371",
+              "publishedAt": "2026-11-23T18:37:23Z"
+            },
+            {
+              "label": "Tennr: partnership with OpenAI on computer-using agents",
+              "url": "https://www.tennr.com/resources/tennr-partners-with-openai-computer-using-agents",
+              "publishedAt": "2026-11-18"
+            },
+            {
+              "label": "Dealroom News: key points from the YC fireside",
+              "url": "https://dealroom.co/news/talk-IEJM55NIY0Y-tennrs-trey-holterman-on-closing-healthcares-referral-black-hole/",
+              "publishedAt": "2026-11-25"
+            }
+          ],
+          "priority": "high",
+          "priorityReason": "Recommendation only. A rising YC founder (W23) with a strong learning-focused story, likely more accessible than household-name founders, and currently featured by YC.",
+          "availabilityNote": "Not contacted. RippleTalks has not invited this founder, and their availability and willingness to attend in February 2027 have not been confirmed."
+        },
+        {
+          "id": "founder-blake-scholl",
+          "fullName": "Blake Scholl",
+          "role": "Founder & CEO",
+          "company": "Boom Supersonic",
+          "industry": "Aerospace and energy (supersonic aircraft and gas turbines)",
+          "recentNews": "On 21 Nov 2026 Boom fired its Sprint Core engine prototype for the first time. The core will be shared by Superpower, a 42 MW natural-gas turbine for AI data centers with deliveries targeted for mid-2027, and the Symphony engine for the Overture airliner. YC featured the milestone in a Hard Tech episode on 24 Nov.",
+          "whyInteresting": "An established hard-tech founder (YC W16) who took on engine-building after Rolls-Royce stepped back, and who found an AI-energy business that helps fund supersonic flight. He also posts openly about small teams and how AI changes management, which could make for a lively discussion.",
+          "suggestedTopic": "Small teams, hard tech: building a jet engine from scratch and funding it through AI power",
+          "profileUrl": "https://boomsupersonic.com",
+          "profileUrlType": "website",
+          "sources": [
+            {
+              "label": "AVweb: Boom Supersonic fires prototype engine core for first time",
+              "url": "https://avweb.com/aviation-news/boom-supersonic-fires-proptype-engine/",
+              "publishedAt": "2026-11-23"
+            },
+            {
+              "label": "Aerospace Global News: Boom fires up its engine core",
+              "url": "https://aerospaceglobalnews.com/news/boom-supersonic-symphony-engine-core-first-fire/",
+              "publishedAt": "2026-11-23"
+            },
+            {
+              "label": "Aviation Newsroom: Boom runs its engine core for the first time",
+              "url": "https://www.aviationnewsroom.com/news/boom-supersonic-runs-its-engine-core-for-the-first-time",
+              "publishedAt": "2026-11-22"
+            },
+            {
+              "label": "Y Combinator on X: Boom Hard Tech episode",
+              "url": "https://x.com/ycombinator/status/2125245555978928381",
+              "publishedAt": "2026-11-24T15:10:00Z"
+            }
+          ],
+          "priority": "medium",
+          "priorityReason": "Recommendation only. Very timely and inspiring, but a well-known founder of a large company in an intense engineering phase, so likely harder to secure than an emerging founder.",
+          "availabilityNote": "Not contacted. RippleTalks has not invited this founder, and their availability and willingness to attend in February 2027 have not been confirmed."
+        },
+        {
+          "id": "founder-freddy-vega",
+          "fullName": "Freddy Vega",
+          "role": "Co-Founder & CEO",
+          "company": "Platzi",
+          "industry": "Education technology (online tech school, Latin America)",
+          "recentNews": "On 20 Nov 2026 Vega recorded a live podcast with Nico Orellana in Santiago, Chile, on entrepreneurship and AI. Platzi describes itself as Latin America's largest online tech school, with more than 7 million students. Per Platzi, it was the first Latin American company selected by Y Combinator (2015), and Vega was named Forbes Colombia Entrepreneur of the Year in 2024.",
+          "whyInteresting": "A Latin American founder whose company Platzi became, per Platzi, the first Latin American company selected by Y Combinator, and now educates millions of people in technology and AI.",
+          "suggestedTopic": "Building a global tech company from Latin America in the age of AI",
+          "profileUrl": "https://platzi.com",
+          "profileUrlType": "website",
+          "sources": [
+            {
+              "label": "Platzi event page: Nico Orellana × Freddy Vega live podcast (20 Nov 2026)",
+              "url": "https://platzi.com/eventos/nico-orellana-freddy-vega-podcast-en-vivo/",
+              "publishedAt": "2026-11-20"
+            },
+            {
+              "label": "Platzi official website",
+              "url": "https://platzi.com",
+              "publishedAt": null
+            }
+          ],
+          "priority": "medium",
+          "priorityReason": "Recommendation only. Excellent fit for students and aspiring founders and offers a Latin American perspective. I found no source on Platzi's valuation, so the fit with RippleTalks' unicorn-founder audience is less certain.",
+          "availabilityNote": "Not contacted. RippleTalks has not invited this founder, and their availability and willingness to attend in February 2027 have not been confirmed."
+        },
+        {
+          "id": "founder-carl-pei",
+          "fullName": "Carl Pei",
+          "role": "Co-Founder & CEO",
+          "company": "Nothing",
+          "industry": "Consumer electronics and AI-native hardware",
+          "recentNews": "Nothing's first AI-native device, the Ear (note) recording earbuds and case, launches on 8 Dec 2026 (Bloomberg, 23 Nov). Pei said Nothing has generated more than $2 billion in revenue since its first product in 2022 and will focus more on the US in 2027 (9to5Google, 24 Nov). Nothing raised a $200 million Series C at a $1.3 billion valuation in September 2025 (TechCrunch).",
+          "whyInteresting": "He co-founded OnePlus and then started Nothing from scratch. He talks candidly about brand building, hardware economics and the coming AI hardware cycle, including in a long podcast with David Senra released today.",
+          "suggestedTopic": "Creating 'irrational love': building a hardware brand for the AI era",
+          "profileUrl": "https://nothing.tech",
+          "profileUrlType": "website",
+          "sources": [
+            {
+              "label": "Bloomberg: Nothing to launch Ear (note) with AI recording",
+              "url": "https://www.bloomberg.com/news/articles/2026-11-23/phone-maker-nothing-to-launch-ear-note-earbuds-and-case-with-ai-recording",
+              "publishedAt": "2026-11-23"
+            },
+            {
+              "label": "9to5Google: Nothing confirms smartphone launches and US focus for 2027",
+              "url": "https://9to5google.com/2026/11/24/nothing-smartphones-focus-2027/",
+              "publishedAt": "2026-11-24"
+            },
+            {
+              "label": "TechCrunch: Nothing closes $200M Series C",
+              "url": "https://techcrunch.com/2025/09/15/nothing-closes-200m-series-c-led-by-tiger-global-plans-ai-first-device-launch/",
+              "publishedAt": "2025-09-15"
+            },
+            {
+              "label": "Carl Pei on X: about the David Senra conversation",
+              "url": "https://x.com/getpeid/status/2127084464706896115",
+              "publishedAt": "2026-11-29T16:57:10Z"
+            }
+          ],
+          "priority": "low",
+          "priorityReason": "Recommendation only. A compelling unicorn founder story, but he is a high-profile founder in the middle of a product launch cycle, so likely the hardest of the five to secure. Worth approaching only if the higher-priority options do not work out.",
+          "availabilityNote": "Not contacted. RippleTalks has not invited this founder, and their availability and willingness to attend in February 2027 have not been confirmed."
+        }
+      ]
+    },
+    "linkedin": {
+      "status": "live",
+      "statusReason": "Both trackers read from Buffer (read-only).",
+      "lastSuccessfulUpdate": "2026-11-30T17:48:07Z",
+      "lastAttemptAt": "2026-11-30T17:48:07Z",
+      "source": {
+        "name": "Buffer (read-only, two trackers)",
+        "method": "Read through the Buffer connector. Cards show our own short summary and a link to the post on LinkedIn, not the full post text.",
+        "url": null
+      },
+      "trackers": [
+        {
+          "id": "ricardo-garcia-amaya",
+          "kind": "person",
+          "profileUrl": "https://www.linkedin.com/in/ricardogarciaamaya/",
+          "profileName": "Ricardo Garcia-Amaya",
+          "profileRole": "2X AI Tech Founder (YCS15) – Founder of RippleTalks: Where Unicorns & Top Founders Meet (15,000 YC & Top VC-Backed Founders) – Investor – NYU MBA – RicardoGarciaAmaya.com",
+          "profileLocation": "San Francisco, California, Estados Unidos",
+          "profileDetailsNote": "Headline and location as shown on a screenshot of the profile provided on 29 Nov 2026.",
+          "status": "live",
+          "statusReason": "Latest five posts from Buffer.",
+          "lastSuccessfulUpdate": "2026-11-30T17:48:07Z",
+          "lastAttemptAt": "2026-11-30T17:48:07Z",
+          "accessMode": "buffer",
+          "accessExplanation": "Source: Buffer (read-only), summaries written by Grok Bot.",
+          "source": {
+            "name": "Buffer (read-only)",
+            "method": "Read through the Buffer connector. Summaries written by Grok Bot.",
+            "url": "https://www.linkedin.com/in/ricardogarciaamaya/"
+          },
+          "previousSuccessfulPostIds": [
+            "urn:li:ugcPost:7532237319907725312",
+            "urn:li:activity:7532173552909799425",
+            "urn:li:ugcPost:7531500929523802112",
+            "urn:li:ugcPost:7531130448098328576",
+            "urn:li:ugcPost:7530303940538552320"
+          ],
+          "newPostsSinceLastSuccessfulUpdate": 0,
+          "items": [
+            {
+              "id": "urn:li:ugcPost:7532237319907725312",
+              "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7532237319907725312",
+              "publishedAt": "2026-11-28T00:21:59Z",
+              "summary": "The FCC's approval of SpaceX's Starmind plan for up to one million AI data-centre satellites, its build deadlines, and the pushback from Amazon, Viasat and astronomers.",
+              "category": "Founder & tech news",
+              "topics": [
+                "Space",
+                "AI infrastructure",
+                "Regulation"
+              ],
+              "keyTakeaway": "Space-based AI compute moved from idea to a licensed plan with hard deadlines.",
+              "repurpose": {
+                "format": "X post",
+                "idea": "A short thread on the Starmind deadlines (2033, 2038, 2040) and what happens if they are missed."
+              },
+              "mediaType": "video",
+              "embedUrl": "https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7532237319907725312?collapsed=1",
+              "metrics": {
+                "reactionCount": 5,
+                "commentCount": 0,
+                "repostCount": null,
+                "impressionCount": 343
+              },
+              "metricsUpdatedAt": "2026-11-29T19:39:44Z"
+            },
+            {
+              "id": "urn:li:activity:7532173552909799425",
+              "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7532173428343078912",
+              "publishedAt": "2026-11-27T20:08:06Z",
+              "summary": "Lessons from the first 500 investor rejections: why a startup needs a far bigger revenue path to be venture-backable, and how that bar has risen since.",
+              "category": "Founder lessons",
+              "topics": [
+                "Fundraising",
+                "Venture capital"
+              ],
+              "keyTakeaway": "Investors back the size of the revenue path; the bar is now about $500M–$1B by year 8.",
+              "repurpose": {
+                "format": "Newsletter",
+                "idea": "A newsletter piece on how the \"venture-backable\" revenue bar has risen, with the 500-rejections story as the opener."
+              },
+              "mediaType": "video",
+              "embedUrl": "https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7532173428343078912?collapsed=1",
+              "metrics": {
+                "reactionCount": 3,
+                "commentCount": 2,
+                "repostCount": null,
+                "impressionCount": 131
+              },
+              "metricsUpdatedAt": "2026-11-29T19:39:44Z"
+            },
+            {
+              "id": "urn:li:ugcPost:7531500929523802112",
+              "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7531500929523802112",
+              "publishedAt": "2026-11-25T23:35:50Z",
+              "summary": "Palo Alto Networks' agreed $4.5B all-stock purchase of Applied Compute, the enterprise AI startup 23-year-old Yash Patil co-founded after leaving OpenAI.",
+              "category": "Founder & tech news",
+              "topics": [
+                "M&A",
+                "Enterprise AI",
+                "Young founders"
+              ],
+              "keyTakeaway": "A focused enterprise-AI team reached a multi-billion-dollar exit in under 18 months.",
+              "repurpose": {
+                "format": "Short video",
+                "idea": "A 60-second explainer of the Applied Compute timeline, from OpenAI exit to the Palo Alto deal."
+              },
+              "mediaType": "video",
+              "embedUrl": "https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7531500929523802112?collapsed=1",
+              "metrics": {
+                "reactionCount": 5,
+                "commentCount": 0,
+                "repostCount": null,
+                "impressionCount": 1645
+              },
+              "metricsUpdatedAt": "2026-11-29T19:39:44Z"
+            },
+            {
+              "id": "urn:li:ugcPost:7531130448098328576",
+              "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7531130448098328576",
+              "publishedAt": "2026-11-24T23:03:40Z",
+              "summary": "Palmer Luckey's reveal of SLAB, the ocean seastead he has been designing since selling Oculus, and why he says it is not an AI data-centre project.",
+              "category": "Founder & tech news",
+              "topics": [
+                "Founder stories",
+                "Deep tech"
+              ],
+              "keyTakeaway": "SLAB is framed as a long-term industry project, not an AI data centre.",
+              "repurpose": {
+                "format": "X post",
+                "idea": "A short X post linking to the SLAB reveal, with the \"way cooler than that\" quote."
+              },
+              "mediaType": "video",
+              "embedUrl": "https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7531130448098328576?collapsed=1",
+              "metrics": {
+                "reactionCount": 6,
+                "commentCount": 1,
+                "repostCount": null,
+                "impressionCount": 437
+              },
+              "metricsUpdatedAt": "2026-11-29T19:39:44Z"
+            },
+            {
+              "id": "urn:li:ugcPost:7530303940538552320",
+              "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7530303940538552320",
+              "publishedAt": "2026-11-22T16:19:26Z",
+              "summary": "Ashton Kutcher's early Anthropic bet through Sound Ventures, now estimated at about $7B after Anthropic's IPO, with a clip of his RippleTalks comments on AI.",
+              "category": "Guest spotlight",
+              "topics": [
+                "Venture capital",
+                "AI",
+                "IPOs",
+                "RippleTalks guests"
+              ],
+              "keyTakeaway": "Early conviction in Anthropic became an estimated $7B stake for Sound Ventures.",
+              "repurpose": {
+                "format": "Newsletter",
+                "idea": "A \"from our stage\" newsletter segment pairing the Anthropic story with the RippleTalks quote on AI."
+              },
+              "mediaType": "video",
+              "embedUrl": "https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7530303940538552320?collapsed=1",
+              "metrics": {
+                "reactionCount": 12,
+                "commentCount": 0,
+                "repostCount": null,
+                "impressionCount": 1005
+              },
+              "metricsUpdatedAt": "2026-11-29T19:39:44Z"
+            }
+          ],
+          "cadence": {
+            "from": "2026-06-01",
+            "to": "2026-11-30",
+            "postDays": [
+              "2026-11-27",
+              "2026-11-27",
+              "2026-11-25",
+              "2026-11-24",
+              "2026-11-22",
+              "2026-11-21",
+              "2026-11-21",
+              "2026-11-16",
+              "2026-11-04",
+              "2026-10-26",
+              "2026-10-21",
+              "2026-09-28",
+              "2026-09-11",
+              "2026-09-08",
+              "2026-09-01",
+              "2026-08-12",
+              "2026-07-10",
+              "2026-07-07",
+              "2026-07-07",
+              "2026-06-30",
+              "2026-06-22",
+              "2026-06-17",
+              "2026-06-10",
+              "2026-06-04",
+              "2026-06-02"
+            ],
+            "note": "Publish dates of all sent posts Buffer has for this channel in this window (dates only)."
+          },
+          "insights": {
+            "hypotheses": [
+              "The personal lessons post had the highest interaction rate but the fewest impressions. Personal-experience posts may invite more replies than news posts. Five posts are too few to be sure.",
+              "The two posts with a well-known name or a big deal in the first line (Applied Compute, Ashton Kutcher) reached the most people. This may be chance.",
+              "The two newest posts are only a few days old, so their numbers may still grow."
+            ],
+            "recommendations": [
+              "End news-style posts with one direct question; the three news posts drew one comment between them.",
+              "Compare again in a week, once the newest posts have settled, before changing the mix.",
+              "Turn the best-ranked post into the repurposing format suggested on its card."
+            ]
+          }
+        },
+        {
+          "id": "rippletalks-company",
+          "kind": "company",
+          "profileUrl": "https://www.linkedin.com/company/rippletalks-inc/posts/?feedView=all",
+          "profileName": "RippleTalks",
+          "profileRole": "Company Page",
+          "status": "live",
+          "statusReason": "Latest five posts from Buffer. The most recent Page post is from 20 Oct 2026.",
+          "lastSuccessfulUpdate": "2026-11-30T17:48:07Z",
+          "lastAttemptAt": "2026-11-30T17:48:07Z",
+          "accessMode": "buffer",
+          "accessExplanation": "Source: Buffer (read-only), summaries written by Grok Bot.",
+          "source": {
+            "name": "Buffer (read-only)",
+            "method": "Read through the Buffer connector. Summaries written by Grok Bot.",
+            "url": "https://www.linkedin.com/company/rippletalks-inc/posts/?feedView=all"
+          },
+          "previousSuccessfulPostIds": [
+            "urn:li:ugcPost:7518382248060932098",
+            "urn:li:ugcPost:7501336257315401729",
+            "urn:li:share:7488161942646386689",
+            "urn:li:ugcPost:7473803052123045889",
+            "urn:li:ugcPost:7465827657914474496"
+          ],
+          "newPostsSinceLastSuccessfulUpdate": 0,
+          "items": [
+            {
+              "id": "urn:li:ugcPost:7518382248060932098",
+              "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7518382248060932098",
+              "publishedAt": "2026-10-20T18:46:52Z",
+              "summary": "A short note that good work is often found in the details.",
+              "category": "Short insight",
+              "topics": [
+                "Craft"
+              ],
+              "keyTakeaway": "Quality comes from attention to detail.",
+              "repurpose": {
+                "format": "Other",
+                "idea": "Pair the line with a behind-the-scenes photo from a RippleTalks event."
+              },
+              "mediaType": "none",
+              "embedUrl": null,
+              "metrics": {
+                "reactionCount": 3,
+                "commentCount": 0,
+                "repostCount": 0,
+                "impressionCount": 148
+              },
+              "metricsUpdatedAt": "2026-11-30T00:19:27Z"
+            },
+            {
+              "id": "urn:li:ugcPost:7501336257315401729",
+              "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7501336257315401729",
+              "publishedAt": "2026-09-03T17:52:12Z",
+              "summary": "A short note that the best startup advice is not always the safest.",
+              "category": "Short insight",
+              "topics": [
+                "Startup advice"
+              ],
+              "keyTakeaway": "Safe advice is not always the best advice for a startup.",
+              "repurpose": {
+                "format": "X post",
+                "idea": "Ask followers for the riskiest advice that worked for them."
+              },
+              "mediaType": "none",
+              "embedUrl": null,
+              "metrics": {
+                "reactionCount": 5,
+                "commentCount": 0,
+                "repostCount": 0,
+                "impressionCount": 248
+              },
+              "metricsUpdatedAt": "2026-11-30T00:19:27Z"
+            },
+            {
+              "id": "urn:li:share:7488161942646386689",
+              "url": "https://www.linkedin.com/feed/update/urn:li:share:7488161942646386689",
+              "publishedAt": "2026-07-29T09:22:10Z",
+              "summary": "Sponsor invitation for Reboot, a RippleTalks weekend with 300+ YC founders on 2–4 Oct at Camp Navarro, California.",
+              "category": "Event promotion",
+              "topics": [
+                "Events",
+                "Sponsorship"
+              ],
+              "keyTakeaway": "Reboot offered sponsors stage time with 300+ YC founders.",
+              "repurpose": {
+                "format": "Newsletter",
+                "idea": "A post-event Reboot recap for past and future sponsors."
+              },
+              "mediaType": "none",
+              "embedUrl": null,
+              "metrics": {
+                "reactionCount": 0,
+                "commentCount": 0,
+                "repostCount": 0,
+                "impressionCount": 0
+              },
+              "metricsUpdatedAt": "2026-11-30T00:19:27Z"
+            },
+            {
+              "id": "urn:li:ugcPost:7473803052123045889",
+              "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7473803052123045889",
+              "publishedAt": "2026-06-19T18:25:04Z",
+              "summary": "Clip from the RippleTalks fireside with Zapier founder Wade Foster on automation, AI agents and Zapier's growth.",
+              "category": "Event clip",
+              "topics": [
+                "Automation",
+                "AI agents",
+                "RippleTalks guests"
+              ],
+              "keyTakeaway": "Zapier's long bet on automation now positions it for AI agents.",
+              "repurpose": {
+                "format": "Short video",
+                "idea": "Cut a 30-second clip on AI agents for X and Instagram."
+              },
+              "mediaType": "video",
+              "embedUrl": "https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7473803052123045889?collapsed=1",
+              "metrics": {
+                "reactionCount": 4,
+                "commentCount": 0,
+                "repostCount": 0,
+                "impressionCount": 276
+              },
+              "metricsUpdatedAt": "2026-11-30T00:19:27Z"
+            },
+            {
+              "id": "urn:li:ugcPost:7465827657914474496",
+              "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7465827657914474496",
+              "publishedAt": "2026-05-28T18:13:42Z",
+              "summary": "Clip from the RippleTalks fireside with Tim Draper on winning 30,000 bitcoin at a 2014 US government auction.",
+              "category": "Event clip",
+              "topics": [
+                "Venture capital",
+                "Bitcoin",
+                "RippleTalks guests"
+              ],
+              "keyTakeaway": "An oversized 2014 bitcoin auction bid became one of Tim Draper's biggest wins.",
+              "repurpose": {
+                "format": "Short video",
+                "idea": "A short vertical clip of the bitcoin auction story."
+              },
+              "mediaType": "video",
+              "embedUrl": "https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7465827657914474496?collapsed=1",
+              "metrics": {
+                "reactionCount": 1,
+                "commentCount": 0,
+                "repostCount": 2,
+                "impressionCount": 165
+              },
+              "metricsUpdatedAt": "2026-11-30T00:19:27Z"
+            }
+          ],
+          "cadence": {
+            "from": "2026-06-01",
+            "to": "2026-11-30",
+            "postDays": [
+              "2026-10-20",
+              "2026-09-03",
+              "2026-07-29",
+              "2026-06-19"
+            ],
+            "note": "Publish dates of all sent posts Buffer has for this channel in this window (dates only)."
+          },
+          "insights": {
+            "hypotheses": [
+              "Interaction rates on the Page are close together, so no format clearly wins yet. The long gap since the last post likely matters more than format.",
+              "The Page's posts reach far fewer people than Ricardo's profile posts. Sharing Page posts from the profile may help.",
+              "Buffer reports 0 impressions for the 29 Jul sponsor post. It may not have been shown in the public feed; worth checking on LinkedIn."
+            ],
+            "recommendations": [
+              "Post on the Page again; the last post was on 20 Oct 2026.",
+              "Reuse recent fireside clips from Ricardo's profile on the Page to keep a steadier rhythm.",
+              "Re-share the Page post from Ricardo’s profile on the same day it goes out."
+            ]
+          }
+        }
+      ],
+      "items": []
+    },
+    "radar": {
+      "status": "live",
+      "statusReason": "Researched on 30 Nov 2026. Funding rounds are notable rounds found in public news, not a complete database.",
+      "lastSuccessfulUpdate": "2026-11-30T14:50:00Z",
+      "lastAttemptAt": "2026-11-30T14:50:00Z",
+      "source": {
+        "name": "Public news, press releases and posts on X",
+        "method": "Collected by Grok Bot (authorised X access and public web search), one-off preview run. Not a complete list; only items that could be verified are included.",
+        "url": null
+      },
+      "categories": [
+        {
+          "key": "funding",
+          "title": "Funding rounds",
+          "note": "Notable rounds announced 29–30 Nov 2026, plus one larger Latin American round from 10 Nov. Amounts are as announced. Valuations are marked when they come from reports rather than the company."
+        },
+        {
+          "key": "founders",
+          "title": "Founders to watch",
+          "note": "Suggestions only. Nobody has been contacted."
+        },
+        {
+          "key": "exits",
+          "title": "Acquisitions & IPOs",
+          "note": "Recent tech exits relevant to founders. Only three were verified with official or major-outlet sources this run."
+        },
+        {
+          "key": "trends",
+          "title": "Emerging tech trends",
+          "note": null
+        },
+        {
+          "key": "partnerships",
+          "title": "Sponsorship & partnership ideas",
+          "note": "Ideas based on public news. None of these organisations has been contacted, and no interest has been confirmed."
+        },
+        {
+          "key": "eventTopics",
+          "title": "Future event topics",
+          "note": null
+        }
+      ],
+      "items": [
+        {
+          "id": "radar-nuvacore-series-a",
+          "category": "funding",
+          "date": "2026-11-30",
+          "title": "Nuvacore raises $200M+ Series A at a $2.2B+ valuation",
+          "summary": "Chip startup Nuvacore, co-founded eight months ago by the former Apple engineers behind Nuvia, raised more than $200 million in a Series A led by Coatue. It plans an energy-efficient CPU and says it is \"very early in the chip design phase\". Arm is a strategic investor. Its seed round was led by Sequoia Capital.",
+          "facts": [
+            {
+              "label": "Amount",
+              "value": "More than $200 million"
+            },
+            {
+              "label": "Stage",
+              "value": "Series A"
+            },
+            {
+              "label": "Lead",
+              "value": "Coatue"
+            },
+            {
+              "label": "Valuation",
+              "value": "Above $2.2 billion (TechCrunch)"
+            }
+          ],
+          "whyItMatters": "A textbook repeat-founder story for an audience of YC and VC-backed founders: a team with a $1.4B exit raising at unicorn value before a product exists. It also shows that AI agents are pushing demand back toward CPUs.",
+          "founders": [
+            {
+              "id": "founder-gerard-williams",
+              "name": "Gerard Williams",
+              "role": "Co-founder & CEO",
+              "company": "Nuvacore",
+              "background": "Former Apple engineer. Co-founded Nuvia, which was sold to Qualcomm for $1.4 billion in 2021 (TechCrunch).",
+              "achievement": "Nuvacore, founded eight months ago, raised more than $200 million in a Series A led by Coatue at a valuation above $2.2 billion (TechCrunch, 30 Nov 2026).",
+              "inviteHook": "Going from one successful exit to a new company valued above $2.2 billion in eight months is a story our founders would love to hear first-hand.",
+              "suggestedTopic": "The second company: what you do differently when investors already believe you",
+              "profileUrl": null,
+              "sources": [
+                {
+                  "label": "TechCrunch: Next-gen CPU startup Nuvacore hits $2.2B valuation",
+                  "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+                  "type": "news",
+                  "publishedAt": "2026-11-30"
+                }
+              ]
+            }
+          ],
+          "themes": [
+            "AI compute",
+            "Repeat founders",
+            "Semiconductors"
+          ],
+          "sources": [
+            {
+              "label": "TechCrunch: Next-gen CPU startup Nuvacore hits $2.2B valuation",
+              "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+              "type": "news",
+              "publishedAt": "2026-11-30"
+            }
+          ]
+        },
+        {
+          "id": "radar-riverlane-series-d",
+          "category": "funding",
+          "date": "2026-11-30",
+          "title": "Riverlane raises $140M Series D for quantum error correction",
+          "summary": "Cambridge (UK) based Riverlane raised $140 million led by Planet First Partners, with NVIDIA, AMD Ventures, Rigetti and Fidelity International among the investors. The company says its valuation now exceeds $1.2 billion.",
+          "facts": [
+            {
+              "label": "Amount",
+              "value": "$140 million"
+            },
+            {
+              "label": "Stage",
+              "value": "Series D"
+            },
+            {
+              "label": "Lead",
+              "value": "Planet First Partners"
+            },
+            {
+              "label": "Valuation",
+              "value": "Above $1.2 billion (company)"
+            }
+          ],
+          "whyItMatters": "Quantum is moving from research to infrastructure, with NVIDIA and AMD backing it. Quantum is a fresh deep-tech topic for a RippleTalks audience that mostly hears about AI.",
+          "founders": [
+            {
+              "id": "founder-steve-brierley",
+              "name": "Steve Brierley",
+              "role": "Founder & CEO",
+              "company": "Riverlane",
+              "background": "Founded Riverlane in Cambridge, UK, in 2016. It builds quantum error correction hardware and software used by most leading quantum computer makers (Riverlane).",
+              "achievement": "Riverlane raised a $140 million Series D led by Planet First Partners, with NVIDIA and AMD Ventures, at a valuation above $1.2 billion (Riverlane, 30 Nov 2026).",
+              "inviteHook": "Building the error-correction layer that most of the quantum industry now works with is a deep-tech story our founders rarely get to hear.",
+              "suggestedTopic": "From lab to infrastructure: building a quantum company the whole industry relies on",
+              "profileUrl": "https://www.riverlane.com",
+              "sources": [
+                {
+                  "label": "Riverlane press release: $140 million Series D",
+                  "url": "https://www.riverlane.com/press-release/riverlane-raises-140-million-series-d",
+                  "type": "press_release",
+                  "publishedAt": "2026-11-30"
+                }
+              ]
+            }
+          ],
+          "themes": [
+            "Quantum computing",
+            "Deep tech"
+          ],
+          "sources": [
+            {
+              "label": "Riverlane press release: $140 million Series D",
+              "url": "https://www.riverlane.com/press-release/riverlane-raises-140-million-series-d",
+              "type": "press_release",
+              "publishedAt": "2026-11-30"
+            },
+            {
+              "label": "SiliconANGLE: Riverlane joins the quantum unicorn club",
+              "url": "https://siliconangle.com/2026/11/30/riverlane-joins-the-quantum-unicorn-club-with-140m-in-funding-at-a-1-2b-valuation/",
+              "type": "news",
+              "publishedAt": "2026-11-30"
+            }
+          ]
+        },
+        {
+          "id": "radar-astrobase-series-a",
+          "category": "funding",
+          "date": "2026-11-29",
+          "title": "Astrobase raises $75M Series A to build reusable rockets in India",
+          "summary": "Bengaluru-based Astrobase raised a $75 million all-equity Series A led by Peak XV Partners, with an ADIA subsidiary, Stargazer Fund and All In Capital. It is developing an 800 kN full-flow staged combustion engine and targets a first orbital launch in early 2029. Its valuation was not disclosed. TechCrunch and Moneycontrol report different estimates from people familiar with the matter.",
+          "facts": [
+            {
+              "label": "Amount",
+              "value": "$75 million"
+            },
+            {
+              "label": "Stage",
+              "value": "Series A"
+            },
+            {
+              "label": "Lead",
+              "value": "Peak XV Partners"
+            },
+            {
+              "label": "Valuation",
+              "value": "Not disclosed"
+            }
+          ],
+          "whyItMatters": "Space is becoming a mainstream venture category, and it connects to the space-compute debate already in our trending topics and to guest founder Philip Johnston (Starcloud).",
+          "founders": [
+            {
+              "id": "founder-neeraj-khandelwal",
+              "name": "Neeraj Khandelwal",
+              "role": "Co-founder & CEO",
+              "company": "Astrobase",
+              "background": "Co-founder of the Indian crypto exchange CoinDCX. Co-founded Astrobase in 2024 with former ISRO propulsion scientist Devakumar Thammisetty (TechCrunch).",
+              "achievement": "Astrobase raised a $75 million all-equity Series A led by Peak XV Partners to build reusable rockets (TechCrunch, 29 Nov 2026).",
+              "inviteHook": "Moving from co-founding a crypto exchange to building reusable rockets is one of the boldest founder pivots we have seen this year.",
+              "suggestedTopic": "From crypto to rockets: what changes when you build hard tech",
+              "profileUrl": null,
+              "sources": [
+                {
+                  "label": "TechCrunch: India's Astrobase raises $75M to build SpaceX-style reusable rockets",
+                  "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
+                  "type": "news",
+                  "publishedAt": "2026-11-29"
+                },
+                {
+                  "label": "Peak XV Partners (@peakxvpartners) on X: leading the $75M Series A",
+                  "url": "https://x.com/peakxvpartners/status/2127198706923688383",
+                  "type": "x_post",
+                  "publishedAt": "2026-11-30T00:31:07Z"
+                }
+              ]
+            }
+          ],
+          "themes": [
+            "Space",
+            "Deep tech"
+          ],
+          "sources": [
+            {
+              "label": "TechCrunch: India's Astrobase raises $75M to build SpaceX-style reusable rockets",
+              "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
+              "type": "news",
+              "publishedAt": "2026-11-29"
+            },
+            {
+              "label": "Peak XV Partners (@peakxvpartners) on X: leading the $75M Series A",
+              "url": "https://x.com/peakxvpartners/status/2127198706923688383",
+              "type": "x_post",
+              "publishedAt": "2026-11-30T00:31:07Z"
+            },
+            {
+              "label": "Moneycontrol: Astrobase raises $75 million in Series A",
+              "url": "https://www.moneycontrol.com/news/business/startup/astrobase-raises-75-million-in-series-a-led-by-peak-xv-adia-to-build-reusable-rockets-in-india-14091321.html",
+              "type": "news",
+              "publishedAt": "2026-11-30"
+            }
+          ]
+        },
+        {
+          "id": "radar-ziina-series-b",
+          "category": "funding",
+          "date": "2026-11-30",
+          "title": "Ziina (YC W21) raises $52M Series B",
+          "summary": "Dubai-based Ziina raised $52 million co-led by Altos Ventures and Spice Expeditions. Existing investors, including Y Combinator, also took part. Ziina says ARR grew 18x since its Series A and it processes more than $2 billion in annualized payment volume.",
+          "facts": [
+            {
+              "label": "Amount",
+              "value": "$52 million"
+            },
+            {
+              "label": "Stage",
+              "value": "Series B"
+            },
+            {
+              "label": "Leads",
+              "value": "Altos Ventures, Spice Expeditions"
+            },
+            {
+              "label": "Total raised",
+              "value": "$82 million (company)"
+            }
+          ],
+          "whyItMatters": "A YC alumni company outside the US scaling fast is a direct match for RippleTalks’ YC-founder community and a strong speaker profile.",
+          "founders": [
+            {
+              "id": "founder-faisal-toukan",
+              "name": "Faisal Toukan",
+              "role": "CEO & Co-founder",
+              "company": "Ziina",
+              "background": "Y Combinator founder (W21). Experience across consumer fintech, enterprise sales, blockchain, start-ups and venture capital (Y Combinator).",
+              "achievement": "Ziina raised a $52 million Series B co-led by Altos Ventures and Spice Expeditions, after growing annual recurring revenue 18x since its Series A (Ziina press release, 30 Nov 2026).",
+              "inviteHook": "Our community is built around YC and top VC-backed founders, and they would value hearing how you have scaled Ziina from the UAE.",
+              "suggestedTopic": "Building a YC company outside Silicon Valley",
+              "profileUrl": "https://www.ycombinator.com/founders/faisal-toukan",
+              "sources": [
+                {
+                  "label": "Y Combinator founder page: Faisal Toukan",
+                  "url": "https://www.ycombinator.com/founders/faisal-toukan",
+                  "type": "official",
+                  "publishedAt": null
+                },
+                {
+                  "label": "Ziina press release (PR Newswire): $52 million Series B",
+                  "url": "https://www.prnewswire.com/news-releases/ziina-raises-52-million-series-b-from-us-investors-after-18x-revenue-growth-302952557.html",
+                  "type": "press_release",
+                  "publishedAt": "2026-11-30"
+                }
+              ]
+            }
+          ],
+          "themes": [
+            "Fintech",
+            "YC alumni"
+          ],
+          "sources": [
+            {
+              "label": "Ziina press release (PR Newswire): $52 million Series B",
+              "url": "https://www.prnewswire.com/news-releases/ziina-raises-52-million-series-b-from-us-investors-after-18x-revenue-growth-302952557.html",
+              "type": "press_release",
+              "publishedAt": "2026-11-30"
+            },
+            {
+              "label": "Y Combinator company page: Ziina (Winter 2021)",
+              "url": "https://www.ycombinator.com/companies/ziina",
+              "type": "official",
+              "publishedAt": null
+            }
+          ]
+        },
+        {
+          "id": "radar-clara-series-c",
+          "category": "funding",
+          "date": "2026-11-10",
+          "title": "Clara raises $105M (including a $65M Series C) in Latin America",
+          "summary": "Mexico City-based Clara announced a $65 million Series C anchored by Citius, Kaszek and DEG, plus a renewed $40 million growth facility from General Catalyst’s Customer Value Fund. It says it passed $100 million in annualized net revenue and has been EBITDA-positive for more than a year.",
+          "facts": [
+            {
+              "label": "Amount",
+              "value": "$105 million combined"
+            },
+            {
+              "label": "Stage",
+              "value": "Series C + growth financing"
+            },
+            {
+              "label": "Anchors",
+              "value": "Citius, Kaszek, DEG"
+            },
+            {
+              "label": "Date",
+              "value": "10 Nov 2026 (earlier this month)"
+            }
+          ],
+          "whyItMatters": "A large Latin American round this month. It gives RippleTalks a profitable regional founder story and a link to Mexico Tech Week’s organizers (see Partnerships).",
+          "founders": [
+            {
+              "id": "founder-gerry-giacoman-colyer",
+              "name": "Gerry Giacomán Colyer",
+              "role": "Co-founder & CEO",
+              "company": "Clara",
+              "background": "Co-founder and CEO of Clara, a Mexico City-based corporate spend management platform launched in 2021 (Clara).",
+              "achievement": "Clara announced $105 million in equity and growth financing, including a $65 million Series C, and said it passed $100 million in annualized net revenue (Clara, 10 Nov 2026).",
+              "inviteHook": "Building a profitable, $100 million-plus revenue fintech for Latin American businesses is a story our founders would learn a lot from.",
+              "suggestedTopic": "Building for Latin America: profitability and scale in fintech",
+              "profileUrl": "https://www.clara.com",
+              "sources": [
+                {
+                  "label": "Clara newsroom: $105 million in equity and growth financing",
+                  "url": "https://www.clara.com/resources/newsroom/clara-raises-105-million-series-c-and-growth-financing",
+                  "type": "press_release",
+                  "publishedAt": "2026-11-10"
+                }
+              ]
+            }
+          ],
+          "themes": [
+            "Fintech",
+            "Latin America"
+          ],
+          "sources": [
+            {
+              "label": "Clara newsroom: $105 million in equity and growth financing",
+              "url": "https://www.clara.com/resources/newsroom/clara-raises-105-million-series-c-and-growth-financing",
+              "type": "press_release",
+              "publishedAt": "2026-11-10"
+            }
+          ]
+        },
+        {
+          "id": "radar-founder-gerard-williams",
+          "category": "founders",
+          "date": "2026-11-30",
+          "title": "Gerard Williams (Nuvacore): from a $1.4B exit to a $2.2B Series A in eight months",
+          "summary": "Co-founder and CEO of Nuvacore with John Bruno and Ram Srinivasan. The same team sold Nuvia to Qualcomm in 2021. Coatue co-founder Thomas Laffont joined the board.",
+          "facts": [],
+          "whyItMatters": "A rare second-act story that founders want to hear first-hand. Suggested topic: \"The second company: what you do differently when investors already believe you.\"",
+          "founders": [
+            {
+              "id": "founder-gerard-williams",
+              "name": "Gerard Williams",
+              "role": "Co-founder & CEO",
+              "company": "Nuvacore",
+              "background": "Former Apple engineer. Co-founded Nuvia, which was sold to Qualcomm for $1.4 billion in 2021 (TechCrunch).",
+              "achievement": "Nuvacore, founded eight months ago, raised more than $200 million in a Series A led by Coatue at a valuation above $2.2 billion (TechCrunch, 30 Nov 2026).",
+              "inviteHook": "Going from one successful exit to a new company valued above $2.2 billion in eight months is a story our founders would love to hear first-hand.",
+              "suggestedTopic": "The second company: what you do differently when investors already believe you",
+              "profileUrl": null,
+              "sources": [
+                {
+                  "label": "TechCrunch: Next-gen CPU startup Nuvacore hits $2.2B valuation",
+                  "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+                  "type": "news",
+                  "publishedAt": "2026-11-30"
+                }
+              ]
+            }
+          ],
+          "themes": [
+            "Repeat founders",
+            "AI compute"
+          ],
+          "sources": [
+            {
+              "label": "TechCrunch: Next-gen CPU startup Nuvacore hits $2.2B valuation",
+              "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+              "type": "news",
+              "publishedAt": "2026-11-30"
+            }
+          ]
+        },
+        {
+          "id": "radar-founder-yash-patil",
+          "category": "founders",
+          "date": "2026-11-18",
+          "title": "Yash Patil (Applied Compute): sold to Palo Alto Networks for $4.5B in stock",
+          "summary": "His company builds a platform to post-train and serve open-weight AI models for enterprises. He will become Palo Alto Networks’ Co-Chief AI Officer when the deal closes.",
+          "facts": [],
+          "whyItMatters": "Ricardo already wrote about this deal on LinkedIn (25 Nov), so the audience knows the story. Suggested topic: \"Owning your intelligence: why enterprises train their own models.\"",
+          "founders": [
+            {
+              "id": "founder-yash-patil",
+              "name": "Yash Patil",
+              "role": "Co-founder & CEO",
+              "company": "Applied Compute",
+              "background": "Co-founded Applied Compute with Rhythm Garg and Linden Li. He wrote that the team grew it from zero to over $100 million in annualized revenue run-rate in just over 18 months (his LinkedIn post).",
+              "achievement": "Palo Alto Networks agreed to acquire Applied Compute in an all-stock deal valued at $4.5 billion. He will become its Co-Chief AI Officer after closing (Palo Alto Networks, 18 Nov 2026).",
+              "inviteHook": "Taking a company from zero to over $100 million in annualized revenue and a $4.5 billion acquisition in under two years is remarkable.",
+              "suggestedTopic": "Owning your intelligence: why enterprises train their own models",
+              "profileUrl": null,
+              "sources": [
+                {
+                  "label": "Palo Alto Networks press release: to acquire Applied Compute",
+                  "url": "https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-to-acquire-applied-compute--bringing-secure-open-weight-ai-to-the-enterprise",
+                  "type": "press_release",
+                  "publishedAt": "2026-11-18"
+                },
+                {
+                  "label": "Yash Patil on LinkedIn: definitive agreement announcement",
+                  "url": "https://www.linkedin.com/posts/yash-s-patil_applied-compute-has-signed-a-definitive-agreement-activity-7528942239801266177-jVQ3",
+                  "type": "linkedin_post",
+                  "publishedAt": "2026-11-18"
+                }
+              ]
+            }
+          ],
+          "themes": [
+            "AI exits",
+            "Open-weight AI"
+          ],
+          "sources": [
+            {
+              "label": "Palo Alto Networks press release: to acquire Applied Compute",
+              "url": "https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-to-acquire-applied-compute--bringing-secure-open-weight-ai-to-the-enterprise",
+              "type": "press_release",
+              "publishedAt": "2026-11-18"
+            },
+            {
+              "label": "Yash Patil on LinkedIn: definitive agreement announcement",
+              "url": "https://www.linkedin.com/posts/yash-s-patil_applied-compute-has-signed-a-definitive-agreement-activity-7528942239801266177-jVQ3",
+              "type": "linkedin_post",
+              "publishedAt": "2026-11-18"
+            },
+            {
+              "label": "Ricardo Garcia-Amaya on LinkedIn: Applied Compute post",
+              "url": "https://www.linkedin.com/posts/ricardogarciaamaya_yash-a-23-year-old-just-sold-his-startup-ugcPost-7531500929523802112-3KJv/",
+              "type": "linkedin_post",
+              "publishedAt": "2026-11-25T23:35:50Z"
+            }
+          ]
+        },
+        {
+          "id": "radar-founder-faisal-toukan",
+          "category": "founders",
+          "date": "2026-11-30",
+          "title": "Faisal Toukan (Ziina, YC W21): building a financial platform in the UAE",
+          "summary": "CEO and co-founder of Ziina, with Sarah Toukan and Andrew Gold. Ziina serves over one million consumers and businesses, according to the company.",
+          "facts": [],
+          "whyItMatters": "A YC founder building outside Silicon Valley, a good fit for RippleTalks’ YC community and for an international founders panel.",
+          "founders": [
+            {
+              "id": "founder-faisal-toukan",
+              "name": "Faisal Toukan",
+              "role": "CEO & Co-founder",
+              "company": "Ziina",
+              "background": "Y Combinator founder (W21). Experience across consumer fintech, enterprise sales, blockchain, start-ups and venture capital (Y Combinator).",
+              "achievement": "Ziina raised a $52 million Series B co-led by Altos Ventures and Spice Expeditions, after growing annual recurring revenue 18x since its Series A (Ziina press release, 30 Nov 2026).",
+              "inviteHook": "Our community is built around YC and top VC-backed founders, and they would value hearing how you have scaled Ziina from the UAE.",
+              "suggestedTopic": "Building a YC company outside Silicon Valley",
+              "profileUrl": "https://www.ycombinator.com/founders/faisal-toukan",
+              "sources": [
+                {
+                  "label": "Y Combinator founder page: Faisal Toukan",
+                  "url": "https://www.ycombinator.com/founders/faisal-toukan",
+                  "type": "official",
+                  "publishedAt": null
+                },
+                {
+                  "label": "Ziina press release (PR Newswire): $52 million Series B",
+                  "url": "https://www.prnewswire.com/news-releases/ziina-raises-52-million-series-b-from-us-investors-after-18x-revenue-growth-302952557.html",
+                  "type": "press_release",
+                  "publishedAt": "2026-11-30"
+                }
+              ]
+            }
+          ],
+          "themes": [
+            "YC alumni",
+            "Fintech"
+          ],
+          "sources": [
+            {
+              "label": "Y Combinator founder page: Faisal Toukan",
+              "url": "https://www.ycombinator.com/founders/faisal-toukan",
+              "type": "official",
+              "publishedAt": null
+            },
+            {
+              "label": "Ziina press release (PR Newswire): $52 million Series B",
+              "url": "https://www.prnewswire.com/news-releases/ziina-raises-52-million-series-b-from-us-investors-after-18x-revenue-growth-302952557.html",
+              "type": "press_release",
+              "publishedAt": "2026-11-30"
+            }
+          ]
+        },
+        {
+          "id": "radar-founder-neeraj-khandelwal",
+          "category": "founders",
+          "date": "2026-11-29",
+          "title": "Neeraj Khandelwal (Astrobase): from a crypto exchange to reusable rockets",
+          "summary": "CoinDCX co-founder who started Astrobase in 2024 with ex-ISRO scientist Devakumar Thammisetty. Peak XV called it its biggest space investment yet.",
+          "facts": [],
+          "whyItMatters": "An unusual founder pivot (software and crypto to hard tech). It pairs well with Starcloud’s Philip Johnston for a space session.",
+          "founders": [
+            {
+              "id": "founder-neeraj-khandelwal",
+              "name": "Neeraj Khandelwal",
+              "role": "Co-founder & CEO",
+              "company": "Astrobase",
+              "background": "Co-founder of the Indian crypto exchange CoinDCX. Co-founded Astrobase in 2024 with former ISRO propulsion scientist Devakumar Thammisetty (TechCrunch).",
+              "achievement": "Astrobase raised a $75 million all-equity Series A led by Peak XV Partners to build reusable rockets (TechCrunch, 29 Nov 2026).",
+              "inviteHook": "Moving from co-founding a crypto exchange to building reusable rockets is one of the boldest founder pivots we have seen this year.",
+              "suggestedTopic": "From crypto to rockets: what changes when you build hard tech",
+              "profileUrl": null,
+              "sources": [
+                {
+                  "label": "TechCrunch: India's Astrobase raises $75M to build SpaceX-style reusable rockets",
+                  "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
+                  "type": "news",
+                  "publishedAt": "2026-11-29"
+                },
+                {
+                  "label": "Peak XV Partners (@peakxvpartners) on X: leading the $75M Series A",
+                  "url": "https://x.com/peakxvpartners/status/2127198706923688383",
+                  "type": "x_post",
+                  "publishedAt": "2026-11-30T00:31:07Z"
+                }
+              ]
+            }
+          ],
+          "themes": [
+            "Space",
+            "Founder pivots"
+          ],
+          "sources": [
+            {
+              "label": "TechCrunch: India's Astrobase raises $75M to build SpaceX-style reusable rockets",
+              "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
+              "type": "news",
+              "publishedAt": "2026-11-29"
+            },
+            {
+              "label": "Peak XV Partners (@peakxvpartners) on X: leading the $75M Series A",
+              "url": "https://x.com/peakxvpartners/status/2127198706923688383",
+              "type": "x_post",
+              "publishedAt": "2026-11-30T00:31:07Z"
+            }
+          ]
+        },
+        {
+          "id": "radar-founder-gerry-giacoman",
+          "category": "founders",
+          "date": "2026-11-10",
+          "title": "Gerry Giacomán Colyer (Clara): a profitable Latin American fintech at $100M+ revenue",
+          "summary": "Co-founder and CEO of Clara, which says it serves more than 45,000 customers, including a majority of the region’s growth-stage startups.",
+          "facts": [],
+          "whyItMatters": "A Latin American founder with scale and profitability, and a complement to guest founder Freddy Vega (Platzi).",
+          "founders": [
+            {
+              "id": "founder-gerry-giacoman-colyer",
+              "name": "Gerry Giacomán Colyer",
+              "role": "Co-founder & CEO",
+              "company": "Clara",
+              "background": "Co-founder and CEO of Clara, a Mexico City-based corporate spend management platform launched in 2021 (Clara).",
+              "achievement": "Clara announced $105 million in equity and growth financing, including a $65 million Series C, and said it passed $100 million in annualized net revenue (Clara, 10 Nov 2026).",
+              "inviteHook": "Building a profitable, $100 million-plus revenue fintech for Latin American businesses is a story our founders would learn a lot from.",
+              "suggestedTopic": "Building for Latin America: profitability and scale in fintech",
+              "profileUrl": "https://www.clara.com",
+              "sources": [
+                {
+                  "label": "Clara newsroom: $105 million in equity and growth financing",
+                  "url": "https://www.clara.com/resources/newsroom/clara-raises-105-million-series-c-and-growth-financing",
+                  "type": "press_release",
+                  "publishedAt": "2026-11-10"
+                }
+              ]
+            }
+          ],
+          "themes": [
+            "Latin America",
+            "Fintech"
+          ],
+          "sources": [
+            {
+              "label": "Clara newsroom: $105 million in equity and growth financing",
+              "url": "https://www.clara.com/resources/newsroom/clara-raises-105-million-series-c-and-growth-financing",
+              "type": "press_release",
+              "publishedAt": "2026-11-10"
+            }
+          ]
+        },
+        {
+          "id": "radar-anthropic-ipo",
+          "category": "exits",
+          "date": "2026-11-19",
+          "title": "Anthropic completes the largest IPO on record",
+          "summary": "Anthropic raised $81.3 billion, selling shares at $83. Its stock (ANT) opened at $111.50 on the Nasdaq and closed its first day at $97.17, up 17% (CNBC).",
+          "facts": [
+            {
+              "label": "Raised",
+              "value": "$81.3 billion"
+            },
+            {
+              "label": "IPO price",
+              "value": "$83 per share"
+            },
+            {
+              "label": "First-day close",
+              "value": "$97.17"
+            }
+          ],
+          "whyItMatters": "This sets the tone for 2027 fundraising and exits. Ricardo’s LinkedIn post about Sound Ventures and Anthropic shows how much interest it draws from our audience.",
+          "founders": [],
+          "themes": [
+            "AI exits",
+            "IPOs"
+          ],
+          "sources": [
+            {
+              "label": "CNBC: Anthropic IPO takeaways",
+              "url": "https://www.cnbc.com/2026/11/19/anthropic-ipo-ant-live-updates.html",
+              "type": "news",
+              "publishedAt": "2026-11-19"
+            },
+            {
+              "label": "BBC News: Anthropic becomes one of world's most valuable public companies",
+              "url": "https://www.bbc.com/news/articles/c3x29ggenz12o",
+              "type": "news",
+              "publishedAt": "2026-11-19"
+            },
+            {
+              "label": "Ricardo Garcia-Amaya on LinkedIn: Sound Ventures and Anthropic post",
+              "url": "https://www.linkedin.com/posts/ricardogarciaamaya_so-ashton-kutcher-who-has-been-a-two-time-ugcPost-7530303940538552320-f_iP/",
+              "type": "linkedin_post",
+              "publishedAt": "2026-11-22T16:19:25Z"
+            }
+          ]
+        },
+        {
+          "id": "radar-panw-applied-compute",
+          "category": "exits",
+          "date": "2026-11-18",
+          "title": "Palo Alto Networks to acquire Applied Compute for $4.5B in stock",
+          "summary": "The deal brings a platform for post-training and inference of open-weight AI models into Palo Alto Networks. It is expected to close in Palo Alto Networks’ fiscal Q3 2027, subject to regulatory clearance.",
+          "facts": [
+            {
+              "label": "Value",
+              "value": "$4.5 billion, all stock"
+            },
+            {
+              "label": "Expected close",
+              "value": "Fiscal Q3 2027"
+            }
+          ],
+          "whyItMatters": "Large incumbents are buying young AI teams. That is a strong exit narrative for founders, and Palo Alto Networks is a possible sponsor (see Partnerships).",
+          "founders": [
+            {
+              "id": "founder-yash-patil",
+              "name": "Yash Patil",
+              "role": "Co-founder & CEO",
+              "company": "Applied Compute",
+              "background": "Co-founded Applied Compute with Rhythm Garg and Linden Li. He wrote that the team grew it from zero to over $100 million in annualized revenue run-rate in just over 18 months (his LinkedIn post).",
+              "achievement": "Palo Alto Networks agreed to acquire Applied Compute in an all-stock deal valued at $4.5 billion. He will become its Co-Chief AI Officer after closing (Palo Alto Networks, 18 Nov 2026).",
+              "inviteHook": "Taking a company from zero to over $100 million in annualized revenue and a $4.5 billion acquisition in under two years is remarkable.",
+              "suggestedTopic": "Owning your intelligence: why enterprises train their own models",
+              "profileUrl": null,
+              "sources": [
+                {
+                  "label": "Palo Alto Networks press release: to acquire Applied Compute",
+                  "url": "https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-to-acquire-applied-compute--bringing-secure-open-weight-ai-to-the-enterprise",
+                  "type": "press_release",
+                  "publishedAt": "2026-11-18"
+                },
+                {
+                  "label": "Yash Patil on LinkedIn: definitive agreement announcement",
+                  "url": "https://www.linkedin.com/posts/yash-s-patil_applied-compute-has-signed-a-definitive-agreement-activity-7528942239801266177-jVQ3",
+                  "type": "linkedin_post",
+                  "publishedAt": "2026-11-18"
+                }
+              ]
+            }
+          ],
+          "themes": [
+            "AI exits",
+            "Open-weight AI"
+          ],
+          "sources": [
+            {
+              "label": "Palo Alto Networks press release: to acquire Applied Compute",
+              "url": "https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-to-acquire-applied-compute--bringing-secure-open-weight-ai-to-the-enterprise",
+              "type": "press_release",
+              "publishedAt": "2026-11-18"
+            },
+            {
+              "label": "Palo Alto Networks SEC filing (subsequent events note)",
+              "url": "https://www.sec.gov/Archives/edgar/data/1327567/000132756726000033/R26.htm",
+              "type": "official",
+              "publishedAt": null
+            }
+          ]
+        },
+        {
+          "id": "radar-microchip-pmcs",
+          "category": "exits",
+          "date": "2026-11-29",
+          "title": "Microchip plans to separate its data center unit as PMC Solutions and pursue an IPO",
+          "summary": "Microchip intends to run PMC Solutions as a standalone business from 1 April 2027 and to pursue an IPO within 12 to 18 months, keeping at least 80% ownership. Brian McCarson will be CEO.",
+          "facts": [
+            {
+              "label": "Standalone from",
+              "value": "1 Apr 2027"
+            },
+            {
+              "label": "IPO timing",
+              "value": "Within 12–18 months (planned)"
+            }
+          ],
+          "whyItMatters": "Chip companies are separating their AI data center businesses to capture AI valuations. This is another sign that compute is where the money is going.",
+          "founders": [],
+          "themes": [
+            "AI compute",
+            "IPOs",
+            "Semiconductors"
+          ],
+          "sources": [
+            {
+              "label": "Microchip press release: intention to separate its Data Center Solutions unit",
+              "url": "https://www.microchip.com/en-us/about/news-releases/corporate/microchip-announces-intention-to-separate-its-data-center-solutions-business-unit-into-standalone-business-raises-revenue-guidance",
+              "type": "press_release",
+              "publishedAt": "2026-11-29"
+            },
+            {
+              "label": "Quartz: Microchip Technology is spinning off data center unit for IPO",
+              "url": "https://qz.com/microchip-spin-off-data-center-pmc-solutions-ipo-113026",
+              "type": "news",
+              "publishedAt": "2026-11-30"
+            }
+          ]
+        },
+        {
+          "id": "trend-cpu-comeback",
+          "category": "trends",
+          "date": "2026-11-30",
+          "title": "CPUs are back in the AI conversation",
+          "summary": "Nuvacore’s CEO told TechCrunch he believes CPU demand could eventually surpass GPUs as more AI inference shifts to general-purpose processors, driven by AI agents that browse and run code.",
+          "facts": [],
+          "whyItMatters": "Founders building agents care about inference cost. It is a practical, non-hype topic for a technical session.",
+          "founders": [],
+          "themes": [
+            "AI compute",
+            "AI agents"
+          ],
+          "sources": [
+            {
+              "label": "TechCrunch: Next-gen CPU startup Nuvacore hits $2.2B valuation",
+              "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+              "type": "news",
+              "publishedAt": "2026-11-30"
+            }
+          ]
+        },
+        {
+          "id": "trend-agents-production",
+          "category": "trends",
+          "date": "2026-11-29",
+          "title": "Long-running AI agents: big opportunity, still hard in production",
+          "summary": "Martin Casado listed what still breaks in long-running agents. Aaron Levie argued each use case needs integrations, evals and human-in-the-loop work. YC released an episode on persistent agents. All three are in today’s trending topics.",
+          "facts": [],
+          "whyItMatters": "Most RippleTalks founders are building with agents now. A session on \"what breaks after the demo\" would be immediately useful.",
+          "founders": [],
+          "themes": [
+            "AI agents"
+          ],
+          "sources": [
+            {
+              "label": "Aaron Levie (@levie) on X",
+              "url": "https://x.com/levie/status/2127123010494865813",
+              "type": "x_post",
+              "publishedAt": "2026-11-29T19:30:20Z"
+            },
+            {
+              "label": "Martin Casado (@martin_casado) on X",
+              "url": "https://x.com/martin_casado/status/2126750247309426780",
+              "type": "x_post",
+              "publishedAt": "2026-11-28T18:49:06Z"
+            },
+            {
+              "label": "Y Combinator (@ycombinator) on X: Full Stack episode on persistent agents",
+              "url": "https://x.com/ycombinator/status/2126719032439292126",
+              "type": "x_post",
+              "publishedAt": "2026-11-28T16:45:04Z"
+            }
+          ]
+        },
+        {
+          "id": "trend-gpu-backed-debt",
+          "category": "trends",
+          "date": "2026-11-30",
+          "title": "AI infrastructure financed like real estate: GPU-backed loans",
+          "summary": "CoreWeave is seeking about $4.3 billion through a six-year term loan to finance GPUs for its take-or-pay contract with Meta, underwritten by Morgan Stanley and MUFG, according to Bloomberg as reported by Investing.com.",
+          "facts": [],
+          "whyItMatters": "Shows how AI infrastructure is funded beyond venture capital. This is useful context for founders raising capital-intensive rounds.",
+          "founders": [],
+          "themes": [
+            "AI compute",
+            "Financing"
+          ],
+          "sources": [
+            {
+              "label": "Investing.com: CoreWeave seeks $4.3 billion loan tied to Meta contract",
+              "url": "https://www.investing.com/news/stock-market-news/coreweave-seeks-43-billion-loan-to-finance-gpu-infrastructure-for-meta-contract-5055625",
+              "type": "news",
+              "publishedAt": "2026-11-30"
+            },
+            {
+              "label": "Yahoo Finance: CoreWeave seeks $4.3 billion loan tied to Meta contract",
+              "url": "https://finance.yahoo.com/markets/article/coreweave-seeks-43-billion-loan-tied-to-meta-contract-133814476.html",
+              "type": "news",
+              "publishedAt": "2026-11-30"
+            }
+          ]
+        },
+        {
+          "id": "trend-space-infrastructure",
+          "category": "trends",
+          "date": "2026-11-29",
+          "title": "Space as infrastructure: reusable launch and orbital compute",
+          "summary": "Astrobase’s round (reusable rockets) follows the public debate on data centers in orbit, where Starcloud’s Philip Johnston pushed back on Yann LeCun’s skepticism (trending topic 4).",
+          "facts": [],
+          "whyItMatters": "This connects the radar to an existing guest-founder suggestion (Philip Johnston) and to Ricardo’s recent LinkedIn post on space data centers.",
+          "founders": [],
+          "themes": [
+            "Space",
+            "AI compute"
+          ],
+          "sources": [
+            {
+              "label": "TechCrunch: India's Astrobase raises $75M to build SpaceX-style reusable rockets",
+              "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
+              "type": "news",
+              "publishedAt": "2026-11-29"
+            },
+            {
+              "label": "Philip Johnston (@PhilipJohnston) on X: rebuttal to Yann LeCun",
+              "url": "https://x.com/PhilipJohnston/status/2126746126858739860",
+              "type": "x_post",
+              "publishedAt": "2026-11-28T18:32:44Z"
+            }
+          ]
+        },
+        {
+          "id": "partner-mexico-tech-week",
+          "category": "partnerships",
+          "date": "2026-11-10",
+          "title": "Mexico Tech Week organizers (Nascent VC): a possible Latin America partner",
+          "summary": "Clara’s Series C announcement lists Nascent VC as a new investor and describes it as the organizers of Mexico Tech Week.",
+          "facts": [],
+          "whyItMatters": "This is an idea only. Co-hosting or cross-promoting with an established regional founder event could reach Latin American founders at low cost. Nobody has been contacted, and no interest has been confirmed.",
+          "founders": [],
+          "themes": [
+            "Latin America",
+            "Partnerships"
+          ],
+          "sources": [
+            {
+              "label": "Clara newsroom: $105 million in equity and growth financing",
+              "url": "https://www.clara.com/resources/newsroom/clara-raises-105-million-series-c-and-growth-financing",
+              "type": "press_release",
+              "publishedAt": "2026-11-10"
+            }
+          ]
+        },
+        {
+          "id": "partner-palo-alto-networks",
+          "category": "partnerships",
+          "date": "2026-11-18",
+          "title": "Palo Alto Networks: a large buyer of AI startups as a possible sponsor",
+          "summary": "After agreeing to buy Applied Compute, Palo Alto Networks said it wants to help enterprises train and deploy open-weight AI securely, and that Applied Compute will keep serving AI-native companies.",
+          "facts": [],
+          "whyItMatters": "This is an idea only. Companies that sell to, or buy, AI startups often sponsor founder events. A sponsor slot could be paired with a Yash Patil session. Nobody has been contacted, and no interest has been confirmed.",
+          "founders": [
+            {
+              "id": "founder-yash-patil",
+              "name": "Yash Patil",
+              "role": "Co-founder & CEO",
+              "company": "Applied Compute",
+              "background": "Co-founded Applied Compute with Rhythm Garg and Linden Li. He wrote that the team grew it from zero to over $100 million in annualized revenue run-rate in just over 18 months (his LinkedIn post).",
+              "achievement": "Palo Alto Networks agreed to acquire Applied Compute in an all-stock deal valued at $4.5 billion. He will become its Co-Chief AI Officer after closing (Palo Alto Networks, 18 Nov 2026).",
+              "inviteHook": "Taking a company from zero to over $100 million in annualized revenue and a $4.5 billion acquisition in under two years is remarkable.",
+              "suggestedTopic": "Owning your intelligence: why enterprises train their own models",
+              "profileUrl": null,
+              "sources": [
+                {
+                  "label": "Palo Alto Networks press release: to acquire Applied Compute",
+                  "url": "https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-to-acquire-applied-compute--bringing-secure-open-weight-ai-to-the-enterprise",
+                  "type": "press_release",
+                  "publishedAt": "2026-11-18"
+                },
+                {
+                  "label": "Yash Patil on LinkedIn: definitive agreement announcement",
+                  "url": "https://www.linkedin.com/posts/yash-s-patil_applied-compute-has-signed-a-definitive-agreement-activity-7528942239801266177-jVQ3",
+                  "type": "linkedin_post",
+                  "publishedAt": "2026-11-18"
+                }
+              ]
+            }
+          ],
+          "themes": [
+            "Partnerships",
+            "AI exits"
+          ],
+          "sources": [
+            {
+              "label": "Palo Alto Networks press release: to acquire Applied Compute",
+              "url": "https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-to-acquire-applied-compute--bringing-secure-open-weight-ai-to-the-enterprise",
+              "type": "press_release",
+              "publishedAt": "2026-11-18"
+            }
+          ]
+        },
+        {
+          "id": "partner-yc-startup-school-uk",
+          "category": "partnerships",
+          "date": "2026-11-25",
+          "title": "YC Startup School UK: a community moment to align with",
+          "summary": "Y Combinator announced Startup School in the UK, with Paul Graham, Garry Tan and founders from PostHog and Starcloud.",
+          "facts": [],
+          "whyItMatters": "This is an idea only. RippleTalks’ audience is largely YC founders, so YC community moments are natural for co-promotion or follow-up content. It is not a confirmed partnership.",
+          "founders": [],
+          "themes": [
+            "YC alumni",
+            "Partnerships"
+          ],
+          "sources": [
+            {
+              "label": "Y Combinator (@ycombinator) on X: Startup School is coming to the UK",
+              "url": "https://x.com/ycombinator/status/2125560146629914733",
+              "type": "x_post",
+              "publishedAt": "2026-11-25T12:00:04Z"
+            }
+          ]
+        },
+        {
+          "id": "topic-agents-after-demo",
+          "category": "eventTopics",
+          "date": "2026-11-29",
+          "title": "Agents after the demo: what breaks in production and how founders fix it",
+          "summary": "Built on the debate between Martin Casado, Aaron Levie and YC about long-running agents.",
+          "facts": [],
+          "whyItMatters": "This is the most active founder discussion this week, and it is practical for builders.",
+          "founders": [],
+          "themes": [
+            "AI agents"
+          ],
+          "sources": [
+            {
+              "label": "Aaron Levie (@levie) on X",
+              "url": "https://x.com/levie/status/2127123010494865813",
+              "type": "x_post",
+              "publishedAt": "2026-11-29T19:30:20Z"
+            },
+            {
+              "label": "Martin Casado (@martin_casado) on X",
+              "url": "https://x.com/martin_casado/status/2126750247309426780",
+              "type": "x_post",
+              "publishedAt": "2026-11-28T18:49:06Z"
+            },
+            {
+              "label": "Y Combinator (@ycombinator) on X: Full Stack episode on persistent agents",
+              "url": "https://x.com/ycombinator/status/2126719032439292126",
+              "type": "x_post",
+              "publishedAt": "2026-11-28T16:45:04Z"
+            }
+          ]
+        },
+        {
+          "id": "topic-raising-after-no",
+          "category": "eventTopics",
+          "date": "2026-11-30",
+          "title": "Raising after \"no\": from 40 (or 500) rejections to a funded company",
+          "summary": "Philip Johnston described a tranched Series A after 40 VCs said no. Ricardo wrote about his first 500 no’s. Nuvacore shows the opposite end for repeat founders.",
+          "facts": [],
+          "whyItMatters": "This is relatable for first-time founders, and RippleTalks can tell it first-hand.",
+          "founders": [],
+          "themes": [
+            "Fundraising",
+            "Repeat founders"
+          ],
+          "sources": [
+            {
+              "label": "The Peel podcast: How Starcloud went $0 to $2.3B in 31 months",
+              "url": "https://www.thespl.it/p/how-starcloud-went-0-to-23b-in-31",
+              "type": "news",
+              "publishedAt": "2026-11-20"
+            },
+            {
+              "label": "Ricardo Garcia-Amaya on LinkedIn: what I took away from my first 500 no's",
+              "url": "https://www.linkedin.com/feed/update/urn:li:activity:7532173552909799425/",
+              "type": "linkedin_post",
+              "publishedAt": "2026-11-27T20:08:36Z"
+            },
+            {
+              "label": "TechCrunch: Next-gen CPU startup Nuvacore hits $2.2B valuation",
+              "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+              "type": "news",
+              "publishedAt": "2026-11-30"
+            }
+          ]
+        },
+        {
+          "id": "topic-trust-due-diligence",
+          "category": "eventTopics",
+          "date": "2026-11-29",
+          "title": "Trust and due diligence: lessons from Rocket’s shutdown",
+          "summary": "Rocket and Moneycontrol give different accounts of why the round collapsed. TechCrunch reports that Rocket disputes the revenue account.",
+          "facts": [],
+          "whyItMatters": "A candid founder-and-investor panel on metrics, honesty and what diligence checks. It should be framed neutrally because the facts are disputed.",
+          "founders": [],
+          "themes": [
+            "Fundraising",
+            "Founder trust"
+          ],
+          "sources": [
+            {
+              "label": "TechCrunch: Rocket, an Indian rival to Lovable and Replit, is shutting down",
+              "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+              "type": "news",
+              "publishedAt": "2026-11-29"
+            },
+            {
+              "label": "Moneycontrol: Rocket informs users it is shutting down",
+              "url": "https://www.moneycontrol.com/news/business/startup/ai-vibe-coding-startup-rocket-new-informs-users-it-is-shutting-down-by-end-of-year-14091142.html",
+              "type": "news",
+              "publishedAt": null
+            }
+          ]
+        },
+        {
+          "id": "topic-compute-everywhere",
+          "category": "eventTopics",
+          "date": "2026-11-30",
+          "title": "Compute everywhere: CPUs, orbital data centers and quantum",
+          "summary": "Nuvacore, Starcloud and Riverlane each bet on a different future for computing.",
+          "facts": [],
+          "whyItMatters": "A deep-tech session with three potential speakers already in the dashboard.",
+          "founders": [],
+          "themes": [
+            "AI compute",
+            "Space",
+            "Quantum computing"
+          ],
+          "sources": [
+            {
+              "label": "TechCrunch: Next-gen CPU startup Nuvacore hits $2.2B valuation",
+              "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+              "type": "news",
+              "publishedAt": "2026-11-30"
+            },
+            {
+              "label": "Philip Johnston (@PhilipJohnston) on X: rebuttal to Yann LeCun",
+              "url": "https://x.com/PhilipJohnston/status/2126746126858739860",
+              "type": "x_post",
+              "publishedAt": "2026-11-28T18:32:44Z"
+            },
+            {
+              "label": "Riverlane press release: $140 million Series D",
+              "url": "https://www.riverlane.com/press-release/riverlane-raises-140-million-series-d",
+              "type": "press_release",
+              "publishedAt": "2026-11-30"
+            }
+          ]
+        }
+      ]
+    },
+    "brief": {
+      "status": "live",
+      "statusReason": "Written on 30 Nov 2026 from the items on this dashboard. The trending topics, Y Combinator posts and guest founders are from 29 Nov. The radar is from 30 Nov.",
+      "lastSuccessfulUpdate": "2026-11-30T14:50:00Z",
+      "lastAttemptAt": "2026-11-30T14:50:00Z",
+      "source": {
+        "name": "This dashboard’s own collected items",
+        "method": "Summarised by Grok Bot. Every point links to the item or source it is based on.",
+        "url": null
+      },
+      "headline": "Money is moving into compute (chips, quantum, space) while founders debate agents in production and trust after Rocket.",
+      "summary": "The largest rounds found today went to compute infrastructure (Nuvacore, Riverlane) and space (Astrobase). The AI exit cycle is now visible (Anthropic’s IPO, Palo Alto Networks buying Applied Compute), and founder conversations on X centre on making agents work in production and on honesty with investors.",
+      "insights": [
+        {
+          "text": "Repeat founders are raising at record speed. Nuvacore, eight months old and founded by the team that sold Nuvia to Qualcomm, raised more than $200M at a valuation above $2.2B.",
+          "refs": [
+            {
+              "label": "Radar: Nuvacore",
+              "url": "#radar-nuvacore-series-a"
+            },
+            {
+              "label": "TechCrunch",
+              "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/"
+            }
+          ]
+        },
+        {
+          "text": "Compute is the common thread: CPUs for AI agents (Nuvacore), quantum error correction (Riverlane, $140M), GPU-backed debt (CoreWeave, about $4.3B) and data centers in orbit (Starcloud).",
+          "refs": [
+            {
+              "label": "Radar: Riverlane",
+              "url": "#radar-riverlane-series-d"
+            },
+            {
+              "label": "Radar: GPU-backed loans",
+              "url": "#trend-gpu-backed-debt"
+            },
+            {
+              "label": "Trending: space compute",
+              "url": "#trending"
+            }
+          ]
+        },
+        {
+          "text": "The AI exit window is open. Anthropic raised $81.3B in the largest IPO on record (19 Nov), and Palo Alto Networks agreed to buy Applied Compute for $4.5B in stock (18 Nov). Ricardo’s recent LinkedIn posts covered both.",
+          "refs": [
+            {
+              "label": "Radar: Anthropic IPO",
+              "url": "#radar-anthropic-ipo"
+            },
+            {
+              "label": "Radar: Applied Compute",
+              "url": "#radar-panw-applied-compute"
+            },
+            {
+              "label": "LinkedIn Tracker",
+              "url": "#linkedin"
+            }
+          ]
+        },
+        {
+          "text": "Trust is a live topic. Rocket’s shutdown after a collapsed round has founders and investors debating metrics and due diligence. The accounts differ, so both are linked.",
+          "refs": [
+            {
+              "label": "Trending: Rocket",
+              "url": "#trending"
+            },
+            {
+              "label": "TechCrunch",
+              "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
+            }
+          ]
+        }
+      ],
+      "trends": [
+        {
+          "text": "Long-running AI agents: a big opportunity, but still hard to run in production.",
+          "refs": [
+            {
+              "label": "Radar trend",
+              "url": "#trend-agents-production"
+            }
+          ]
+        },
+        {
+          "text": "CPUs return to the AI conversation as agents shift inference workloads.",
+          "refs": [
+            {
+              "label": "Radar trend",
+              "url": "#trend-cpu-comeback"
+            }
+          ]
+        },
+        {
+          "text": "Space as infrastructure: reusable launch and orbital compute.",
+          "refs": [
+            {
+              "label": "Radar trend",
+              "url": "#trend-space-infrastructure"
+            }
+          ]
+        }
+      ],
+      "opportunities": [
+        {
+          "text": "YC alumni raising big rounds: Ziina (YC W21) raised a $52M Series B, a natural fit for RippleTalks’ YC-founder audience.",
+          "refs": [
+            {
+              "label": "Radar: Ziina",
+              "url": "#radar-ziina-series-b"
+            }
+          ]
+        },
+        {
+          "text": "A Latin America angle: Clara’s Series C included Nascent VC, which Clara describes as the organizers of Mexico Tech Week.",
+          "refs": [
+            {
+              "label": "Radar: partnership idea",
+              "url": "#partner-mexico-tech-week"
+            }
+          ]
+        },
+        {
+          "text": "A February 2027 session pairing a repeat founder (Gerard Williams) with a founder who just sold (Yash Patil).",
+          "refs": [
+            {
+              "label": "Founders to watch",
+              "url": "#radar-founder-gerard-williams"
+            }
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "title": "Shortlist two radar founders for February 2027",
+          "detail": "Review Gerard Williams (Nuvacore) and Faisal Toukan (Ziina, YC W21), add them to the Outreach Tracker and generate drafts for human review. Nobody has been contacted.",
+          "refs": [
+            {
+              "label": "Founders to watch",
+              "url": "#radar-founder-gerard-williams"
+            },
+            {
+              "label": "Outreach Tracker",
+              "url": "#outreach"
+            }
+          ]
+        },
+        {
+          "title": "Publish content idea 1 this week",
+          "detail": "\"The second time is different\" connects the largest round found today with Ricardo’s own post about his first 500 no’s. The draft below is a suggestion to edit, not to post as is.",
+          "refs": [
+            {
+              "label": "Content idea 1",
+              "url": "#idea-second-time-founders"
+            }
+          ]
+        },
+        {
+          "title": "Decide on a Latin America partnership lead",
+          "detail": "If a Latin America angle fits the February event, research Mexico Tech Week’s organizers (Nascent VC) as a possible partner before any contact.",
+          "refs": [
+            {
+              "label": "Partnership idea",
+              "url": "#partner-mexico-tech-week"
+            }
+          ]
+        }
+      ]
+    },
+    "contentIdeas": {
+      "status": "live",
+      "statusReason": "Three ideas written on 30 Nov 2026 from today’s news and founder discussions. Drafts are suggestions for Ricardo Garcia-Amaya to review, edit and post himself. Nothing is posted automatically, and no LinkedIn account is accessed.",
+      "lastSuccessfulUpdate": "2026-11-30T14:50:00Z",
+      "lastAttemptAt": "2026-11-30T14:50:00Z",
+      "source": {
+        "name": "This dashboard’s radar, trending topics and public LinkedIn posts",
+        "method": "Written by Grok Bot. No access to any LinkedIn account.",
+        "url": null
+      },
+      "items": [
+        {
+          "id": "idea-second-time-founders",
+          "title": "The second time is different: what repeat founders get that first-timers don’t",
+          "angle": "Contrast Nuvacore (eight months old, $200M+ Series A at a $2.2B+ valuation, founded by the Nuvia team) with the first-time reality: Ricardo’s own 500 investor no’s, and Philip Johnston’s 40 rejections before Starcloud’s Series A.",
+          "whyRelevant": "Ricardo’s public profile describes him as a two-time founder (YC S15), and he wrote about his first 500 no’s on 27 Nov. RippleTalks’ audience is YC and VC-backed founders.",
+          "themes": [
+            "Repeat founders",
+            "Fundraising"
+          ],
+          "sources": [
+            {
+              "label": "TechCrunch: Next-gen CPU startup Nuvacore hits $2.2B valuation",
+              "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+              "type": "news",
+              "publishedAt": "2026-11-30"
+            },
+            {
+              "label": "Ricardo Garcia-Amaya on LinkedIn: what I took away from my first 500 no's",
+              "url": "https://www.linkedin.com/feed/update/urn:li:activity:7532173552909799425/",
+              "type": "linkedin_post",
+              "publishedAt": "2026-11-27T20:08:36Z"
+            },
+            {
+              "label": "The Peel podcast: How Starcloud went $0 to $2.3B in 31 months",
+              "url": "https://www.thespl.it/p/how-starcloud-went-0-to-23b-in-31",
+              "type": "news",
+              "publishedAt": "2026-11-20"
+            }
+          ],
+          "draftPost": "Eight months.\n\nThat’s how long Nuvacore has existed. Today TechCrunch reported it raised more than $200 million in a Series A led by Coatue, at a valuation above $2.2 billion.\n\nIts founders, Gerard Williams, John Bruno and Ram Srinivasan, had already sold their previous startup, Nuvia, to Qualcomm for $1.4 billion in 2021. Their CEO told TechCrunch they are still “very early in the chip design phase.”\n\nCompare that with my first startup: 500 no’s from investors before I understood what “venture-backable” really meant.\n\nThe second time really is different. Investors are betting on a track record as much as on a product.\n\nSo if you’re a first-time founder, the question isn’t “why not me?” It’s “what am I building right now that becomes my track record?”\n\nRepeat founders: what did your first company teach you that made the next one easier?"
+        },
+        {
+          "id": "idea-trust-runway",
+          "title": "Trust is the real runway: what Rocket’s shutdown teaches founders",
+          "angle": "Without taking sides on a disputed story, use Rocket’s collapsed round to talk about what founders control: honest metrics, clean data rooms and telling investors early when something goes wrong.",
+          "whyRelevant": "It is one of the five founder discussions in today’s trending topics. As a founder and investor, Ricardo can speak to both sides of due diligence.",
+          "themes": [
+            "Founder trust",
+            "Fundraising"
+          ],
+          "sources": [
+            {
+              "label": "TechCrunch: Rocket, an Indian rival to Lovable and Replit, is shutting down",
+              "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+              "type": "news",
+              "publishedAt": "2026-11-29"
+            },
+            {
+              "label": "Moneycontrol: Rocket informs users it is shutting down",
+              "url": "https://www.moneycontrol.com/news/business/startup/ai-vibe-coding-startup-rocket-new-informs-users-it-is-shutting-down-by-end-of-year-14091142.html",
+              "type": "news",
+              "publishedAt": null
+            },
+            {
+              "label": "Chandra R. Srikanth (@chandrarsrikant, Moneycontrol) on X",
+              "url": "https://x.com/chandrarsrikant/status/2126951540309307528",
+              "type": "x_post",
+              "publishedAt": "2026-11-29T08:08:58Z"
+            }
+          ],
+          "draftPost": "A startup with a $500 million valuation on the table is shutting down.\n\nRocket, an Indian AI app builder, told users it will close by 31 December after a planned round fell apart. Moneycontrol reported that due diligence found far lower revenue than investors were shown. TechCrunch reports Rocket disputes that and says the round was cancelled after its CEO’s serious medical emergency.\n\nI don’t know which account is right, and I’m not going to judge.\n\nBut as a founder and as an investor, here’s what I take from it:\n\n1. Your metrics are your reputation. Define them the same way every time.\n2. Assume diligence will check everything, because it will.\n3. If something goes wrong, tell your investors first, before they hear it elsewhere.\n\nTrust is the runway you can’t raise more of.\n\nWhat’s the hardest conversation you’ve had with an investor?"
+        },
+        {
+          "id": "idea-chatgpt-four",
+          "title": "ChatGPT turns four: from research preview to the largest IPO on record",
+          "angle": "On 30 Nov 2022 OpenAI introduced ChatGPT as a free research preview. Four years later, Anthropic raised $81.3 billion in the largest IPO on record, and Palo Alto Networks is buying a young AI company for $4.5 billion. What does the next four years look like for founders building with agents?",
+          "whyRelevant": "The anniversary is today. Ricardo’s recent posts on Anthropic’s IPO and Applied Compute were about this same cycle, and founders on X are debating whether agents are ready for production.",
+          "themes": [
+            "AI exits",
+            "AI agents"
+          ],
+          "sources": [
+            {
+              "label": "OpenAI: Introducing ChatGPT (30 Nov 2022)",
+              "url": "https://openai.com/index/chatgpt/",
+              "type": "official",
+              "publishedAt": "2022-11-30"
+            },
+            {
+              "label": "CNBC: Anthropic IPO takeaways",
+              "url": "https://www.cnbc.com/2026/11/19/anthropic-ipo-ant-live-updates.html",
+              "type": "news",
+              "publishedAt": "2026-11-19"
+            },
+            {
+              "label": "Palo Alto Networks press release: to acquire Applied Compute",
+              "url": "https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-to-acquire-applied-compute--bringing-secure-open-weight-ai-to-the-enterprise",
+              "type": "press_release",
+              "publishedAt": "2026-11-18"
+            },
+            {
+              "label": "Aaron Levie (@levie) on X",
+              "url": "https://x.com/levie/status/2127123010494865813",
+              "type": "x_post",
+              "publishedAt": "2026-11-29T19:30:20Z"
+            }
+          ],
+          "draftPost": "Four years ago today, OpenAI introduced ChatGPT as a free “research preview.”\n\nThis month:\n• Anthropic raised $81.3 billion in the largest IPO on record.\n• Palo Alto Networks agreed to buy Applied Compute, a company less than two years old, for $4.5 billion in stock.\n\nThe chatbot era made the headlines. The agent era is where founders are building now, and it is still hard. This weekend Aaron Levie wrote that every agent use case needs integrations, evals and humans in the loop.\n\nThat sounds like the next four years of opportunity to me.\n\nFounders: what’s the one thing your agents still can’t do reliably?"
+        }
+      ]
+    }
+  }
+}
