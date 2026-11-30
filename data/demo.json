@@ -1,0 +1,519 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-28T13:00:00Z",
+  "updatedBy": "demo-file",
+  "dataMode": "demo",
+  "notes": "DEMONSTRATION DATA ONLY. Every name, post, number, date and link in this file is fictional. Links point to example.com. Never copy this into dashboard.json.",
+  "sections": {
+    "trending": {
+      "status": "demo",
+      "statusReason": "Fictional demonstration data for previewing the layout.",
+      "lastSuccessfulUpdate": "2026-01-28T13:00:00Z",
+      "lastAttemptAt": "2026-01-28T13:00:00Z",
+      "source": {
+        "name": "Demonstration file",
+        "method": "Hand-written fictional examples",
+        "url": null
+      },
+      "items": [
+        {
+          "id": "demo-topic-1",
+          "headline": "Example topic: AI agents for small teams",
+          "summary": "Placeholder summary used only to preview the layout. This is not a real topic and no real people are involved.",
+          "founders": [
+            {
+              "name": "Example Founder A",
+              "xHandle": "@example_founder_1",
+              "xProfileUrl": "https://example.com/x/example_founder_1",
+              "verificationNote": "Example only: in live data this explains how the founder was verified."
+            },
+            {
+              "name": "Example Founder G",
+              "xHandle": null,
+              "xProfileUrl": null,
+              "verificationNote": "Example of a founder with no X handle listed."
+            }
+          ],
+          "whyRelevant": "Placeholder text showing where the explanation of relevance to the startup ecosystem will appear.",
+          "sources": [
+            {
+              "label": "Example post on X",
+              "url": "https://example.com/demo/topic-1/post",
+              "type": "x_post",
+              "publishedAt": "2026-01-11T14:00:00Z"
+            },
+            {
+              "label": "Example news article",
+              "url": "https://example.com/demo/topic-1/article",
+              "type": "news",
+              "publishedAt": "2026-01-11T09:00:00Z"
+            }
+          ],
+          "publishedAt": "2026-01-11T14:00:00Z"
+        },
+        {
+          "id": "demo-topic-2",
+          "headline": "Example topic: Seed funding trends",
+          "summary": "Placeholder summary used only to preview the layout. This is not a real topic and no real people are involved.",
+          "founders": [
+            {
+              "name": "Example Founder B",
+              "xHandle": "@example_founder_2",
+              "xProfileUrl": "https://example.com/x/example_founder_2",
+              "verificationNote": "Example only: in live data this explains how the founder was verified."
+            },
+            {
+              "name": "Example Founder H",
+              "xHandle": null,
+              "xProfileUrl": null,
+              "verificationNote": "Example of a founder with no X handle listed."
+            }
+          ],
+          "whyRelevant": "Placeholder text showing where the explanation of relevance to the startup ecosystem will appear.",
+          "sources": [
+            {
+              "label": "Example post on X",
+              "url": "https://example.com/demo/topic-2/post",
+              "type": "x_post",
+              "publishedAt": "2026-01-12T14:00:00Z"
+            },
+            {
+              "label": "Example news article",
+              "url": "https://example.com/demo/topic-2/article",
+              "type": "news",
+              "publishedAt": "2026-01-12T09:00:00Z"
+            }
+          ],
+          "publishedAt": "2026-01-12T14:00:00Z"
+        },
+        {
+          "id": "demo-topic-3",
+          "headline": "Example topic: Open-source developer tools",
+          "summary": "Placeholder summary used only to preview the layout. This is not a real topic and no real people are involved.",
+          "founders": [
+            {
+              "name": "Example Founder C",
+              "xHandle": "@example_founder_3",
+              "xProfileUrl": "https://example.com/x/example_founder_3",
+              "verificationNote": "Example only: in live data this explains how the founder was verified."
+            },
+            {
+              "name": "Example Founder I",
+              "xHandle": null,
+              "xProfileUrl": null,
+              "verificationNote": "Example of a founder with no X handle listed."
+            }
+          ],
+          "whyRelevant": "Placeholder text showing where the explanation of relevance to the startup ecosystem will appear.",
+          "sources": [
+            {
+              "label": "Example post on X",
+              "url": "https://example.com/demo/topic-3/post",
+              "type": "x_post",
+              "publishedAt": "2026-01-13T14:00:00Z"
+            },
+            {
+              "label": "Example news article",
+              "url": "https://example.com/demo/topic-3/article",
+              "type": "news",
+              "publishedAt": "2026-01-13T09:00:00Z"
+            }
+          ],
+          "publishedAt": "2026-01-13T14:00:00Z"
+        },
+        {
+          "id": "demo-topic-4",
+          "headline": "Example topic: Climate tech hardware",
+          "summary": "Placeholder summary used only to preview the layout. This is not a real topic and no real people are involved.",
+          "founders": [
+            {
+              "name": "Example Founder D",
+              "xHandle": "@example_founder_4",
+              "xProfileUrl": "https://example.com/x/example_founder_4",
+              "verificationNote": "Example only: in live data this explains how the founder was verified."
+            },
+            {
+              "name": "Example Founder J",
+              "xHandle": null,
+              "xProfileUrl": null,
+              "verificationNote": "Example of a founder with no X handle listed."
+            }
+          ],
+          "whyRelevant": "Placeholder text showing where the explanation of relevance to the startup ecosystem will appear.",
+          "sources": [
+            {
+              "label": "Example post on X",
+              "url": "https://example.com/demo/topic-4/post",
+              "type": "x_post",
+              "publishedAt": "2026-01-14T14:00:00Z"
+            },
+            {
+              "label": "Example news article",
+              "url": "https://example.com/demo/topic-4/article",
+              "type": "news",
+              "publishedAt": "2026-01-14T09:00:00Z"
+            }
+          ],
+          "publishedAt": "2026-01-14T14:00:00Z"
+        },
+        {
+          "id": "demo-topic-5",
+          "headline": "Example topic: Founder-led content",
+          "summary": "Placeholder summary used only to preview the layout. This is not a real topic and no real people are involved.",
+          "founders": [
+            {
+              "name": "Example Founder E",
+              "xHandle": "@example_founder_5",
+              "xProfileUrl": "https://example.com/x/example_founder_5",
+              "verificationNote": "Example only: in live data this explains how the founder was verified."
+            },
+            {
+              "name": "Example Founder K",
+              "xHandle": null,
+              "xProfileUrl": null,
+              "verificationNote": "Example of a founder with no X handle listed."
+            }
+          ],
+          "whyRelevant": "Placeholder text showing where the explanation of relevance to the startup ecosystem will appear.",
+          "sources": [
+            {
+              "label": "Example post on X",
+              "url": "https://example.com/demo/topic-5/post",
+              "type": "x_post",
+              "publishedAt": "2026-01-15T14:00:00Z"
+            },
+            {
+              "label": "Example news article",
+              "url": "https://example.com/demo/topic-5/article",
+              "type": "news",
+              "publishedAt": "2026-01-15T09:00:00Z"
+            }
+          ],
+          "publishedAt": "2026-01-15T14:00:00Z"
+        }
+      ]
+    },
+    "ycombinator": {
+      "status": "demo",
+      "statusReason": "Fictional demonstration data for previewing the layout.",
+      "lastSuccessfulUpdate": "2026-01-28T13:00:00Z",
+      "lastAttemptAt": "2026-01-28T13:00:00Z",
+      "source": {
+        "name": "Demonstration file",
+        "method": "Hand-written fictional examples",
+        "url": null
+      },
+      "items": [
+        {
+          "id": "demo-yc-1",
+          "sourceType": "x",
+          "text": "Example post text. This is a fictional placeholder, not a real Y Combinator post.",
+          "summary": "Example summary of a fictional post, used to preview the layout.",
+          "url": "https://example.com/demo/yc/1",
+          "publishedAt": "2026-01-19T14:00:00Z",
+          "metrics": {
+            "likeCount": 100,
+            "repostCount": 10,
+            "replyCount": 5,
+            "quoteCount": 1
+          }
+        },
+        {
+          "id": "demo-yc-2",
+          "sourceType": "x",
+          "text": "Example post text. This is a fictional placeholder, not a real Y Combinator post.",
+          "summary": "Example summary of a fictional post, used to preview the layout.",
+          "url": "https://example.com/demo/yc/2",
+          "publishedAt": "2026-01-18T14:00:00Z",
+          "metrics": {
+            "likeCount": 200,
+            "repostCount": 20,
+            "replyCount": 10,
+            "quoteCount": 2
+          }
+        },
+        {
+          "id": "demo-yc-3",
+          "sourceType": "x",
+          "text": "Example post text. This is a fictional placeholder, not a real Y Combinator post.",
+          "summary": "Example summary of a fictional post, used to preview the layout.",
+          "url": "https://example.com/demo/yc/3",
+          "publishedAt": "2026-01-17T14:00:00Z",
+          "metrics": {
+            "likeCount": 300,
+            "repostCount": 30,
+            "replyCount": 15,
+            "quoteCount": 3
+          }
+        },
+        {
+          "id": "demo-yc-4",
+          "sourceType": "x",
+          "text": "Example post text. This is a fictional placeholder, not a real Y Combinator post.",
+          "summary": "Example summary of a fictional post, used to preview the layout.",
+          "url": "https://example.com/demo/yc/4",
+          "publishedAt": "2026-01-16T14:00:00Z",
+          "metrics": {
+            "likeCount": null,
+            "repostCount": null,
+            "replyCount": null,
+            "quoteCount": null
+          }
+        },
+        {
+          "id": "demo-yc-5",
+          "sourceType": "blog",
+          "text": "",
+          "summary": "Example of how a YC blog article is labelled when the blog RSS fallback is used.",
+          "url": "https://example.com/demo/yc/5",
+          "publishedAt": "2026-01-15T14:00:00Z",
+          "metrics": null
+        }
+      ]
+    },
+    "founders": {
+      "status": "demo",
+      "statusReason": "Fictional demonstration data for previewing the layout.",
+      "lastSuccessfulUpdate": "2026-01-28T13:00:00Z",
+      "lastAttemptAt": "2026-01-28T13:00:00Z",
+      "source": {
+        "name": "Demonstration file",
+        "method": "Hand-written fictional examples",
+        "url": null
+      },
+      "items": [
+        {
+          "id": "demo-founder-1",
+          "fullName": "Example Founder 1",
+          "role": "Co-founder & CEO",
+          "company": "Example Startup 1",
+          "industry": "AI software",
+          "recentNews": "Placeholder: in live data this describes a recent, sourced achievement or announcement.",
+          "whyInteresting": "Placeholder: why this founder's journey would interest students and aspiring entrepreneurs.",
+          "suggestedTopic": "Example talk title: From idea to first customers",
+          "profileUrl": "https://example.com/demo/founder-1",
+          "profileUrlType": "linkedin",
+          "sources": [
+            {
+              "label": "Example source article",
+              "url": "https://example.com/demo/founder-1/source",
+              "publishedAt": "2026-01-06T14:00:00Z"
+            }
+          ],
+          "priority": "high",
+          "priorityReason": "Placeholder: the reasoning behind this recommended priority.",
+          "availabilityNote": "Example only. Not contacted; availability and willingness to attend are not confirmed."
+        },
+        {
+          "id": "demo-founder-2",
+          "fullName": "Example Founder 2",
+          "role": "Co-founder & CEO",
+          "company": "Example Startup 2",
+          "industry": "Fintech",
+          "recentNews": "Placeholder: in live data this describes a recent, sourced achievement or announcement.",
+          "whyInteresting": "Placeholder: why this founder's journey would interest students and aspiring entrepreneurs.",
+          "suggestedTopic": "Example talk title: From idea to first customers",
+          "profileUrl": "https://example.com/demo/founder-2",
+          "profileUrlType": "website",
+          "sources": [
+            {
+              "label": "Example source article",
+              "url": "https://example.com/demo/founder-2/source",
+              "publishedAt": "2026-01-07T14:00:00Z"
+            }
+          ],
+          "priority": "high",
+          "priorityReason": "Placeholder: the reasoning behind this recommended priority.",
+          "availabilityNote": "Example only. Not contacted; availability and willingness to attend are not confirmed."
+        },
+        {
+          "id": "demo-founder-3",
+          "fullName": "Example Founder 3",
+          "role": "Co-founder & CEO",
+          "company": "Example Startup 3",
+          "industry": "Health tech",
+          "recentNews": "Placeholder: in live data this describes a recent, sourced achievement or announcement.",
+          "whyInteresting": "Placeholder: why this founder's journey would interest students and aspiring entrepreneurs.",
+          "suggestedTopic": "Example talk title: From idea to first customers",
+          "profileUrl": "https://example.com/demo/founder-3",
+          "profileUrlType": "linkedin",
+          "sources": [
+            {
+              "label": "Example source article",
+              "url": "https://example.com/demo/founder-3/source",
+              "publishedAt": "2026-01-08T14:00:00Z"
+            }
+          ],
+          "priority": "medium",
+          "priorityReason": "Placeholder: the reasoning behind this recommended priority.",
+          "availabilityNote": "Example only. Not contacted; availability and willingness to attend are not confirmed."
+        },
+        {
+          "id": "demo-founder-4",
+          "fullName": "Example Founder 4",
+          "role": "Co-founder & CEO",
+          "company": "Example Startup 4",
+          "industry": "Education",
+          "recentNews": "Placeholder: in live data this describes a recent, sourced achievement or announcement.",
+          "whyInteresting": "Placeholder: why this founder's journey would interest students and aspiring entrepreneurs.",
+          "suggestedTopic": "Example talk title: From idea to first customers",
+          "profileUrl": "https://example.com/demo/founder-4",
+          "profileUrlType": "website",
+          "sources": [
+            {
+              "label": "Example source article",
+              "url": "https://example.com/demo/founder-4/source",
+              "publishedAt": "2026-01-09T14:00:00Z"
+            }
+          ],
+          "priority": "medium",
+          "priorityReason": "Placeholder: the reasoning behind this recommended priority.",
+          "availabilityNote": "Example only. Not contacted; availability and willingness to attend are not confirmed."
+        },
+        {
+          "id": "demo-founder-5",
+          "fullName": "Example Founder 5",
+          "role": "Co-founder & CEO",
+          "company": "Example Startup 5",
+          "industry": "Climate tech",
+          "recentNews": "Placeholder: in live data this describes a recent, sourced achievement or announcement.",
+          "whyInteresting": "Placeholder: why this founder's journey would interest students and aspiring entrepreneurs.",
+          "suggestedTopic": "Example talk title: From idea to first customers",
+          "profileUrl": null,
+          "profileUrlType": "unavailable",
+          "sources": [
+            {
+              "label": "Example source article",
+              "url": "https://example.com/demo/founder-5/source",
+              "publishedAt": "2026-01-10T14:00:00Z"
+            }
+          ],
+          "priority": "low",
+          "priorityReason": "Placeholder: the reasoning behind this recommended priority.",
+          "availabilityNote": "Example only. Not contacted; availability and willingness to attend are not confirmed."
+        }
+      ]
+    },
+    "linkedin": {
+      "status": "demo",
+      "statusReason": "Fictional demonstration data for previewing the layout.",
+      "lastSuccessfulUpdate": "2026-01-28T13:00:00Z",
+      "lastAttemptAt": "2026-01-28T13:00:00Z",
+      "source": {
+        "name": "Demonstration file",
+        "method": "Hand-written fictional examples",
+        "url": null
+      },
+      "trackers": [
+        {
+          "id": "demo-person",
+          "kind": "person",
+          "profileUrl": "https://example.com/demo/linkedin-profile",
+          "profileName": "Example Person (fictional)",
+          "profileRole": "Example headline",
+          "status": "demo",
+          "statusReason": "Fictional demonstration tracker for a personal profile.",
+          "lastSuccessfulUpdate": "2026-01-28T13:00:00Z",
+          "lastAttemptAt": "2026-01-28T13:00:00Z",
+          "accessMode": "manual",
+          "source": {
+            "name": "Demonstration file",
+            "method": "Hand-written fictional examples",
+            "url": null
+          },
+          "accessExplanation": "Example of the access explanation text for a personal profile.",
+          "previousSuccessfulPostIds": [
+            "demo-li-p2",
+            "demo-li-p3"
+          ],
+          "newPostsSinceLastSuccessfulUpdate": 1,
+          "items": [
+            {
+              "id": "demo-li-p1",
+              "url": "https://example.com/demo/linkedin-post-p1",
+              "publishedAt": "2026-01-24T14:00:00Z",
+              "summary": null,
+              "text": "Example post text written for the demonstration file.\n\nThis is a second paragraph, so you can see how line breaks are kept on the card.\n\nNothing here is a real LinkedIn post.",
+              "metrics": {
+                "reactionCount": 41,
+                "commentCount": 4,
+                "repostCount": 1
+              }
+            },
+            {
+              "id": "demo-li-p2",
+              "url": "https://example.com/demo/linkedin-post-p2",
+              "publishedAt": "2026-01-23T14:00:00Z",
+              "summary": null,
+              "text": "Example post text for a fictional person profile. Real cards show the post's own words, not a summary.",
+              "metrics": {
+                "reactionCount": 42,
+                "commentCount": 5,
+                "repostCount": null
+              }
+            },
+            {
+              "id": "demo-li-p3",
+              "url": "https://example.com/demo/linkedin-post-p3",
+              "publishedAt": "2026-01-22T14:00:00Z",
+              "summary": null,
+              "text": "Example post text with no engagement numbers recorded, so every metric shows as Unavailable.",
+              "metrics": {
+                "reactionCount": null,
+                "commentCount": null,
+                "repostCount": null
+              }
+            }
+          ]
+        },
+        {
+          "id": "demo-company",
+          "kind": "company",
+          "profileUrl": "https://example.com/demo/company/linkedin-page",
+          "profileName": "Example Company (fictional)",
+          "profileRole": "Company Page",
+          "status": "demo",
+          "statusReason": "Fictional demonstration tracker for a company page.",
+          "lastSuccessfulUpdate": "2026-01-28T13:00:00Z",
+          "lastAttemptAt": "2026-01-28T13:00:00Z",
+          "accessMode": "manual",
+          "source": {
+            "name": "Demonstration file",
+            "method": "Hand-written fictional examples",
+            "url": null
+          },
+          "accessExplanation": "Example of the access explanation text for a company page.",
+          "previousSuccessfulPostIds": null,
+          "newPostsSinceLastSuccessfulUpdate": null,
+          "items": [
+            {
+              "id": "demo-li-c1",
+              "url": "https://example.com/demo/linkedin-post-c1",
+              "publishedAt": "2026-01-25T15:00:00Z",
+              "summary": null,
+              "text": "Example company page post for the demonstration file.\n\nIt is fictional and only shows the layout.",
+              "metrics": {
+                "reactionCount": 18,
+                "commentCount": 2,
+                "repostCount": 3
+              }
+            },
+            {
+              "id": "demo-li-c2",
+              "url": "https://example.com/demo/linkedin-post-c2",
+              "publishedAt": "2026-01-21T15:00:00Z",
+              "summary": null,
+              "text": "Another fictional company page post with no recorded engagement.",
+              "metrics": {
+                "reactionCount": null,
+                "commentCount": null,
+                "repostCount": null
+              }
+            }
+          ]
+        }
+      ],
+      "items": []
+    }
+  }
+}

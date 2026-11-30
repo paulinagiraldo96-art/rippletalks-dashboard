@@ -1,0 +1,98 @@
+{
+  "_instructions": [
+    "EXAMPLE ONLY. This file is never shown on the dashboard. All values below are placeholders.",
+    "The LinkedIn section has two trackers: Ricardo Garcia-Amaya's personal profile (first) and the RippleTalks Company Page (second). Record each one separately. Do not assume their posts are the same, and never copy one tracker's posts into the other.",
+    "To add posts, edit ONLY the tracker you are updating inside sections.linkedin.trackers in data/dashboard.json. Leave the other tracker exactly as it is.",
+    "Before replacing a tracker's items: copy the ids of that tracker's CURRENT items into its previousSuccessfulPostIds (so the dashboard can count new posts).",
+    "'text' is the ACTUAL post, copied word for word, including its line breaks (write them as \\n in JSON). Do not write a summary or a third-person retelling ('The post says...', 'He writes...').",
+    "'summary' is not used when 'text' is present. Leave it null. If you do not have the post text, leave 'text' null and the card will say 'Post text unavailable'.",
+    "Use the post's real link for 'url'. A simple, stable 'id' is the post link itself or the urn in the link.",
+    "Dates must be ISO-8601 in UTC, e.g. 2026-11-29T15:00:00Z (that is 10:00 AM in Bogota). If you only know the day, use 2026-11-29.",
+    "Only fill in metrics you can actually see on the post. Otherwise leave them as null (shown as Unavailable, never 0). Never guess.",
+    "Keep at most 5 items per tracker, newest first. Set that tracker's status to 'live' and its lastSuccessfulUpdate and lastAttemptAt to the time you saved the file.",
+    "Then update the section-level fields: status 'live' if any tracker is live; lastSuccessfulUpdate and lastAttemptAt = the most recent tracker values; statusReason = one sentence per tracker. Keep the section-level 'items' as [] (posts live inside trackers)."
+  ],
+  "linkedin": {
+    "status": "live",
+    "statusReason": "EXAMPLE: Ricardo Garcia-Amaya's personal profile has two recorded posts. The RippleTalks Company Page has none recorded yet.",
+    "lastSuccessfulUpdate": "2026-12-01T15:00:00Z",
+    "lastAttemptAt": "2026-12-01T15:00:00Z",
+    "source": {
+      "name": "LinkedIn (manually recorded, two trackers)",
+      "method": "Each tracker names the profile or page it follows. LinkedIn is not scraped and this page never contacts LinkedIn.",
+      "url": null
+    },
+    "trackers": [
+      {
+        "id": "ricardo-garcia-amaya",
+        "kind": "person",
+        "profileUrl": "https://www.linkedin.com/in/ricardogarciaamaya/",
+        "profileName": "Ricardo Garcia-Amaya",
+        "profileRole": "EXAMPLE: the headline as shown on the profile",
+        "status": "live",
+        "statusReason": "EXAMPLE: Posts recorded by hand on 1 Dec 2026.",
+        "lastSuccessfulUpdate": "2026-12-01T15:00:00Z",
+        "lastAttemptAt": "2026-12-01T15:00:00Z",
+        "accessMode": "manual",
+        "accessExplanation": "EXAMPLE: Recorded by hand. LinkedIn is not scraped and no LinkedIn API is called.",
+        "source": {
+          "name": "LinkedIn (manually recorded)",
+          "method": "Posts are copied into this file by a person. LinkedIn is not scraped and no LinkedIn API is called.",
+          "url": "https://www.linkedin.com/in/ricardogarciaamaya/"
+        },
+        "previousSuccessfulPostIds": [
+          "example-post-id-2"
+        ],
+        "newPostsSinceLastSuccessfulUpdate": 1,
+        "items": [
+          {
+            "id": "example-post-id-1",
+            "url": "https://example.com/replace-with-the-real-linkedin-post-link-1",
+            "publishedAt": "2026-11-30T14:00:00Z",
+            "summary": null,
+            "text": "EXAMPLE: the first line of the post, exactly as written.\n\nEXAMPLE: the next paragraph, exactly as written.",
+            "metrics": {
+              "reactionCount": null,
+              "commentCount": null,
+              "repostCount": null
+            }
+          },
+          {
+            "id": "example-post-id-2",
+            "url": "https://example.com/replace-with-the-real-linkedin-post-link-2",
+            "publishedAt": "2026-11-25",
+            "summary": null,
+            "text": null,
+            "metrics": {
+              "reactionCount": 120,
+              "commentCount": 8,
+              "repostCount": null
+            }
+          }
+        ]
+      },
+      {
+        "id": "rippletalks-company",
+        "kind": "company",
+        "profileUrl": "https://www.linkedin.com/company/rippletalks-inc/posts/?feedView=all",
+        "profileName": "RippleTalks",
+        "profileRole": "Company Page",
+        "status": "awaiting_first_update",
+        "statusReason": "EXAMPLE: No RippleTalks Company Page posts have been recorded yet.",
+        "lastSuccessfulUpdate": null,
+        "lastAttemptAt": null,
+        "accessMode": "manual",
+        "accessExplanation": "EXAMPLE: Still recorded by hand. The prepared Community Management API script is switched off.",
+        "source": {
+          "name": "LinkedIn (manually recorded)",
+          "method": "Posts are copied into this file by a person. LinkedIn is not scraped and no LinkedIn API is called.",
+          "url": "https://www.linkedin.com/company/rippletalks-inc/posts/?feedView=all"
+        },
+        "previousSuccessfulPostIds": null,
+        "newPostsSinceLastSuccessfulUpdate": null,
+        "items": []
+      }
+    ],
+    "items": []
+  }
+}

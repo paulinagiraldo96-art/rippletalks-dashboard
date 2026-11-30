@@ -1,0 +1,540 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-11-29T20:58:27Z",
+  "updatedBy": "grok-bot-manual",
+  "dataMode": "live",
+  "notes": "First live fill, done by Grok Bot on request on 29 Nov 2026. This was a one-off manual research run, not the daily routine (which is not set up yet). X posts were read through Grok Bot's authorised X access (not the paid X API). Founder research used public web sources. Nothing was invented. Fields that could not be verified are null. On 29 Nov 2026 after the fill, the Rocket topic summary was edited to include TechCrunch's report that Rocket disputes the revenue figures and attributes the cancelled round to the co-founder's medical emergency. Post IDs, dates and other items were not changed.",
+  "sections": {
+    "trending": {
+      "status": "live",
+      "statusReason": "Five topics from posts by tech founders and operators on X, collected on 29 Nov 2026. Two topics include some posts from 28 Nov, as noted in their summaries.",
+      "lastSuccessfulUpdate": "2026-11-29T20:58:27Z",
+      "lastAttemptAt": "2026-11-29T20:58:27Z",
+      "source": {
+        "name": "Public posts on X",
+        "method": "Collected by Grok Bot using its authorised X access (not the paid X API), one-off manual run",
+        "url": "https://x.com"
+      },
+      "items": [
+        {
+          "id": "x-2127123010494865813",
+          "headline": "Long-running AI agents: big opportunity, still hard to run in production",
+          "summary": "a16z's Martin Casado posted (28 Nov) that agents are still not ready for generalized, long-running tasks, listing problems such as context rot, forgetfulness, unreliable scheduled tasks, flaky third-party integrations, reward hacking and manual upgrades. Box CEO Aaron Levie quoted it today, arguing that agent platforms will emerge for almost every domain of work, but that each use case needs integrations, evals, human-in-the-loop decisions and change management, creating a lot of forward-deployed engineering work. Y Combinator also published (28 Nov) a Full Stack episode on YC Labs' persistent agent harness, QM.",
+          "founders": [
+            {
+              "name": "Aaron Levie",
+              "xHandle": "@levie",
+              "xProfileUrl": "https://x.com/levie",
+              "verificationNote": "X bio reads 'ceo @box'. The bio names him as CEO of Box; it does not use the word founder."
+            }
+          ],
+          "whyRelevant": "Moving agents from demos to dependable, long-running work is where much of today's applied-AI startup opportunity sits: vertical agent platforms, evaluation tooling, integrations and implementation services.",
+          "sources": [
+            {
+              "label": "Aaron Levie (@levie) on X",
+              "url": "https://x.com/levie/status/2127123010494865813",
+              "type": "x_post",
+              "publishedAt": "2026-11-29T19:30:20Z"
+            },
+            {
+              "label": "Martin Casado (@martin_casado) on X, the post Levie quoted (28 Nov)",
+              "url": "https://x.com/martin_casado/status/2126750247309426780",
+              "type": "x_post",
+              "publishedAt": "2026-11-28T18:49:06Z"
+            },
+            {
+              "label": "Y Combinator (@ycombinator) on X: Full Stack episode on persistent agents (28 Nov)",
+              "url": "https://x.com/ycombinator/status/2126719032439292126",
+              "type": "x_post",
+              "publishedAt": "2026-11-28T16:45:04Z"
+            }
+          ],
+          "publishedAt": "2026-11-29T19:30:20Z"
+        },
+        {
+          "id": "x-2127109161745895732",
+          "headline": "\"Speedrunning enshittification\": founders debate competition and trust among AI platforms",
+          "summary": "Epic Games founder and CEO Tim Sweeney posted that AI companies are speedrunning enshittification and anticompetitive behaviour, but argued that AI is an intensely competitive market with several independent players, so developers should stay vigilant and vocal and switch providers quickly. He cited 'the Anthropic nerfing and Google account ban hell' as test cases. Sunny Madra quoted it, saying that a vibrant, competitive open-source ecosystem keeps everything in balance, and Elon Musk quoted the post with 'Fair points'. Separately, Ruby on Rails creator DHH asked whether Opus 5.5 had been nerfed after seeing unusual mistakes.",
+          "founders": [
+            {
+              "name": "Tim Sweeney",
+              "xHandle": "@TimSweeneyEpic",
+              "xProfileUrl": "https://x.com/TimSweeneyEpic",
+              "verificationNote": "X bio reads 'Epic Games founder and CEO.'"
+            },
+            {
+              "name": "Sunny Madra",
+              "xHandle": "@sundeep",
+              "xProfileUrl": "https://x.com/sundeep",
+              "verificationNote": "X bio says he co-founded Definitive (acquired by Groq), Autonomic (acquired by Ford) and Xtreme Labs (acquired by Pivotal/VMware). His current role per the bio is VP at Nvidia."
+            }
+          ],
+          "whyRelevant": "Startups building on third-party AI models depend on stable quality, fair access and the ability to switch providers. Pricing, model changes and account policies are now strategic risks for founders.",
+          "sources": [
+            {
+              "label": "Tim Sweeney (@TimSweeneyEpic) on X",
+              "url": "https://x.com/TimSweeneyEpic/status/2127109161745895732",
+              "type": "x_post",
+              "publishedAt": "2026-11-29T18:35:18Z"
+            },
+            {
+              "label": "Sunny Madra (@sundeep) quoting Sweeney on X",
+              "url": "https://x.com/sundeep/status/2127111490205573415",
+              "type": "x_post",
+              "publishedAt": "2026-11-29T18:44:33Z"
+            },
+            {
+              "label": "Elon Musk (@elonmusk) quoting Sweeney on X",
+              "url": "https://x.com/elonmusk/status/2127117166172377465",
+              "type": "x_post",
+              "publishedAt": "2026-11-29T19:07:06Z"
+            },
+            {
+              "label": "DHH (@dhh) on X: was Opus 5.5 nerfed?",
+              "url": "https://x.com/dhh/status/2127133986421981644",
+              "type": "x_post",
+              "publishedAt": "2026-11-29T20:13:57Z"
+            }
+          ],
+          "publishedAt": "2026-11-29T18:35:18Z"
+        },
+        {
+          "id": "x-2127105354647642279",
+          "headline": "AI and the shape of companies: fewer pure managers, and who gets control",
+          "summary": "Boom Supersonic founder and CEO Blake Scholl posted that 'middle managers are cooked' and that great companies will no longer have pure managers or executives, quoting a post that said 'Looks like Pilots are safe according to Grok.' Hiten Shah warned that the same AI that could give people more control over their lives could also enable 'the most controlling employers in history', adding that it is still early enough to choose which kinds of companies get built. He was quoting a new essay by Li Jin, previously a co-founder of the venture firm Variant, on how much the world itself must change for new technology visions to materialise.",
+          "founders": [
+            {
+              "name": "Blake Scholl",
+              "xHandle": "@bscholl",
+              "xProfileUrl": "https://x.com/bscholl",
+              "verificationNote": "X bio reads 'Founder/CEO @boomsupersonic'."
+            },
+            {
+              "name": "Hiten Shah",
+              "xHandle": "@hnshah",
+              "xProfileUrl": "https://x.com/hnshah",
+              "verificationNote": "X bio reads 'Founder & CEO building SaaS for 20+ years. Built Crazy Egg (2005), KISSmetrics (2008), Nira (2020).'"
+            },
+            {
+              "name": "Li Jin",
+              "xHandle": "@ljin18",
+              "xProfileUrl": "https://x.com/ljin18",
+              "verificationNote": "X bio reads 'prev: cofounder @VariantFund' (a past co-founder of a venture firm)."
+            }
+          ],
+          "whyRelevant": "How AI changes team structure, management layers and employee autonomy affects how startups hire, organise and compete, and what kinds of companies founders choose to build.",
+          "sources": [
+            {
+              "label": "Blake Scholl (@bscholl) on X",
+              "url": "https://x.com/bscholl/status/2127105354647642279",
+              "type": "x_post",
+              "publishedAt": "2026-11-29T18:20:10Z"
+            },
+            {
+              "label": "Hiten Shah (@hnshah) on X",
+              "url": "https://x.com/hnshah/status/2127114621102461229",
+              "type": "x_post",
+              "publishedAt": "2026-11-29T18:57:00Z"
+            },
+            {
+              "label": "Li Jin (@ljin18) on X: essay announcement",
+              "url": "https://x.com/ljin18/status/2127065554968039834",
+              "type": "x_post",
+              "publishedAt": "2026-11-29T15:42:01Z"
+            }
+          ],
+          "publishedAt": "2026-11-29T18:20:10Z"
+        },
+        {
+          "id": "x-2126746126858739860",
+          "headline": "Data centers in orbit? Founders push back on Yann LeCun's skepticism about space compute",
+          "summary": "Starcloud co-founder and CEO Philip Johnston posted a point-by-point rebuttal of Yann LeCun's case against orbital data centers, arguing that LeCun used the International Space Station as an unrealistic benchmark and overestimated radiator mass, solar-panel area, spacecraft mass and launch costs. Elon Musk replied criticising LeCun. These posts are from 28 Nov (previous day). Today, Musk posted that SpaceX's Colossus 2 is being connected to the TVA grid at half a megavolt to add almost a gigawatt of power, a reminder of how much energy AI compute now needs.",
+          "founders": [
+            {
+              "name": "Philip Johnston",
+              "xHandle": "@PhilipJohnston",
+              "xProfileUrl": "https://x.com/PhilipJohnston",
+              "verificationNote": "X bio reads 'Co-Founder & CEO of @Starcloud_ | Co-Founder & CEO of @FermiExplorer'."
+            }
+          ],
+          "whyRelevant": "Energy, not only chips, is becoming a bottleneck for AI. Startups are exploring new answers, from orbital compute to on-site power, and investors are debating whether the economics work.",
+          "sources": [
+            {
+              "label": "Philip Johnston (@PhilipJohnston) on X: rebuttal to LeCun (28 Nov)",
+              "url": "https://x.com/PhilipJohnston/status/2126746126858739860",
+              "type": "x_post",
+              "publishedAt": "2026-11-28T18:32:44Z"
+            },
+            {
+              "label": "Elon Musk (@elonmusk) reply on X (28 Nov)",
+              "url": "https://x.com/elonmusk/status/2126786762378977454",
+              "type": "x_post",
+              "publishedAt": "2026-11-28T21:14:12Z"
+            },
+            {
+              "label": "Elon Musk (@elonmusk) on X: Colossus 2 power connection (29 Nov)",
+              "url": "https://x.com/elonmusk/status/2127108500866126131",
+              "type": "x_post",
+              "publishedAt": "2026-11-29T18:32:41Z"
+            }
+          ],
+          "publishedAt": "2026-11-28T18:32:44Z"
+        },
+        {
+          "id": "x-2126951540309307528",
+          "headline": "Rocket's shutdown puts founder honesty and investor due diligence in the spotlight",
+          "summary": "Rocket (formerly DhiWise), an Indian AI 'vibe coding' app builder, told users it is shutting down by 31 December. Moneycontrol's Chandra R. Srikanth posted that a proposed $40-50 million raise at about a $500 million valuation collapsed after EY's financial due diligence reportedly found annual recurring revenue in the single-digit millions, versus the roughly $60 million presented to investors. TechCrunch reported that Rocket, backed by Accel and Salesforce Ventures, disputes that revenue account. Rocket says there was no mismatch, that diligence was incomplete, and that investors cancelled the round after co-founder and CEO Vishal Virani had a serious medical emergency in late September, leaving the company with only a couple of months of runway. Nischal Shetty, founder of WazirX and Shardeum, quoted the Moneycontrol post, called for supporting Indian startups, and urged entrepreneurs to be honest with VCs. Angel investor Sanket Shah wrote that, if the reported discrepancies are true, it is unacceptable.",
+          "founders": [
+            {
+              "name": "Nischal Shetty",
+              "xHandle": "@NischalShetty",
+              "xProfileUrl": "https://x.com/NischalShetty",
+              "verificationNote": "X bio reads 'Founder @WazirXIndia @Shardeum'."
+            }
+          ],
+          "whyRelevant": "A live case of how reported metrics, investor due diligence and founder circumstances can decide whether a funding round closes, even in a hot sector like AI coding tools. Rocket and Moneycontrol give different accounts, so both are linked.",
+          "sources": [
+            {
+              "label": "Chandra R. Srikanth (@chandrarsrikant, Moneycontrol) on X",
+              "url": "https://x.com/chandrarsrikant/status/2126951540309307528",
+              "type": "x_post",
+              "publishedAt": "2026-11-29T08:08:58Z"
+            },
+            {
+              "label": "Moneycontrol: Rocket informs users it is shutting down",
+              "url": "https://www.moneycontrol.com/news/business/startup/ai-vibe-coding-startup-rocket-new-informs-users-it-is-shutting-down-by-end-of-year-14091142.html",
+              "type": "news",
+              "publishedAt": null
+            },
+            {
+              "label": "TechCrunch (@TechCrunch) on X",
+              "url": "https://x.com/TechCrunch/status/2127064813691904240",
+              "type": "x_post",
+              "publishedAt": "2026-11-29T15:39:05Z"
+            },
+            {
+              "label": "TechCrunch: Rocket, an Indian rival to Lovable and Replit, is shutting down",
+              "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+              "type": "news",
+              "publishedAt": "2026-11-29"
+            },
+            {
+              "label": "Nischal Shetty (@NischalShetty) on X",
+              "url": "https://x.com/NischalShetty/status/2126967376629674328",
+              "type": "x_post",
+              "publishedAt": "2026-11-29T09:11:54Z"
+            },
+            {
+              "label": "Sanket Shah (@_sankyy) on X",
+              "url": "https://x.com/_sankyy/status/2126974194307227690",
+              "type": "x_post",
+              "publishedAt": "2026-11-29T09:38:59Z"
+            }
+          ],
+          "publishedAt": "2026-11-29T08:08:58Z"
+        }
+      ]
+    },
+    "ycombinator": {
+      "status": "live",
+      "statusReason": "The five most recent original posts from @ycombinator, read from X on 29 Nov 2026. Retweets are excluded, as are short thread follow-ups that only contained a link. Metrics are the public counts X returned at that moment.",
+      "lastSuccessfulUpdate": "2026-11-29T20:58:27Z",
+      "lastAttemptAt": "2026-11-29T20:58:27Z",
+      "source": {
+        "name": "Y Combinator on X (@ycombinator)",
+        "method": "Collected by a scheduled Grok Bot routine using its authorised X access. Fallback: YC blog RSS (items labelled as blog posts).",
+        "url": "https://x.com/ycombinator",
+        "fallbackUrl": "https://www.ycombinator.com/blog/feed"
+      },
+      "items": [
+        {
+          "id": "x-2126719032439292126",
+          "sourceType": "x",
+          "text": "The way people work with AI agents is starting to change. Instead of an agent living on one person’s computer and handling one task at a time, teams can now give persistent agents access to shared tools, context, and workflows so they can operate more like coworkers inside the organization.\n\nOn Full Stack, Josh and Regan walk through how YC Labs thinks about this new kind of agent harness, using QM, the open-source system they built internally, as an example.\n\nThey show how agents can work across Slack and internal systems, why giving them goals and context matters as much as giving them tools, and how the role of the human starts to shift from doing every task directly to setting direction, reviewing work, and stepping in when something goes off track.\n\n00:00 — How YC Uses Agents at Work\n01:13 — What a Persistent Agent Harness Looks Like\n03:08 — Using Agents Inside Slack\n05:17 — Giving Agents Goals and Compute Budgets\n08:01 — What Teams Use Agents For\n09:47 — Where Agents Still Break Down\n12:01 — How the Engineer’s Job Is Changing",
+          "summary": "A new Full Stack episode: YC Labs' Josh and Regan show how teams can give persistent AI agents shared tools, context and workflows so they work more like coworkers, using QM, the open-source agent system YC built internally. The thread's follow-up post links the YouTube video 'We Built An AI Coworker At YC That You Can Use For Free'.",
+          "url": "https://x.com/ycombinator/status/2126719032439292126",
+          "publishedAt": "2026-11-28T16:45:04Z",
+          "metrics": {
+            "likeCount": 488,
+            "repostCount": 54,
+            "replyCount": 87,
+            "quoteCount": 14,
+            "bookmarkCount": 457,
+            "impressionCount": 54427
+          }
+        },
+        {
+          "id": "x-2126027889695228228",
+          "sourceType": "x",
+          "text": "happy thanksgiving fam",
+          "summary": "A short Thanksgiving greeting from Y Combinator.",
+          "url": "https://x.com/ycombinator/status/2126027889695228228",
+          "publishedAt": "2026-11-26T18:58:43Z",
+          "metrics": {
+            "likeCount": 1686,
+            "repostCount": 83,
+            "replyCount": 107,
+            "quoteCount": 6,
+            "bookmarkCount": 28,
+            "impressionCount": 53024
+          }
+        },
+        {
+          "id": "x-2125560146629914733",
+          "sourceType": "x",
+          "text": "Startup School is coming to the UK!\n\nHear directly from @paulg, @garrytan, and founders from @posthog, @Starcloud_, and @GoCardless.\n\nAnd join the best builders and hackers from across Europe for a day of talks and sessions with YC partners in London on February 6. https://t.co/HrzEa0po9y",
+          "summary": "Announces Startup School in London on 6 February with @paulg, @garrytan, sessions with YC partners, and founders from PostHog, Starcloud and GoCardless. A follow-up post in the thread links to the application page for Startup School Europe.",
+          "url": "https://x.com/ycombinator/status/2125560146629914733",
+          "publishedAt": "2026-11-25T12:00:04Z",
+          "metrics": {
+            "likeCount": 914,
+            "repostCount": 89,
+            "replyCount": 79,
+            "quoteCount": 23,
+            "bookmarkCount": 373,
+            "impressionCount": 98433
+          }
+        },
+        {
+          "id": "x-2125245555978928381",
+          "sourceType": "x",
+          "text": "On November 21, 2026, @boomsupersonic (W16) fired their prototype engine core for the first time. \n\nThey're developing a shared core for two products: Superpower, a natural-gas turbine for AI data centers, and Symphony, the engine intended for the Overture supersonic airliner. The turbine business could help fund Overture while giving Symphony years of real-world operating data before it ever flies.\n\nIn this episode of Hard Tech, Boom founder and CEO @bscholl shows @snowmaker around their new Superpower Superfactory in Colorado and explains how they’re building a jet engine from scratch.\n\nOn the factory floor, we explore in-house manufacturing, the challenge of making turbine blades survive extreme heat, and the custom software Boom uses to design and iterate on engine parts.\n\n00:00 — Boom’s New Engine Core\n01:37 — Why They Built Their Own Engine\n03:37 — How AI Could Fund Supersonic Flight\n06:27 — The Turbine Supply Bottleneck\n08:45 — Inside the Superpower Superfactory\n11:04 — Making Blades for Extreme Heat\n12:21 — Software, Speed, and Small Teams\n13:59 — First Fire and What’s Next",
+          "summary": "Hard Tech episode: Boom Supersonic (W16) fired its prototype engine core for the first time on 21 November. Founder and CEO Blake Scholl shows YC's @snowmaker around Superpower Superfactory in Colorado, where one core powers both a natural-gas turbine for AI data centers and the Symphony engine for the Overture airliner.",
+          "url": "https://x.com/ycombinator/status/2125245555978928381",
+          "publishedAt": "2026-11-24T15:10:00Z",
+          "metrics": {
+            "likeCount": 998,
+            "repostCount": 145,
+            "replyCount": 70,
+            "quoteCount": 38,
+            "bookmarkCount": 451,
+            "impressionCount": 215502
+          }
+        },
+        {
+          "id": "x-2124935359314477371",
+          "sourceType": "x",
+          "text": "Tennr (W23) is building a patient orchestration platform that helps healthcare providers move patients through complex referrals, procedures, therapies, and devices faster and with fewer denials.\n\nMuch of that process still runs on faxes, PDFs, and manual admin work, leaving patients waiting weeks or falling through the cracks entirely.\n\nTennr processed more than 10 million patients in the last year and now works across 430,000 referring providers. They now handle a double-digit percentage of complex procedures, therapies, and devices in the U.S.\n\nIn this fireside, co-founder and CEO @TreyHolterman sat down with YC’s @gustaf to talk about nearly giving up after 16 ideas, stepping away from coding to listen to customers, and walking away from three-quarters of the business to focus on referrals. He also covers reliable healthcare AI and selling to providers, from understanding incentives to earning trust and getting software live.\n\n00:00 — What Tennr Does\n04:11 — Finding the Referral Problem\n06:30 — Why Patients Fall Through the Cracks\n09:09 — How Tennr Got Started\n10:50 — 16 Ideas and Nearly Giving Up\n13:50 — What YC Changed\n15:29 — Learning to Talk to Customers\n17:55 — Finding Product-Market Fit\n24:24 — Building the Healthcare Network\n26:36 — Building AI for Healthcare\n30:07 — How to Sell Enterprise Healthcare Software\n35:02 — Going Live With Health Systems",
+          "summary": "Founder fireside with Tennr (W23) co-founder and CEO Trey Holterman: a patient orchestration platform that says it processed more than 10 million patients in the last year. Covers nearly giving up after 16 ideas, learning to talk to customers, and walking away from three-quarters of the business to focus on referrals.",
+          "url": "https://x.com/ycombinator/status/2124935359314477371",
+          "publishedAt": "2026-11-23T18:37:23Z",
+          "metrics": {
+            "likeCount": 87,
+            "repostCount": 11,
+            "replyCount": 20,
+            "quoteCount": 2,
+            "bookmarkCount": 37,
+            "impressionCount": 14228
+          }
+        }
+      ]
+    },
+    "founders": {
+      "status": "live",
+      "statusReason": "Research-based recommendations compiled on 29 Nov 2026 from public sources. Nobody listed has been contacted, and no availability is confirmed.",
+      "lastSuccessfulUpdate": "2026-11-29T20:58:27Z",
+      "lastAttemptAt": "2026-11-29T20:58:27Z",
+      "source": {
+        "name": "Public news, company websites and founder activity on X",
+        "method": "Researched by Grok Bot (web search and page fetches, plus X posts). Every claim links to a source.",
+        "url": null
+      },
+      "items": [
+        {
+          "id": "founder-philip-johnston",
+          "fullName": "Philip Johnston",
+          "role": "Co-Founder & CEO",
+          "company": "Starcloud",
+          "industry": "Space infrastructure / AI compute (orbital data centers)",
+          "recentNews": "Starcloud added a $250 million extension to its Series A in August 2026, valuing the company at $2.3 billion (TechCrunch). On The Peel podcast (20 Nov 2026), Johnston said Starcloud-2 launches in January, and described a tranched Series A that came together after 40 VCs had said no. Starcloud-1 put an NVIDIA H100 GPU into orbit in November 2025.",
+          "whyInteresting": "A second-time founder who went from founding to orbit in 21 months and is debating some of AI's biggest names in public. His story of persistence through dozens of investor rejections, and his clear explanations of the energy limits on AI, suit both founders and students.",
+          "suggestedTopic": "Energy is the new bottleneck: building data centers in space, and raising after 40 VCs said no",
+          "profileUrl": "https://www.starcloud.com",
+          "profileUrlType": "website",
+          "sources": [
+            {
+              "label": "TechCrunch: Starcloud raises $250 million for orbital data centers",
+              "url": "https://techcrunch.com/2026/08/21/starcloud-raises-200-million-for-orbital-data-centers-as-launch-options-dry-up/",
+              "publishedAt": "2026-08-21"
+            },
+            {
+              "label": "The Peel podcast: How Starcloud went $0 to $2.3B in 31 months",
+              "url": "https://www.thespl.it/p/how-starcloud-went-0-to-23b-in-31",
+              "publishedAt": "2026-11-20"
+            },
+            {
+              "label": "Harvard ALI Social Impact Review: Q&A with Philip Johnston",
+              "url": "https://www.sir.advancedleadership.harvard.edu/articles/data-centers-space-powering-ai-beyond-earths-limits",
+              "publishedAt": null
+            },
+            {
+              "label": "Starcloud official website (founders page)",
+              "url": "https://www.starcloud.com",
+              "publishedAt": null
+            },
+            {
+              "label": "Philip Johnston on X: rebuttal to Yann LeCun (28 Nov)",
+              "url": "https://x.com/PhilipJohnston/status/2126746126858739860",
+              "publishedAt": "2026-11-28T18:32:44Z"
+            }
+          ],
+          "priority": "high",
+          "priorityReason": "Recommendation only. A highly topical unicorn founder (AI plus space), already active in YC's founder community (YC's Startup School London announcement features Starcloud founders), and a strong match for RippleTalks' VC-backed audience.",
+          "availabilityNote": "Not contacted. RippleTalks has not invited this founder, and their availability and willingness to attend in February 2027 have not been confirmed."
+        },
+        {
+          "id": "founder-trey-holterman",
+          "fullName": "Trey Holterman",
+          "role": "Co-Founder & CEO",
+          "company": "Tennr",
+          "industry": "Healthcare AI (patient referrals and orchestration)",
+          "recentNews": "In a YC fireside published 23 Nov 2026, Holterman said Tennr processed more than 10 million patients in the last year and works with 430,000 referring providers. On 16 Nov 2026 Tennr announced a pilot with OpenAI to evaluate computer-using agents for prior authorization.",
+          "whyInteresting": "An emerging founder with a very honest journey: nearly two years and 16 ideas without revenue, stepping away from coding to sell, then walking away from about 75% of the business to focus. That journey is practical and inspiring for aspiring entrepreneurs and students, and it shows applied AI solving a real-world problem.",
+          "suggestedTopic": "16 ideas, then focus: finding product-market fit with AI in healthcare",
+          "profileUrl": "https://www.tennr.com",
+          "profileUrlType": "website",
+          "sources": [
+            {
+              "label": "Y Combinator on X: Tennr founder fireside",
+              "url": "https://x.com/ycombinator/status/2124935359314477371",
+              "publishedAt": "2026-11-23T18:37:23Z"
+            },
+            {
+              "label": "Tennr: partnership with OpenAI on computer-using agents",
+              "url": "https://www.tennr.com/resources/tennr-partners-with-openai-computer-using-agents",
+              "publishedAt": "2026-11-18"
+            },
+            {
+              "label": "Dealroom News: key points from the YC fireside",
+              "url": "https://dealroom.co/news/talk-IEJM55NIY0Y-tennrs-trey-holterman-on-closing-healthcares-referral-black-hole/",
+              "publishedAt": "2026-11-25"
+            }
+          ],
+          "priority": "high",
+          "priorityReason": "Recommendation only. A rising YC founder (W23) with a strong learning-focused story, likely more accessible than household-name founders, and currently featured by YC.",
+          "availabilityNote": "Not contacted. RippleTalks has not invited this founder, and their availability and willingness to attend in February 2027 have not been confirmed."
+        },
+        {
+          "id": "founder-blake-scholl",
+          "fullName": "Blake Scholl",
+          "role": "Founder & CEO",
+          "company": "Boom Supersonic",
+          "industry": "Aerospace and energy (supersonic aircraft and gas turbines)",
+          "recentNews": "On 21 Nov 2026 Boom fired its Sprint Core engine prototype for the first time. The core will be shared by Superpower, a 42 MW natural-gas turbine for AI data centers with deliveries targeted for mid-2027, and the Symphony engine for the Overture airliner. YC featured the milestone in a Hard Tech episode on 24 Nov.",
+          "whyInteresting": "An established hard-tech founder (YC W16) who took on engine-building after Rolls-Royce stepped back, and who found an AI-energy business that helps fund supersonic flight. He also posts openly about small teams and how AI changes management, which could make for a lively discussion.",
+          "suggestedTopic": "Small teams, hard tech: building a jet engine from scratch and funding it through AI power",
+          "profileUrl": "https://boomsupersonic.com",
+          "profileUrlType": "website",
+          "sources": [
+            {
+              "label": "AVweb: Boom Supersonic fires prototype engine core for first time",
+              "url": "https://avweb.com/aviation-news/boom-supersonic-fires-proptype-engine/",
+              "publishedAt": "2026-11-23"
+            },
+            {
+              "label": "Aerospace Global News: Boom fires up its engine core",
+              "url": "https://aerospaceglobalnews.com/news/boom-supersonic-symphony-engine-core-first-fire/",
+              "publishedAt": "2026-11-23"
+            },
+            {
+              "label": "Aviation Newsroom: Boom runs its engine core for the first time",
+              "url": "https://www.aviationnewsroom.com/news/boom-supersonic-runs-its-engine-core-for-the-first-time",
+              "publishedAt": "2026-11-22"
+            },
+            {
+              "label": "Y Combinator on X: Boom Hard Tech episode",
+              "url": "https://x.com/ycombinator/status/2125245555978928381",
+              "publishedAt": "2026-11-24T15:10:00Z"
+            }
+          ],
+          "priority": "medium",
+          "priorityReason": "Recommendation only. Very timely and inspiring, but a well-known founder of a large company in an intense engineering phase, so likely harder to secure than an emerging founder.",
+          "availabilityNote": "Not contacted. RippleTalks has not invited this founder, and their availability and willingness to attend in February 2027 have not been confirmed."
+        },
+        {
+          "id": "founder-freddy-vega",
+          "fullName": "Freddy Vega",
+          "role": "Co-Founder & CEO",
+          "company": "Platzi",
+          "industry": "Education technology (online tech school, Latin America)",
+          "recentNews": "On 20 Nov 2026 Vega recorded a live podcast with Nico Orellana in Santiago, Chile, on entrepreneurship and AI. Platzi describes itself as Latin America's largest online tech school, with more than 7 million students. Per Platzi, it was the first Latin American company selected by Y Combinator (2015), and Vega was named Forbes Colombia Entrepreneur of the Year in 2024.",
+          "whyInteresting": "A Latin American founder whose company Platzi became, per Platzi, the first Latin American company selected by Y Combinator, and now educates millions of people in technology and AI.",
+          "suggestedTopic": "Building a global tech company from Latin America in the age of AI",
+          "profileUrl": "https://platzi.com",
+          "profileUrlType": "website",
+          "sources": [
+            {
+              "label": "Platzi event page: Nico Orellana × Freddy Vega live podcast (20 Nov 2026)",
+              "url": "https://platzi.com/eventos/nico-orellana-freddy-vega-podcast-en-vivo/",
+              "publishedAt": "2026-11-20"
+            },
+            {
+              "label": "Platzi official website",
+              "url": "https://platzi.com",
+              "publishedAt": null
+            }
+          ],
+          "priority": "medium",
+          "priorityReason": "Recommendation only. Excellent fit for students and aspiring founders and offers a Latin American perspective. I found no source on Platzi's valuation, so the fit with RippleTalks' unicorn-founder audience is less certain.",
+          "availabilityNote": "Not contacted. RippleTalks has not invited this founder, and their availability and willingness to attend in February 2027 have not been confirmed."
+        },
+        {
+          "id": "founder-carl-pei",
+          "fullName": "Carl Pei",
+          "role": "Co-Founder & CEO",
+          "company": "Nothing",
+          "industry": "Consumer electronics and AI-native hardware",
+          "recentNews": "Nothing's first AI-native device, the Ear (note) recording earbuds and case, launches on 8 Dec 2026 (Bloomberg, 23 Nov). Pei said Nothing has generated more than $2 billion in revenue since its first product in 2022 and will focus more on the US in 2027 (9to5Google, 24 Nov). Nothing raised a $200 million Series C at a $1.3 billion valuation in September 2025 (TechCrunch).",
+          "whyInteresting": "He co-founded OnePlus and then started Nothing from scratch. He talks candidly about brand building, hardware economics and the coming AI hardware cycle, including in a long podcast with David Senra released today.",
+          "suggestedTopic": "Creating 'irrational love': building a hardware brand for the AI era",
+          "profileUrl": "https://nothing.tech",
+          "profileUrlType": "website",
+          "sources": [
+            {
+              "label": "Bloomberg: Nothing to launch Ear (note) with AI recording",
+              "url": "https://www.bloomberg.com/news/articles/2026-11-23/phone-maker-nothing-to-launch-ear-note-earbuds-and-case-with-ai-recording",
+              "publishedAt": "2026-11-23"
+            },
+            {
+              "label": "9to5Google: Nothing confirms smartphone launches and US focus for 2027",
+              "url": "https://9to5google.com/2026/11/24/nothing-smartphones-focus-2027/",
+              "publishedAt": "2026-11-24"
+            },
+            {
+              "label": "TechCrunch: Nothing closes $200M Series C",
+              "url": "https://techcrunch.com/2025/09/15/nothing-closes-200m-series-c-led-by-tiger-global-plans-ai-first-device-launch/",
+              "publishedAt": "2025-09-15"
+            },
+            {
+              "label": "Carl Pei on X: about the David Senra conversation",
+              "url": "https://x.com/getpeid/status/2127084464706896115",
+              "publishedAt": "2026-11-29T16:57:10Z"
+            }
+          ],
+          "priority": "low",
+          "priorityReason": "Recommendation only. A compelling unicorn founder story, but he is a high-profile founder in the middle of a product launch cycle, so likely the hardest of the five to secure. Worth approaching only if the higher-priority options do not work out.",
+          "availabilityNote": "Not contacted. RippleTalks has not invited this founder, and their availability and willingness to attend in February 2027 have not been confirmed."
+        }
+      ]
+    },
+    "linkedin": {
+      "status": "awaiting_first_update",
+      "statusReason": "No LinkedIn posts have been recorded yet. Add them to this file by hand (see README, section 'Updating the LinkedIn tracker').",
+      "lastSuccessfulUpdate": null,
+      "lastAttemptAt": null,
+      "source": {
+        "name": "LinkedIn (manually recorded)",
+        "method": "Posts are copied into this file by a person. LinkedIn is not scraped and no LinkedIn API is called.",
+        "url": "https://www.linkedin.com/in/ricardogarciaamaya/"
+      },
+      "profileUrl": "https://www.linkedin.com/in/ricardogarciaamaya/",
+      "profileName": "Ricardo Garcia-Amaya",
+      "profileRole": "Co-founder, RippleTalks",
+      "accessMode": "manual",
+      "accessExplanation": "Reading a member's posts automatically needs LinkedIn's r_member_social permission, which is closed to new requests. This is a personal profile, so the Company Page API does not apply.",
+      "previousSuccessfulPostIds": null,
+      "newPostsSinceLastSuccessfulUpdate": null,
+      "items": []
+    }
+  }
+}

@@ -1,0 +1,10 @@
+# Files Git should never upload to GitHub.
+.env
+.env.*
+# ...but DO keep the empty template, it has no secrets in it.
+!.env.example
+node_modules/
+.DS_Store
+.netlify/
+# Local screenshots. Never upload them; Netlify would publish them.
+preview/
