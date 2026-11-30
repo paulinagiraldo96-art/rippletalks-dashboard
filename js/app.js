@@ -903,7 +903,9 @@ function renderTracker(t, index) {
     el('div', { className: 'tracker-head' },
       el('div', {},
         el('p', { className: 'card-rank' }, isCompanyUrl(t.raw.profileUrl) || t.raw.kind === 'company' ? 'COMPANY PAGE' : 'PERSONAL PROFILE'),
-        el('h3', { id: headingId }, trackerLabel(t))),
+        el('h3', { id: headingId }, trackerLabel(t)),
+        // One short status line for a live tracker (e.g. how recent the latest post is).
+        t.status === 'live' && hasText(t.statusReason) ? el('p', { className: 'hint card-sub' }, t.statusReason) : null),
       el('div', { className: 'section-status' },
         statusBadge(t.status),
         el('span', {}, 'Last successful update: ', dateOrUnavailable(t.lastSuccessfulUpdate, { exampleDate: t.isDemo }, 'Never')),
@@ -956,6 +958,7 @@ function trackerPanel(t) {
 function accessModeLabel(mode) {
   if (mode === 'manual') return 'manually maintained data file';
   if (mode === 'official_api') return 'LinkedIn Community Management API (official, read on the server)';
+  if (mode === 'buffer') return 'Buffer (read-only)';
   return hasText(mode) ? String(mode) : 'unknown';
 }
 
@@ -983,25 +986,35 @@ function countNewPosts(s) {
 
 function renderLinkedInCard(item, index, s) {
   const m = item.metrics && typeof item.metrics === 'object' ? item.metrics : {};
-  const metricDefs = [['Reactions', m.reactionCount], ['Comments', m.commentCount], ['Reposts', m.repostCount]];
-  // The card shows the post's own words ("text"), with its line breaks kept (CSS pre-wrap).
-  // "summary" is never shown in place of the post, and text is never made up from it.
+  const fromBuffer = s.raw.accessMode === 'buffer';
+  // Buffer cards: reactions / comments / impressions. Older files: reactions / comments / reposts.
+  const metricDefs = fromBuffer
+    ? [['Reactions', m.reactionCount], ['Comments', m.commentCount], ['Impressions', m.impressionCount]]
+    : [['Reactions', m.reactionCount], ['Comments', m.commentCount], ['Reposts', m.repostCount]];
+  // Older files (e.g. the 29 Nov archive) carry the post's own words in "text" (shown with
+  // line breaks kept). Buffer-fed files carry only our short "summary" of what the post is about.
+  const body = hasText(item.text) ? el('p', { className: 'card-text post-text' }, item.text)
+    : hasText(item.summary) ? el('p', { className: 'card-text' }, item.summary)
+    : unavailableText('Post summary unavailable');
+  const metricsLabel = fromBuffer ? 'Engagement'
+    : s.raw.accessMode === 'official_api' ? 'Engagement (not requested from the LinkedIn API)'
+    : 'Engagement (only if visible to the person who recorded it)';
   return el('article', { className: 'card' },
     el('div', { className: 'card-head' },
       el('p', { className: 'card-rank' }, `POST ${index + 1}`),
       el('span', { className: 'card-date' }, dateOrUnavailable(item.publishedAt, { exampleDate: s.isDemo }))),
-    hasText(item.text) ? el('p', { className: 'card-text post-text' }, item.text) : unavailableText('Post text unavailable'),
-    field(s.raw.accessMode === 'official_api'
-      ? 'Engagement (not requested from the LinkedIn API)'
-      : 'Engagement (only if visible to the person who recorded it)',
+    body,
+    field(metricsLabel,
       el('div', { className: 'metrics' }, metricDefs.map(([label, value]) => {
         const shown = formatMetric(value);
         return el('div', { className: 'metric' },
           el('span', { className: 'metric-label' }, label),
           shown ? el('span', { className: 'metric-value' }, shown) : unavailableText());
       }))),
+    fromBuffer ? el('p', { className: 'hint card-sub' }, 'Metrics via Buffer, updated ',
+      dateOrUnavailable(item.metricsUpdatedAt, { exampleDate: s.isDemo })) : null,
     el('div', { className: 'card-actions' },
-      safeUrl(item.url) ? externalLink(item.url, 'Open post on LinkedIn ↗', 'link-btn') : field('Link', unavailableText())));
+      safeUrl(item.url) ? externalLink(item.url, fromBuffer ? 'View on LinkedIn ↗' : 'Open post on LinkedIn ↗', 'link-btn') : field('Link', unavailableText())));
 }
 
 /* ---------- 7. Loading indicators, notices and announcements ---------- */

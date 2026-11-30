@@ -5,7 +5,7 @@ A simple, professional web dashboard for **RippleTalks** that gathers founder an
 1. **Daily Trending Tech Topics**: five topics tech founders are discussing on X.
 2. **Y Combinator Updates**: the five latest posts from [@ycombinator](https://x.com/ycombinator).
 3. **Potential Guest Founders (February 2027)**: five research-based founder suggestions for a future RippleTalks event.
-4. **LinkedIn Activity Tracker**: two trackers, each with up to five latest posts recorded by hand: [Ricardo Garcia-Amaya's personal profile](https://www.linkedin.com/in/ricardogarciaamaya/) and the [RippleTalks LinkedIn Company Page](https://www.linkedin.com/company/rippletalks-inc/posts/?feedView=all). Cards show each post's own text.
+4. **LinkedIn Activity Tracker**: two trackers, each with the five latest posts read from Buffer (read-only): [Ricardo Garcia-Amaya's personal profile](https://www.linkedin.com/in/ricardogarciaamaya/) and the [RippleTalks LinkedIn Company Page](https://www.linkedin.com/company/rippletalks-inc/posts/?feedView=all). Each card shows a short summary we write, the date, a link to the post on LinkedIn, and reactions, comments and impressions from Buffer.
 5. **Daily Intelligence Brief**: a short executive summary of each briefing: key insights, emerging trends, business opportunities and exactly three recommended actions. Every point links to the item or source it is based on.
 6. **Startup & Founder Radar**: verified funding rounds, founders to watch, exits/IPOs, emerging trends, possible partnership leads (ideas only, nobody contacted) and future event topics, each with sources.
 7. **LinkedIn Content Ideas**: post ideas for RippleTalks based on the day's data, each with a draft post to edit and copy.
@@ -66,7 +66,7 @@ Every section in the data file has a `status`. The page uses it to choose the la
 
 **Demonstration mode.** The **Demo layout** switch in the header (OFF by default) loads `data/demo.json` instead of the live file. That file contains only fictional content ("Example Founder", "Example Startup", example.com links, dates marked "example date"). While it is on, a striped **DEMONSTRATION DATA** banner stays at the top of the screen and every card has a **DEMONSTRATION DATA** label. Demo content is never mixed into the live sections.
 
-Current state: the first live fill was done by Grok Bot on request on 29 Nov 2026 (`updatedBy: grok-bot-manual`). Trending topics, Y Combinator and guest founders are `live`. LinkedIn has two trackers: Ricardo Garcia-Amaya's personal profile has five posts recorded by hand (29 Nov 2026), and the RippleTalks Company Page tracker is still `awaiting_first_update`. A daily routine now runs every morning around 9:00 AM Pacific Time. It has not yet replaced this 29 Nov 2026 fill. LinkedIn still only changes when posts are recorded by hand.
+Current state: the first live fill was done by Grok Bot on request on 29 Nov 2026 (`updatedBy: grok-bot-manual`). Trending topics, Y Combinator and guest founders are `live`. LinkedIn has two trackers, both `live` and read from Buffer (read-only) on 30 Nov 2026 in the preview: Ricardo Garcia-Amaya's personal profile and the RippleTalks Company Page (its latest post is from 20 Oct 2026). A daily routine now runs every morning around 9:00 AM Pacific Time. It has not yet replaced this 29 Nov 2026 fill. LinkedIn changes only when the Buffer read is run (section 7).
 
 ---
 
@@ -100,7 +100,7 @@ data/history/2026-11-29.json   the briefing saved on 29 Nov 2026 (an exact copy 
 4. **A failed run writes nothing.** If the update failed and `dashboard.json` was not replaced, do not create or overwrite that day's history file.
 5. Add the date to `data/history/index.json` (`date`, `file` = `"YYYY-MM-DD.json"`, `generatedAt`), keeping the list sorted. **Never list a date whose file does not exist**, and never invent a day.
 6. A day with no file is simply shown as "no briefing saved".
-7. **LinkedIn:** it still only changes when someone records posts by hand (section 7). A past day shows whatever LinkedIn data was in that day's snapshot.
+7. **LinkedIn:** it changes only when the Buffer read is run (section 7). A past day shows whatever LinkedIn data was in that day's snapshot.
 
 > **Important:** a daily routine now runs every morning around 9:00 AM Pacific Time. On a successful update of the three research sections it writes that Bogotá day’s history file and updates `index.json`. A failed run writes no history file. LinkedIn-only edits do not rewrite history. Netlify is not connected yet, so a new day is saved in the project but is not on a public site until this repository is imported in Netlify.
 
@@ -176,7 +176,14 @@ No environment variables or API keys are needed for the site itself.
 
 ---
 
-## 7. Updating the LinkedIn tracker (manual, by design)
+## 7. Updating the LinkedIn tracker
+
+**Since 30 Nov 2026 (preview): Buffer, read-only.** Both trackers are filled from the Buffer account where Ricardo's profile and the RippleTalks Page are connected. Only read tools are used (`list_posts`, `get_post`); nothing is posted or changed in Buffer. For each tracker the 5 latest sent posts are saved with: `id`, `url` (Buffer's `externalLink`), `publishedAt` (Buffer's `createdAt`), `summary` (one neutral line written by Grok Bot about what the post covers), `metrics` (`reactionCount`, `commentCount`, `impressionCount`) and `metricsUpdatedAt`. `accessMode` is `"buffer"`.
+
+**Why a summary and a link, not the full post:** Buffer's [API Terms](https://buffer.com/legal#api) §4.2(d) say not to "use any content available through the API to populate any other sites". So the public files never store the full post text or media links (LinkedIn media links are signed and expire). Older files, such as the 29 Nov archive, still render their `text` as before.
+
+The manual method below is the fallback if Buffer is unavailable.
+
 
 Since 29 Nov 2026 the LinkedIn section follows **two trackers**, each shown as its own block inside section 04:
 

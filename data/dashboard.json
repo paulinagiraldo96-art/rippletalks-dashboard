@@ -3,7 +3,7 @@
   "generatedAt": "2026-11-30T14:50:00Z",
   "updatedBy": "grok-bot-manual",
   "dataMode": "live",
-  "notes": "First live fill, done by Grok Bot on request on 29 Nov 2026. This was a one-off manual research run, not the daily routine (which is not set up yet). X posts were read through Grok Bot's authorised X access (not the paid X API). Founder research used public web sources. Nothing was invented. Fields that could not be verified are null. On 29 Nov 2026 after the fill, the Rocket topic summary was edited to include TechCrunch's report that Rocket disputes the revenue figures and attributes the cancelled round to the co-founder's medical emergency. Post IDs, dates and other items were not changed. Later on 29 Nov 2026, on request, the LinkedIn tracker target was changed from Ricardo Garcia-Amaya's personal profile to the RippleTalks Company Page (https://www.linkedin.com/company/rippletalks-inc/posts/?feedView=all). No posts were added. Other sections were not changed. On 29 Nov 2026 at about 5:50 PM COT, five LinkedIn posts (text, links and screenshots) that were provided were added to sections.linkedin only. The links are to Ricardo Garcia-Amaya’s personal-profile posts. The tracked page is still the RippleTalks Company Page. generatedAt and the other sections were not changed. The 29 Nov history file was not rewritten. On 29 Nov 2026 the LinkedIn section was split into two trackers (Ricardo Garcia-Amaya’s personal profile and the RippleTalks Company Page). The five pasted posts were moved under Ricardo and are shown as the actual post text, not a paraphrase. Company Page posts were not recorded. generatedAt and the other sections were not changed. History was not rewritten. Ricardo’s tracker headline and location were taken from a screenshot of his profile provided on 29 Nov 2026. PREVIEW (30 Nov 2026): schemaVersion 2 adds sections.brief, sections.radar and sections.contentIdeas, researched by Grok Bot on 30 Nov 2026 from public X news and posts (authorised X access) and public web pages. Every item links its sources. The four existing sections were not re-collected; they still carry their 29 Nov 2026 data and dates. generatedAt was set to the time of this preview fill.",
+  "notes": "First live fill, done by Grok Bot on request on 29 Nov 2026. This was a one-off manual research run, not the daily routine (which is not set up yet). X posts were read through Grok Bot's authorised X access (not the paid X API). Founder research used public web sources. Nothing was invented. Fields that could not be verified are null. On 29 Nov 2026 after the fill, the Rocket topic summary was edited to include TechCrunch's report that Rocket disputes the revenue figures and attributes the cancelled round to the co-founder's medical emergency. Post IDs, dates and other items were not changed. Later on 29 Nov 2026, on request, the LinkedIn tracker target was changed from Ricardo Garcia-Amaya's personal profile to the RippleTalks Company Page (https://www.linkedin.com/company/rippletalks-inc/posts/?feedView=all). No posts were added. Other sections were not changed. On 29 Nov 2026 at about 5:50 PM COT, five LinkedIn posts (text, links and screenshots) that were provided were added to sections.linkedin only. The links are to Ricardo Garcia-Amaya’s personal-profile posts. The tracked page is still the RippleTalks Company Page. generatedAt and the other sections were not changed. The 29 Nov history file was not rewritten. On 29 Nov 2026 the LinkedIn section was split into two trackers (Ricardo Garcia-Amaya’s personal profile and the RippleTalks Company Page). The five pasted posts were moved under Ricardo and are shown as the actual post text, not a paraphrase. Company Page posts were not recorded. generatedAt and the other sections were not changed. History was not rewritten. Ricardo’s tracker headline and location were taken from a screenshot of his profile provided on 29 Nov 2026. PREVIEW (30 Nov 2026): schemaVersion 2 adds sections.brief, sections.radar and sections.contentIdeas, researched by Grok Bot on 30 Nov 2026 from public X news and posts (authorised X access) and public web pages. Every item links its sources. The four existing sections were not re-collected; they still carry their 29 Nov 2026 data and dates. generatedAt was set to the time of this preview fill. PREVIEW (30 Nov 2026, 2026-11-30T17:11:36Z): sections.linkedin now comes from Buffer (read-only). Each card shows a short summary written by Grok Bot, the date, a LinkedIn link and Buffer metrics; full post text is no longer stored in this file.",
   "sections": {
     "trending": {
       "status": "live",
@@ -519,12 +519,12 @@
     },
     "linkedin": {
       "status": "live",
-      "statusReason": "Ricardo Garcia-Amaya’s personal profile has five recorded posts. The RippleTalks Company Page has none recorded yet.",
-      "lastSuccessfulUpdate": "2026-11-29T22:52:05Z",
-      "lastAttemptAt": "2026-11-29T22:52:05Z",
+      "statusReason": "Both trackers read from Buffer (read-only).",
+      "lastSuccessfulUpdate": "2026-11-30T17:11:36Z",
+      "lastAttemptAt": "2026-11-30T17:11:36Z",
       "source": {
-        "name": "LinkedIn (manually recorded, two trackers)",
-        "method": "Each tracker in \"trackers\" names the profile or page it follows and how its posts were recorded. LinkedIn is not scraped and this page never contacts LinkedIn.",
+        "name": "Buffer (read-only, two trackers)",
+        "method": "Read through the Buffer connector. Cards show our own short summary and a link to the post on LinkedIn, not the full post text.",
         "url": null
       },
       "trackers": [
@@ -537,88 +537,84 @@
           "profileLocation": "San Francisco, California, Estados Unidos",
           "profileDetailsNote": "Headline and location as shown on a screenshot of the profile provided on 29 Nov 2026.",
           "status": "live",
-          "statusReason": "Five posts recorded by hand on 29 Nov 2026 from the text, links and screenshots provided for this dashboard. This is not an automatic LinkedIn update.",
-          "lastSuccessfulUpdate": "2026-11-29T22:52:05Z",
-          "lastAttemptAt": "2026-11-29T22:52:05Z",
-          "accessMode": "manual",
-          "accessExplanation": "Recorded by hand on 29 Nov 2026 from the text, links and screenshots provided for this dashboard. LinkedIn was not scraped and no LinkedIn API was called. Each date comes from the number inside the post’s link. LinkedIn does not officially document that, but the dates match the relative ages on the screenshots (1 día, 2 días, 3 días, 4 días, 1 semana). Two posts were marked Editado; the time shown is the original post time. Engagement includes only numbers visible in the screenshots; a missing number is shown as Unavailable, not zero.",
+          "statusReason": "Latest five posts from Buffer.",
+          "lastSuccessfulUpdate": "2026-11-30T17:11:36Z",
+          "lastAttemptAt": "2026-11-30T17:11:36Z",
+          "accessMode": "buffer",
+          "accessExplanation": "Source: Buffer (read-only), summaries written by Grok Bot.",
           "source": {
-            "name": "LinkedIn (manually recorded)",
-            "method": "Posts were copied into this file by a person from text, links and screenshots provided in chat. LinkedIn is not scraped and no LinkedIn API is called.",
+            "name": "Buffer (read-only)",
+            "method": "Read through the Buffer connector. Summaries written by Grok Bot.",
             "url": "https://www.linkedin.com/in/ricardogarciaamaya/"
           },
-          "previousSuccessfulPostIds": null,
-          "newPostsSinceLastSuccessfulUpdate": null,
+          "previousSuccessfulPostIds": [
+            "urn:li:ugcPost:7532237319907725312",
+            "urn:li:activity:7532173552909799425",
+            "urn:li:ugcPost:7531500929523802112",
+            "urn:li:ugcPost:7531130448098328576",
+            "urn:li:ugcPost:7530303940538552320"
+          ],
+          "newPostsSinceLastSuccessfulUpdate": 0,
           "items": [
             {
               "id": "urn:li:ugcPost:7532237319907725312",
-              "url": "https://www.linkedin.com/posts/ricardogarciaamaya_this-week-the-fcc-approved-spacexs-plan-ugcPost-7532237319907725312-nIjn/?utm_source=share&utm_medium=member_desktop&rcm=ACoAADS3RwYB8fA1DCzyg3zmhe2CpSMJn8LQwIw",
+              "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7532237319907725312",
               "publishedAt": "2026-11-28T00:21:59Z",
-              "relativeAgeOnScreenshot": "1 día, as shown on a screenshot provided on 29 Nov 2026",
-              "editedBadgeOnScreenshot": false,
-              "summary": null,
-              "text": "This week, the FCC approved SpaceX's plan to put AI data centers in space. Not a few, up to one million satellites!\n\nThe FCC chairman, Brendan Carr, called it a historic first. The project is called Starmind.\n\nIn February, SpaceX merged with xAI, Elon's AI company, and the two plans actually showed up a few days apart.\n\nThe idea? Satellites running on solar power, talking to each other with lasers, doing AI compute up there instead of down here.\n\nNow, it's not a blank check. The first data center has to be running by 2033, half of them by 2038, all of them by 2040. Miss that, and the license is gone.\n\nAnd the FCC held one piece back. What SpaceX does with the dead satellites? That still needs a yes.\n\nAmazon, Viasat, and the astronomers all tried to stop it. Amazon said it would take SpaceX centuries.\n\nElon's answer? \"Much appreciated. This will be a great asset to America and the world.\"\n\nSpaceX says the first ones could go up as early as 2028.\n\nCan't wait to host Elon and hear all of the behind-the-scenes stories at a future RippleTalks.",
+              "summary": "The FCC's approval of SpaceX's Starmind plan for up to one million AI data-centre satellites, its build deadlines, and the pushback from Amazon, Viasat and astronomers.",
               "metrics": {
-                "reactionCount": 6,
-                "commentCount": null,
-                "repostCount": 1
-              }
+                "reactionCount": 5,
+                "commentCount": 0,
+                "impressionCount": 343
+              },
+              "metricsUpdatedAt": "2026-11-29T19:39:44Z"
             },
             {
               "id": "urn:li:activity:7532173552909799425",
-              "url": "https://www.linkedin.com/feed/update/urn:li:activity:7532173552909799425/",
-              "publishedAt": "2026-11-27T20:08:36Z",
-              "relativeAgeOnScreenshot": "2 días, as shown on a screenshot provided on 29 Nov 2026",
-              "editedBadgeOnScreenshot": true,
-              "summary": null,
-              "text": "What did I take away from my first 500 no's from investors for my first startup?\nHow to think BIGGER.\n\nI took on this challenge throughout my first two years as a startup founder because my first startup idea was not venture-backable.\n\nThe projected numbers could not break $40 million in revenue five years out.\n\nSo when I went out pitching VCs, the expression on their faces said… \"Oh, that's cute, yeah no, that's not venture-backable,\" except unfortunately they would never come out and say it.\n\nSo then I was like… then what the f* IS venture-backable? Like, what am I missing?\n\nEventually I started learning that the magic number was somewhere between $100 million and $200 million a year (back then), but no one will tell you that.\n\nSo that became my thing. I'm like, all right, let's pivot into a business that allows me to get a little bit more. Like, how can we get to $100 million?\n\nSo I pivoted from a $40 million business to a $100 million one.\n\nAnd the moment the math, without stretching it, got to $100 million in revenue by year 5, the VCs' main red flag about the growth and market opportunity went away, and the conversation began to shift to \"OK, great, so then tell me more about…\" this or that.\n\nAnd I was like, oh sh*! A new chapter. I've never gotten this far :)\n\nThat was the lesson from my first 500 no's. The 1000s of no's that followed over the next decade taught me to keep thinking BIGGER and BIGGER.\n\nToday that math has to be $500M to $1B in revenue by year 8.",
+              "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7532173428343078912",
+              "publishedAt": "2026-11-27T20:08:06Z",
+              "summary": "Lessons from the first 500 investor rejections: why a startup needs a far bigger revenue path to be venture-backable, and how that bar has risen since.",
               "metrics": {
                 "reactionCount": 3,
                 "commentCount": 2,
-                "repostCount": null
-              }
+                "impressionCount": 131
+              },
+              "metricsUpdatedAt": "2026-11-29T19:39:44Z"
             },
             {
               "id": "urn:li:ugcPost:7531500929523802112",
-              "url": "https://www.linkedin.com/posts/ricardogarciaamaya_yash-a-23-year-old-just-sold-his-startup-ugcPost-7531500929523802112-3KJv/?utm_source=share&utm_medium=member_desktop&rcm=ACoAADS3RwYB8fA1DCzyg3zmhe2CpSMJn8LQwIw",
+              "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7531500929523802112",
               "publishedAt": "2026-11-25T23:35:50Z",
-              "relativeAgeOnScreenshot": "3 días, as shown on a screenshot provided on 29 Nov 2026",
-              "editedBadgeOnScreenshot": false,
-              "summary": null,
-              "text": "Yash, A 23 year old, just sold his startup for $4.5 Billion!\n\nYash Patil, the co-founder and CEO of Applied Compute, agreed to sell his company to Palo Alto Networks for $4.5 Billion, all in stock.\n\nHe's not some veteran, he actually just finished Stanford with the class of 2025!\n\nWhen ChatGPT came out, he cold-emailed Sam Altman, landed in an OpenAI residency, and ended up on the research that became Codex.\n\nIn May 2025, he left with two OpenAI colleagues, Rhythm Garg and Linden Li.\n\nTheir bet was that companies like JPMorgan would never hand their data to OpenAI or Anthropic, so they would want to train their own models instead.\n\nLess than 18 months later, they hit a hundred million dollars in revenue.\n\nOn November 2nd they raised $350 million at a $3.25 billion valuation.\n\nSixteen days later, Palo Alto came in at $4.5B.\n\nOnce the deal closes, Yash becomes Palo Alto's Co-Chief AI Officer.\n\nCan't wait for Yash to share more behind-the-scenes stories with us when he joins a future RippleTalks.",
+              "summary": "Palo Alto Networks' agreed $4.5B all-stock purchase of Applied Compute, the enterprise AI startup 23-year-old Yash Patil co-founded after leaving OpenAI.",
               "metrics": {
                 "reactionCount": 5,
-                "commentCount": null,
-                "repostCount": null
-              }
+                "commentCount": 0,
+                "impressionCount": 1645
+              },
+              "metricsUpdatedAt": "2026-11-29T19:39:44Z"
             },
             {
               "id": "urn:li:ugcPost:7531130448098328576",
-              "url": "https://www.linkedin.com/posts/ricardogarciaamaya_on-monday-palmer-luckey-the-founder-of-oculus-ugcPost-7531130448098328576-lYl5/?utm_source=share&utm_medium=member_desktop&rcm=ACoAADS3RwYB8fA1DCzyg3zmhe2CpSMJn8LQwIw",
+              "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7531130448098328576",
               "publishedAt": "2026-11-24T23:03:40Z",
-              "relativeAgeOnScreenshot": "4 días, as shown on a screenshot provided on 29 Nov 2026",
-              "editedBadgeOnScreenshot": false,
-              "summary": null,
-              "text": "On Monday Palmer Luckey, the founder of Oculus and co-founder of Anduril, shared with us an awesome reveal!\n\nPalmer started Oculus in 2012, then sold it to Facebook in 2014 for about two billion dollars.\n\nIn his words, that sale \"gave me money for helicopter flight lessons and developing a seastead called SLAB.\"\n\nSLAB is a platform on the ocean designed to last a thousand years, built for American industry, from refining to medical research. It also looks like your neighborhood prepper’s fantasy project.\n\nHe's been designing it with close friends since 2014. By 2017, they valued it at a billion dollars.\n\nHe decided to speak about it now because reporters spotted new funding for it and planned to call SLAB his \"new floating AI datacenter project.\"\n\nHis answer: it's \"way cooler than that, way older than that,\" and \"explicitly designed to make America stronger.\"\n\nCan't wait for Palmer to share more behind-the-scenes stories when he joins us at RippleTalks!",
+              "summary": "Palmer Luckey's reveal of SLAB, the ocean seastead he has been designing since selling Oculus, and why he says it is not an AI data-centre project.",
               "metrics": {
                 "reactionCount": 6,
                 "commentCount": 1,
-                "repostCount": null
-              }
+                "impressionCount": 437
+              },
+              "metricsUpdatedAt": "2026-11-29T19:39:44Z"
             },
             {
               "id": "urn:li:ugcPost:7530303940538552320",
-              "url": "https://www.linkedin.com/posts/ricardogarciaamaya_so-ashton-kutcher-who-has-been-a-two-time-ugcPost-7530303940538552320-f_iP/?utm_source=share&utm_medium=member_desktop&rcm=ACoAADS3RwYB8fA1DCzyg3zmhe2CpSMJn8LQwIw",
-              "publishedAt": "2026-11-22T16:19:25Z",
-              "relativeAgeOnScreenshot": "1 semana, as shown on a screenshot provided on 29 Nov 2026",
-              "editedBadgeOnScreenshot": true,
-              "summary": null,
-              "text": "So Ashton Kutcher, who has been a two-time special guest of ours at RippleTalks (https://www.linkedin.com/company/rippletalks-inc/), was an early believer in Anthropic.\n\nMost people know him as a Hollywood star and a ridiculous good looking guy - at least that is the first thing that hits you at 100 miles an hour when he is right in front of you.\n\nBut for over a decade, Ashton backed founders through Sound Ventures, the firm he co-founded with Guy Oseary.\n\nIn 2023, after meeting Dario at Guy's home, Sound wrote its first check into Anthropic, at a valuation under five billion dollars.\n\nSound kept believing, and invested roughly 435 million dollars in total.\n\nThis week, Anthropic went public in the biggest IPO in history, at a valuation of about 1.5 trillion dollars, and closed its first day of trading up 17 percent.\n\nBloomberg estimated Sound's stake at around seven billion dollars.\n\nHere's Ashton at RippleTalks on AI:\n\"I don't fear AI like I think a lot of other people do. Now, that being said, there's so many security considerations that are necessary.\"\n\nAnd this year, he launched a new early-stage firm with Morgan Beller, backing AI infrastructure, energy and deep tech.\n\nCan't wait for Ashton to share more behind-the-scenes stories of his latest ventures the next time he joins us at RippleTalks!",
+              "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7530303940538552320",
+              "publishedAt": "2026-11-22T16:19:26Z",
+              "summary": "Ashton Kutcher's early Anthropic bet through Sound Ventures, now estimated at about $7B after Anthropic's IPO, with a clip of his RippleTalks comments on AI.",
               "metrics": {
                 "reactionCount": 12,
-                "commentCount": null,
-                "repostCount": null
-              }
+                "commentCount": 0,
+                "impressionCount": 1005
+              },
+              "metricsUpdatedAt": "2026-11-29T19:39:44Z"
             }
           ]
         },
@@ -628,20 +624,81 @@
           "profileUrl": "https://www.linkedin.com/company/rippletalks-inc/posts/?feedView=all",
           "profileName": "RippleTalks",
           "profileRole": "Company Page",
-          "status": "awaiting_first_update",
-          "statusReason": "No RippleTalks Company Page posts have been recorded yet. Company Page posts are recorded separately and are not assumed to be the same as Ricardo Garcia-Amaya’s posts.",
-          "lastSuccessfulUpdate": null,
-          "lastAttemptAt": null,
-          "accessMode": "manual",
-          "accessExplanation": null,
+          "status": "live",
+          "statusReason": "Latest five posts from Buffer. The most recent Page post is from 20 Oct 2026.",
+          "lastSuccessfulUpdate": "2026-11-30T17:11:36Z",
+          "lastAttemptAt": "2026-11-30T17:11:36Z",
+          "accessMode": "buffer",
+          "accessExplanation": "Source: Buffer (read-only), summaries written by Grok Bot.",
           "source": {
-            "name": "LinkedIn (manually recorded)",
-            "method": "Posts are copied into this file by a person. LinkedIn is not scraped and no LinkedIn API is called.",
+            "name": "Buffer (read-only)",
+            "method": "Read through the Buffer connector. Summaries written by Grok Bot.",
             "url": "https://www.linkedin.com/company/rippletalks-inc/posts/?feedView=all"
           },
           "previousSuccessfulPostIds": null,
           "newPostsSinceLastSuccessfulUpdate": null,
-          "items": []
+          "items": [
+            {
+              "id": "urn:li:ugcPost:7518382248060932098",
+              "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7518382248060932098",
+              "publishedAt": "2026-10-20T18:46:52Z",
+              "summary": "A short note that good work is often found in the details.",
+              "metrics": {
+                "reactionCount": 3,
+                "commentCount": 0,
+                "impressionCount": 148
+              },
+              "metricsUpdatedAt": "2026-11-30T00:19:27Z"
+            },
+            {
+              "id": "urn:li:ugcPost:7501336257315401729",
+              "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7501336257315401729",
+              "publishedAt": "2026-09-03T17:52:12Z",
+              "summary": "A short note that the best startup advice is not always the safest.",
+              "metrics": {
+                "reactionCount": 5,
+                "commentCount": 0,
+                "impressionCount": 248
+              },
+              "metricsUpdatedAt": "2026-11-30T00:19:27Z"
+            },
+            {
+              "id": "urn:li:share:7488161942646386689",
+              "url": "https://www.linkedin.com/feed/update/urn:li:share:7488161942646386689",
+              "publishedAt": "2026-07-29T09:22:10Z",
+              "summary": "Sponsor invitation for Reboot, a RippleTalks weekend with 300+ YC founders on 2–4 Oct at Camp Navarro, California.",
+              "metrics": {
+                "reactionCount": 0,
+                "commentCount": 0,
+                "impressionCount": 0
+              },
+              "metricsUpdatedAt": "2026-11-30T00:19:27Z"
+            },
+            {
+              "id": "urn:li:ugcPost:7473803052123045889",
+              "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7473803052123045889",
+              "publishedAt": "2026-06-19T18:25:04Z",
+              "summary": "Clip from the RippleTalks fireside with Zapier founder Wade Foster on automation, AI agents and Zapier's growth.",
+              "metrics": {
+                "reactionCount": 4,
+                "commentCount": 0,
+                "impressionCount": 276
+              },
+              "metricsUpdatedAt": "2026-11-30T00:19:27Z"
+            },
+            {
+              "id": "urn:li:ugcPost:7465827657914474496",
+              "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7465827657914474496",
+              "publishedAt": "2026-05-28T18:13:42Z",
+              "summary": "Clip from the RippleTalks fireside with Tim Draper on winning 30,000 bitcoin at a 2014 US government auction.",
+              "metrics": {
+                "reactionCount": 1,
+                "commentCount": 0,
+                "impressionCount": 165
+              },
+              "metricsUpdatedAt": "2026-11-30T00:19:27Z"
+            }
+          ]
         }
       ],
       "items": []
