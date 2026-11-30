@@ -182,6 +182,8 @@ No environment variables or API keys are needed for the site itself.
 
 **Why a summary and a link, not the full post:** Buffer's [API Terms](https://buffer.com/legal#api) §4.2(d) say not to "use any content available through the API to populate any other sites". So the public files never store the full post text or media links (LinkedIn media links are signed and expire). Older files, such as the 29 Nov archive, still render their `text` as before.
 
+**Analytics (js/linkedin.js).** Each card also shows a category, key takeaway, topics and a repurposing idea (written by Grok Bot), reposts where Buffer has them (Page only; profile reposts are shown as Unavailable), and calculated values: total interactions (available numbers only, marked "partial" if one is missing) and a rank by interaction rate (interactions ÷ impressions; posts under 3 days old are marked "early numbers"). Video posts get a "Show video preview" button that loads LinkedIn's own embed (`www.linkedin.com/embed/...`), so no Buffer media links are stored; `netlify.toml` allows only that frame (`frame-src https://www.linkedin.com`). Below each tracker's posts, "LinkedIn Content Insights" separates observed facts (calculated in the browser) from labelled AI hypotheses and recommendations (`insights` in the tracker), shows the posting rhythm and a "time to post" reminder from `cadence.postDays` (publish dates only), and sums interactions per saved day in `data/history/` (only our numbers; a trend appears after more days). Every field is optional, so a hand-made file with only `summary`, `publishedAt`, `url` and some `metrics` still renders.
+
 The manual method below is the fallback if Buffer is unavailable.
 
 

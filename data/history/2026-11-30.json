@@ -3,7 +3,7 @@
   "generatedAt": "2026-11-30T14:50:00Z",
   "updatedBy": "grok-bot-manual",
   "dataMode": "live",
-  "notes": "First live fill, done by Grok Bot on request on 29 Nov 2026. This was a one-off manual research run, not the daily routine (which is not set up yet). X posts were read through Grok Bot's authorised X access (not the paid X API). Founder research used public web sources. Nothing was invented. Fields that could not be verified are null. On 29 Nov 2026 after the fill, the Rocket topic summary was edited to include TechCrunch's report that Rocket disputes the revenue figures and attributes the cancelled round to the co-founder's medical emergency. Post IDs, dates and other items were not changed. Later on 29 Nov 2026, on request, the LinkedIn tracker target was changed from Ricardo Garcia-Amaya's personal profile to the RippleTalks Company Page (https://www.linkedin.com/company/rippletalks-inc/posts/?feedView=all). No posts were added. Other sections were not changed. On 29 Nov 2026 at about 5:50 PM COT, five LinkedIn posts (text, links and screenshots) that were provided were added to sections.linkedin only. The links are to Ricardo Garcia-Amaya’s personal-profile posts. The tracked page is still the RippleTalks Company Page. generatedAt and the other sections were not changed. The 29 Nov history file was not rewritten. On 29 Nov 2026 the LinkedIn section was split into two trackers (Ricardo Garcia-Amaya’s personal profile and the RippleTalks Company Page). The five pasted posts were moved under Ricardo and are shown as the actual post text, not a paraphrase. Company Page posts were not recorded. generatedAt and the other sections were not changed. History was not rewritten. Ricardo’s tracker headline and location were taken from a screenshot of his profile provided on 29 Nov 2026. PREVIEW (30 Nov 2026): schemaVersion 2 adds sections.brief, sections.radar and sections.contentIdeas, researched by Grok Bot on 30 Nov 2026 from public X news and posts (authorised X access) and public web pages. Every item links its sources. The four existing sections were not re-collected; they still carry their 29 Nov 2026 data and dates. generatedAt was set to the time of this preview fill. PREVIEW (30 Nov 2026, 2026-11-30T17:11:36Z): sections.linkedin now comes from Buffer (read-only). Each card shows a short summary written by Grok Bot, the date, a LinkedIn link and Buffer metrics; full post text is no longer stored in this file.",
+  "notes": "First live fill, done by Grok Bot on request on 29 Nov 2026. This was a one-off manual research run, not the daily routine (which is not set up yet). X posts were read through Grok Bot's authorised X access (not the paid X API). Founder research used public web sources. Nothing was invented. Fields that could not be verified are null. On 29 Nov 2026 after the fill, the Rocket topic summary was edited to include TechCrunch's report that Rocket disputes the revenue figures and attributes the cancelled round to the co-founder's medical emergency. Post IDs, dates and other items were not changed. Later on 29 Nov 2026, on request, the LinkedIn tracker target was changed from Ricardo Garcia-Amaya's personal profile to the RippleTalks Company Page (https://www.linkedin.com/company/rippletalks-inc/posts/?feedView=all). No posts were added. Other sections were not changed. On 29 Nov 2026 at about 5:50 PM COT, five LinkedIn posts (text, links and screenshots) that were provided were added to sections.linkedin only. The links are to Ricardo Garcia-Amaya’s personal-profile posts. The tracked page is still the RippleTalks Company Page. generatedAt and the other sections were not changed. The 29 Nov history file was not rewritten. On 29 Nov 2026 the LinkedIn section was split into two trackers (Ricardo Garcia-Amaya’s personal profile and the RippleTalks Company Page). The five pasted posts were moved under Ricardo and are shown as the actual post text, not a paraphrase. Company Page posts were not recorded. generatedAt and the other sections were not changed. History was not rewritten. Ricardo’s tracker headline and location were taken from a screenshot of his profile provided on 29 Nov 2026. PREVIEW (30 Nov 2026): schemaVersion 2 adds sections.brief, sections.radar and sections.contentIdeas, researched by Grok Bot on 30 Nov 2026 from public X news and posts (authorised X access) and public web pages. Every item links its sources. The four existing sections were not re-collected; they still carry their 29 Nov 2026 data and dates. generatedAt was set to the time of this preview fill. PREVIEW (30 Nov 2026, 2026-11-30T17:11:36Z): sections.linkedin now comes from Buffer (read-only). Each card shows a short summary written by Grok Bot, the date, a LinkedIn link and Buffer metrics; full post text is no longer stored in this file. PREVIEW (2026-11-30T17:48:07Z): LinkedIn analytics added (category, topics, key takeaway, repurposing idea, video embed link, repost counts where Buffer has them, posting-day list for cadence, labelled hypotheses). Still no post text or media URLs.",
   "sections": {
     "trending": {
       "status": "live",
@@ -520,8 +520,8 @@
     "linkedin": {
       "status": "live",
       "statusReason": "Both trackers read from Buffer (read-only).",
-      "lastSuccessfulUpdate": "2026-11-30T17:11:36Z",
-      "lastAttemptAt": "2026-11-30T17:11:36Z",
+      "lastSuccessfulUpdate": "2026-11-30T17:48:07Z",
+      "lastAttemptAt": "2026-11-30T17:48:07Z",
       "source": {
         "name": "Buffer (read-only, two trackers)",
         "method": "Read through the Buffer connector. Cards show our own short summary and a link to the post on LinkedIn, not the full post text.",
@@ -538,8 +538,8 @@
           "profileDetailsNote": "Headline and location as shown on a screenshot of the profile provided on 29 Nov 2026.",
           "status": "live",
           "statusReason": "Latest five posts from Buffer.",
-          "lastSuccessfulUpdate": "2026-11-30T17:11:36Z",
-          "lastAttemptAt": "2026-11-30T17:11:36Z",
+          "lastSuccessfulUpdate": "2026-11-30T17:48:07Z",
+          "lastAttemptAt": "2026-11-30T17:48:07Z",
           "accessMode": "buffer",
           "accessExplanation": "Source: Buffer (read-only), summaries written by Grok Bot.",
           "source": {
@@ -561,9 +561,23 @@
               "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7532237319907725312",
               "publishedAt": "2026-11-28T00:21:59Z",
               "summary": "The FCC's approval of SpaceX's Starmind plan for up to one million AI data-centre satellites, its build deadlines, and the pushback from Amazon, Viasat and astronomers.",
+              "category": "Founder & tech news",
+              "topics": [
+                "Space",
+                "AI infrastructure",
+                "Regulation"
+              ],
+              "keyTakeaway": "Space-based AI compute moved from idea to a licensed plan with hard deadlines.",
+              "repurpose": {
+                "format": "X post",
+                "idea": "A short thread on the Starmind deadlines (2033, 2038, 2040) and what happens if they are missed."
+              },
+              "mediaType": "video",
+              "embedUrl": "https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7532237319907725312?collapsed=1",
               "metrics": {
                 "reactionCount": 5,
                 "commentCount": 0,
+                "repostCount": null,
                 "impressionCount": 343
               },
               "metricsUpdatedAt": "2026-11-29T19:39:44Z"
@@ -573,9 +587,22 @@
               "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7532173428343078912",
               "publishedAt": "2026-11-27T20:08:06Z",
               "summary": "Lessons from the first 500 investor rejections: why a startup needs a far bigger revenue path to be venture-backable, and how that bar has risen since.",
+              "category": "Founder lessons",
+              "topics": [
+                "Fundraising",
+                "Venture capital"
+              ],
+              "keyTakeaway": "Investors back the size of the revenue path; the bar is now about $500M–$1B by year 8.",
+              "repurpose": {
+                "format": "Newsletter",
+                "idea": "A newsletter piece on how the \"venture-backable\" revenue bar has risen, with the 500-rejections story as the opener."
+              },
+              "mediaType": "video",
+              "embedUrl": "https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7532173428343078912?collapsed=1",
               "metrics": {
                 "reactionCount": 3,
                 "commentCount": 2,
+                "repostCount": null,
                 "impressionCount": 131
               },
               "metricsUpdatedAt": "2026-11-29T19:39:44Z"
@@ -585,9 +612,23 @@
               "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7531500929523802112",
               "publishedAt": "2026-11-25T23:35:50Z",
               "summary": "Palo Alto Networks' agreed $4.5B all-stock purchase of Applied Compute, the enterprise AI startup 23-year-old Yash Patil co-founded after leaving OpenAI.",
+              "category": "Founder & tech news",
+              "topics": [
+                "M&A",
+                "Enterprise AI",
+                "Young founders"
+              ],
+              "keyTakeaway": "A focused enterprise-AI team reached a multi-billion-dollar exit in under 18 months.",
+              "repurpose": {
+                "format": "Short video",
+                "idea": "A 60-second explainer of the Applied Compute timeline, from OpenAI exit to the Palo Alto deal."
+              },
+              "mediaType": "video",
+              "embedUrl": "https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7531500929523802112?collapsed=1",
               "metrics": {
                 "reactionCount": 5,
                 "commentCount": 0,
+                "repostCount": null,
                 "impressionCount": 1645
               },
               "metricsUpdatedAt": "2026-11-29T19:39:44Z"
@@ -597,9 +638,22 @@
               "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7531130448098328576",
               "publishedAt": "2026-11-24T23:03:40Z",
               "summary": "Palmer Luckey's reveal of SLAB, the ocean seastead he has been designing since selling Oculus, and why he says it is not an AI data-centre project.",
+              "category": "Founder & tech news",
+              "topics": [
+                "Founder stories",
+                "Deep tech"
+              ],
+              "keyTakeaway": "SLAB is framed as a long-term industry project, not an AI data centre.",
+              "repurpose": {
+                "format": "X post",
+                "idea": "A short X post linking to the SLAB reveal, with the \"way cooler than that\" quote."
+              },
+              "mediaType": "video",
+              "embedUrl": "https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7531130448098328576?collapsed=1",
               "metrics": {
                 "reactionCount": 6,
                 "commentCount": 1,
+                "repostCount": null,
                 "impressionCount": 437
               },
               "metricsUpdatedAt": "2026-11-29T19:39:44Z"
@@ -609,14 +663,73 @@
               "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7530303940538552320",
               "publishedAt": "2026-11-22T16:19:26Z",
               "summary": "Ashton Kutcher's early Anthropic bet through Sound Ventures, now estimated at about $7B after Anthropic's IPO, with a clip of his RippleTalks comments on AI.",
+              "category": "Guest spotlight",
+              "topics": [
+                "Venture capital",
+                "AI",
+                "IPOs",
+                "RippleTalks guests"
+              ],
+              "keyTakeaway": "Early conviction in Anthropic became an estimated $7B stake for Sound Ventures.",
+              "repurpose": {
+                "format": "Newsletter",
+                "idea": "A \"from our stage\" newsletter segment pairing the Anthropic story with the RippleTalks quote on AI."
+              },
+              "mediaType": "video",
+              "embedUrl": "https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7530303940538552320?collapsed=1",
               "metrics": {
                 "reactionCount": 12,
                 "commentCount": 0,
+                "repostCount": null,
                 "impressionCount": 1005
               },
               "metricsUpdatedAt": "2026-11-29T19:39:44Z"
             }
-          ]
+          ],
+          "cadence": {
+            "from": "2026-06-01",
+            "to": "2026-11-30",
+            "postDays": [
+              "2026-11-27",
+              "2026-11-27",
+              "2026-11-25",
+              "2026-11-24",
+              "2026-11-22",
+              "2026-11-21",
+              "2026-11-21",
+              "2026-11-16",
+              "2026-11-04",
+              "2026-10-26",
+              "2026-10-21",
+              "2026-09-28",
+              "2026-09-11",
+              "2026-09-08",
+              "2026-09-01",
+              "2026-08-12",
+              "2026-07-10",
+              "2026-07-07",
+              "2026-07-07",
+              "2026-06-30",
+              "2026-06-22",
+              "2026-06-17",
+              "2026-06-10",
+              "2026-06-04",
+              "2026-06-02"
+            ],
+            "note": "Publish dates of all sent posts Buffer has for this channel in this window (dates only)."
+          },
+          "insights": {
+            "hypotheses": [
+              "The personal lessons post had the highest interaction rate but the fewest impressions. Personal-experience posts may invite more replies than news posts. Five posts are too few to be sure.",
+              "The two posts with a well-known name or a big deal in the first line (Applied Compute, Ashton Kutcher) reached the most people. This may be chance.",
+              "The two newest posts are only a few days old, so their numbers may still grow."
+            ],
+            "recommendations": [
+              "End news-style posts with one direct question; the three news posts drew one comment between them.",
+              "Compare again in a week, once the newest posts have settled, before changing the mix.",
+              "Turn the best-ranked post into the repurposing format suggested on its card."
+            ]
+          }
         },
         {
           "id": "rippletalks-company",
@@ -626,8 +739,8 @@
           "profileRole": "Company Page",
           "status": "live",
           "statusReason": "Latest five posts from Buffer. The most recent Page post is from 20 Oct 2026.",
-          "lastSuccessfulUpdate": "2026-11-30T17:11:36Z",
-          "lastAttemptAt": "2026-11-30T17:11:36Z",
+          "lastSuccessfulUpdate": "2026-11-30T17:48:07Z",
+          "lastAttemptAt": "2026-11-30T17:48:07Z",
           "accessMode": "buffer",
           "accessExplanation": "Source: Buffer (read-only), summaries written by Grok Bot.",
           "source": {
@@ -635,17 +748,35 @@
             "method": "Read through the Buffer connector. Summaries written by Grok Bot.",
             "url": "https://www.linkedin.com/company/rippletalks-inc/posts/?feedView=all"
           },
-          "previousSuccessfulPostIds": null,
-          "newPostsSinceLastSuccessfulUpdate": null,
+          "previousSuccessfulPostIds": [
+            "urn:li:ugcPost:7518382248060932098",
+            "urn:li:ugcPost:7501336257315401729",
+            "urn:li:share:7488161942646386689",
+            "urn:li:ugcPost:7473803052123045889",
+            "urn:li:ugcPost:7465827657914474496"
+          ],
+          "newPostsSinceLastSuccessfulUpdate": 0,
           "items": [
             {
               "id": "urn:li:ugcPost:7518382248060932098",
               "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7518382248060932098",
               "publishedAt": "2026-10-20T18:46:52Z",
               "summary": "A short note that good work is often found in the details.",
+              "category": "Short insight",
+              "topics": [
+                "Craft"
+              ],
+              "keyTakeaway": "Quality comes from attention to detail.",
+              "repurpose": {
+                "format": "Other",
+                "idea": "Pair the line with a behind-the-scenes photo from a RippleTalks event."
+              },
+              "mediaType": "none",
+              "embedUrl": null,
               "metrics": {
                 "reactionCount": 3,
                 "commentCount": 0,
+                "repostCount": 0,
                 "impressionCount": 148
               },
               "metricsUpdatedAt": "2026-11-30T00:19:27Z"
@@ -655,9 +786,21 @@
               "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7501336257315401729",
               "publishedAt": "2026-09-03T17:52:12Z",
               "summary": "A short note that the best startup advice is not always the safest.",
+              "category": "Short insight",
+              "topics": [
+                "Startup advice"
+              ],
+              "keyTakeaway": "Safe advice is not always the best advice for a startup.",
+              "repurpose": {
+                "format": "X post",
+                "idea": "Ask followers for the riskiest advice that worked for them."
+              },
+              "mediaType": "none",
+              "embedUrl": null,
               "metrics": {
                 "reactionCount": 5,
                 "commentCount": 0,
+                "repostCount": 0,
                 "impressionCount": 248
               },
               "metricsUpdatedAt": "2026-11-30T00:19:27Z"
@@ -667,9 +810,22 @@
               "url": "https://www.linkedin.com/feed/update/urn:li:share:7488161942646386689",
               "publishedAt": "2026-07-29T09:22:10Z",
               "summary": "Sponsor invitation for Reboot, a RippleTalks weekend with 300+ YC founders on 2–4 Oct at Camp Navarro, California.",
+              "category": "Event promotion",
+              "topics": [
+                "Events",
+                "Sponsorship"
+              ],
+              "keyTakeaway": "Reboot offered sponsors stage time with 300+ YC founders.",
+              "repurpose": {
+                "format": "Newsletter",
+                "idea": "A post-event Reboot recap for past and future sponsors."
+              },
+              "mediaType": "none",
+              "embedUrl": null,
               "metrics": {
                 "reactionCount": 0,
                 "commentCount": 0,
+                "repostCount": 0,
                 "impressionCount": 0
               },
               "metricsUpdatedAt": "2026-11-30T00:19:27Z"
@@ -679,9 +835,23 @@
               "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7473803052123045889",
               "publishedAt": "2026-06-19T18:25:04Z",
               "summary": "Clip from the RippleTalks fireside with Zapier founder Wade Foster on automation, AI agents and Zapier's growth.",
+              "category": "Event clip",
+              "topics": [
+                "Automation",
+                "AI agents",
+                "RippleTalks guests"
+              ],
+              "keyTakeaway": "Zapier's long bet on automation now positions it for AI agents.",
+              "repurpose": {
+                "format": "Short video",
+                "idea": "Cut a 30-second clip on AI agents for X and Instagram."
+              },
+              "mediaType": "video",
+              "embedUrl": "https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7473803052123045889?collapsed=1",
               "metrics": {
                 "reactionCount": 4,
                 "commentCount": 0,
+                "repostCount": 0,
                 "impressionCount": 276
               },
               "metricsUpdatedAt": "2026-11-30T00:19:27Z"
@@ -691,14 +861,51 @@
               "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7465827657914474496",
               "publishedAt": "2026-05-28T18:13:42Z",
               "summary": "Clip from the RippleTalks fireside with Tim Draper on winning 30,000 bitcoin at a 2014 US government auction.",
+              "category": "Event clip",
+              "topics": [
+                "Venture capital",
+                "Bitcoin",
+                "RippleTalks guests"
+              ],
+              "keyTakeaway": "An oversized 2014 bitcoin auction bid became one of Tim Draper's biggest wins.",
+              "repurpose": {
+                "format": "Short video",
+                "idea": "A short vertical clip of the bitcoin auction story."
+              },
+              "mediaType": "video",
+              "embedUrl": "https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7465827657914474496?collapsed=1",
               "metrics": {
                 "reactionCount": 1,
                 "commentCount": 0,
+                "repostCount": 2,
                 "impressionCount": 165
               },
               "metricsUpdatedAt": "2026-11-30T00:19:27Z"
             }
-          ]
+          ],
+          "cadence": {
+            "from": "2026-06-01",
+            "to": "2026-11-30",
+            "postDays": [
+              "2026-10-20",
+              "2026-09-03",
+              "2026-07-29",
+              "2026-06-19"
+            ],
+            "note": "Publish dates of all sent posts Buffer has for this channel in this window (dates only)."
+          },
+          "insights": {
+            "hypotheses": [
+              "Interaction rates on the Page are close together, so no format clearly wins yet. The long gap since the last post likely matters more than format.",
+              "The Page's posts reach far fewer people than Ricardo's profile posts. Sharing Page posts from the profile may help.",
+              "Buffer reports 0 impressions for the 29 Jul sponsor post. It may not have been shown in the public feed; worth checking on LinkedIn."
+            ],
+            "recommendations": [
+              "Post on the Page again; the last post was on 20 Oct 2026.",
+              "Reuse recent fireside clips from Ricardo's profile on the Page to keep a steadier rhythm.",
+              "Re-share the Page post from Ricardo’s profile on the same day it goes out."
+            ]
+          }
         }
       ],
       "items": []

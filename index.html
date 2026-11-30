@@ -252,12 +252,14 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <p>All times are shown in Bogot&aacute; time (COT, UTC&minus;5).</p>
-      <p>Sources: posts on X and public news sources collected by Grok Bot, and a LinkedIn data file maintained by hand. This website contains no API keys and never contacts X or LinkedIn directly. The outreach tracker is stored only in your browser and never sends messages.</p>
+      <p>Sources: posts on X and public news sources collected by Grok Bot, and LinkedIn post summaries and metrics read from Buffer (read-only). This website contains no API keys and never contacts X or LinkedIn directly. The outreach tracker is stored only in your browser and never sends messages.</p>
       <p class="footer-small">RippleTalks Founder &amp; Tech Intelligence Dashboard &middot; built as a learning project with Grok.</p>
     </div>
   </footer>
 
   <!-- All the logic lives in this file. "defer" means: run it after the page HTML has loaded. -->
+  <!-- LinkedIn cards and insights (uses helpers from app.js when called). -->
+  <script src="js/linkedin.js" defer></script>
   <script src="js/app.js" defer></script>
   <!-- Intelligence features (brief, radar, content ideas, outreach tracker, history). -->
   <script src="js/intel.js" defer></script>

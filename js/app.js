@@ -914,13 +914,18 @@ function renderTracker(t, index) {
     // No empty "Awaiting first update" box for a tracker that has no posts yet;
     // its status badge above already says so. Other notices still show.
     (t.status === 'awaiting_first_update' && t.items.length === 0) ? null : sectionMessage(t),
-    t.items.length ? postList(t) : null);
+    t.items.length ? postList(t) : null,
+    // Analytics for this tracker only (js/linkedin.js): Buffer data or hand-made summary files.
+    // Not shown when every post is old-style hand-copied text.
+    t.items.length && typeof liInsightsPanel === 'function' && t.items.some((i) => !hasText(i.text))
+      ? liInsightsPanel(t, `${trackerLabel(t)} (${t.raw.kind === 'company' || isCompanyUrl(t.raw.profileUrl) ? 'company page' : 'personal profile'})`) : null);
 }
 
 /** The posts of one tracker, in a single readable column. */
 function postList(t) {
+  const stats = typeof liPostStats === 'function' && t.raw && t.raw.accessMode ? liPostStats(t) : null;
   return el('div', { className: 'card-grid post-list' },
-    t.items.map((item, i) => wrapCard(renderLinkedInCard(item, i, t), t)));
+    t.items.map((item, i) => wrapCard(renderLinkedInCard(item, i, t, stats), t)));
 }
 
 /** Profile/page box + new-posts counter. Works for a tracker or an old-style section. */
@@ -984,38 +989,7 @@ function countNewPosts(s) {
   return { count, explanation };
 }
 
-function renderLinkedInCard(item, index, s) {
-  const m = item.metrics && typeof item.metrics === 'object' ? item.metrics : {};
-  const fromBuffer = s.raw.accessMode === 'buffer';
-  // Buffer cards: reactions / comments / impressions. Older files: reactions / comments / reposts.
-  const metricDefs = fromBuffer
-    ? [['Reactions', m.reactionCount], ['Comments', m.commentCount], ['Impressions', m.impressionCount]]
-    : [['Reactions', m.reactionCount], ['Comments', m.commentCount], ['Reposts', m.repostCount]];
-  // Older files (e.g. the 29 Nov archive) carry the post's own words in "text" (shown with
-  // line breaks kept). Buffer-fed files carry only our short "summary" of what the post is about.
-  const body = hasText(item.text) ? el('p', { className: 'card-text post-text' }, item.text)
-    : hasText(item.summary) ? el('p', { className: 'card-text' }, item.summary)
-    : unavailableText('Post summary unavailable');
-  const metricsLabel = fromBuffer ? 'Engagement'
-    : s.raw.accessMode === 'official_api' ? 'Engagement (not requested from the LinkedIn API)'
-    : 'Engagement (only if visible to the person who recorded it)';
-  return el('article', { className: 'card' },
-    el('div', { className: 'card-head' },
-      el('p', { className: 'card-rank' }, `POST ${index + 1}`),
-      el('span', { className: 'card-date' }, dateOrUnavailable(item.publishedAt, { exampleDate: s.isDemo }))),
-    body,
-    field(metricsLabel,
-      el('div', { className: 'metrics' }, metricDefs.map(([label, value]) => {
-        const shown = formatMetric(value);
-        return el('div', { className: 'metric' },
-          el('span', { className: 'metric-label' }, label),
-          shown ? el('span', { className: 'metric-value' }, shown) : unavailableText());
-      }))),
-    fromBuffer ? el('p', { className: 'hint card-sub' }, 'Metrics via Buffer, updated ',
-      dateOrUnavailable(item.metricsUpdatedAt, { exampleDate: s.isDemo })) : null,
-    el('div', { className: 'card-actions' },
-      safeUrl(item.url) ? externalLink(item.url, fromBuffer ? 'View on LinkedIn ↗' : 'Open post on LinkedIn ↗', 'link-btn') : field('Link', unavailableText())));
-}
+// renderLinkedInCard and the LinkedIn insights panel live in js/linkedin.js.
 
 /* ---------- 7. Loading indicators, notices and announcements ---------- */
 
