@@ -6,6 +6,11 @@ A simple, professional web dashboard for **RippleTalks** that gathers founder an
 2. **Y Combinator Updates**: the five latest posts from [@ycombinator](https://x.com/ycombinator).
 3. **Potential Guest Founders (February 2027)**: five research-based founder suggestions for a future RippleTalks event.
 4. **LinkedIn Activity Tracker**: two trackers, each with up to five latest posts recorded by hand: [Ricardo Garcia-Amaya's personal profile](https://www.linkedin.com/in/ricardogarciaamaya/) and the [RippleTalks LinkedIn Company Page](https://www.linkedin.com/company/rippletalks-inc/posts/?feedView=all). Cards show each post's own text.
+5. **Daily Intelligence Brief**: a short executive summary of each briefing: key insights, emerging trends, business opportunities and exactly three recommended actions. Every point links to the item or source it is based on.
+6. **Startup & Founder Radar**: verified funding rounds, founders to watch, exits/IPOs, emerging trends, possible partnership leads (ideas only, nobody contacted) and future event topics, each with sources.
+7. **LinkedIn Content Ideas**: post ideas for RippleTalks based on the day's data, each with a draft post to edit and copy.
+8. **Founder Outreach Tracker**: a private shortlist kept **only in the visitor's own browser** (status, priority, notes and an invitation draft to copy). It never sends anything.
+9. **Historical Intelligence**: recurring themes, founders, radar items and topics across saved days (Today, Last 7 days, Last 30 days or a custom range).
 
 It is built with plain **HTML, CSS and JavaScript**: no framework, no build step, no database and no API keys. It was built as a learning project with Grok (an AI agent) acting as developer, researcher and project manager.
 
@@ -36,7 +41,7 @@ It is built with plain **HTML, CSS and JavaScript**: no framework, no build step
                                                 │
                                                 ▼
                                 Visitor opens the dashboard in a browser
-                                The page reads data/dashboard.json and draws the four sections
+                                The page reads data/dashboard.json and draws all the sections
 ```
 
 - The **browser only reads our own JSON file**. It never contacts X or LinkedIn, so no keys or passwords can leak.
@@ -111,9 +116,10 @@ data/history/2026-11-29.json   the briefing saved on 29 Nov 2026 (an exact copy 
 
 ```
 rippletalks-dashboard/
-├── index.html                       The page structure (header, navigation, the four sections, footer)
+├── index.html                       The page structure (header, navigation, all sections, footer)
 ├── css/styles.css                   All the visual design: colours, fonts, layout, mobile version
 ├── js/app.js                        Loads the JSON, draws the cards, Refresh button, demo switch, day picker, error handling
+├── js/intel.js                      Brief, Radar, Content Ideas, Outreach Tracker (browser storage only) and History
 ├── data/dashboard.json              THE LIVE DATA FILE: the only file the daily update changes
 ├── data/history/index.json          List of days that have a saved briefing (day archive)
 ├── data/history/YYYY-MM-DD.json     One saved briefing per Bogotá day (exact copy of dashboard.json that day)
@@ -282,11 +288,11 @@ Times are stored in **ISO-8601 UTC** (ending in `Z`) and displayed in **Bogotá 
 
 | Field | Meaning |
 |---|---|
-| `schemaVersion` | Format version (currently `1`). |
+| `schemaVersion` | Format version (currently `2`; files with `1` still open, and their missing sections show "Not in this briefing"). |
 | `generatedAt` | When the file was last written. |
 | `updatedBy` | Who wrote it: `grok-bot-routine` (daily routine), `grok-bot-manual` (Grok Bot, run by hand on request) or `manual` (a person). |
 | `dataMode` | `live` for this file (`demo` only in `demo.json`). |
-| `sections` | The four sections: `trending`, `ycombinator`, `founders`, `linkedin`. |
+| `sections` | `trending`, `ycombinator`, `founders`, `linkedin`, and since 30 Nov 2026 `brief`, `radar`, `contentIdeas`. |
 
 **Every section**
 
@@ -308,6 +314,10 @@ Times are stored in **ISO-8601 UTC** (ending in `Z`) and displayed in **Bogotá 
   - Each **tracker**: `id` (`ricardo-garcia-amaya`, `rippletalks-company`), `kind` (`person` or `company`), `profileUrl`, `profileName`, `profileRole` (for Ricardo: the headline shown on his profile), optional `profileLocation` and `profileDetailsNote` (where the headline/location came from), `status`, `statusReason`, `lastSuccessfulUpdate`, `lastAttemptAt`, `accessMode` (`manual`, or `official_api` when written by the prepared script in section 7b, Company Page only), `accessExplanation`, `source`, `previousSuccessfulPostIds` (that tracker's ids at its previous successful update, `null` if none), `newPostsSinceLastSuccessfulUpdate`, `items` (max 5).
   - Each **post** (item): `id`, `url`, `publishedAt`, `text` (**the actual post wording**, shown on the card with its line breaks), `summary` (`null`; never shown when `text` exists), `metrics` {`reactionCount`, `commentCount`, `repostCount`}. Ricardo's 29 Nov posts also keep `relativeAgeOnScreenshot` and `editedBadgeOnScreenshot` (recording notes, not shown).
   - **Older files** (such as `data/history/2026-11-29.json`) have no `trackers`; the profile fields and `items` sit directly in the section, and the page shows them as one tracker.
+- **brief** (no `items`): `headline`, `summary`, `insights`, `trends`, `opportunities` and `actions` (exactly 3). Each point is {`text`, `refs` [`label`, `href`]}; actions also have `title`. An `href` is either an in-page link to a card (`#radar-…`, `#trending-…`, `#founder-…`, `#idea-…`) or a source URL. Optional `basisNote`.
+- **radar:** `categories` [`id`, `label`, `note`] and `items` (not limited to 5). Item: `id`, `category` (`funding`, `founders`, `exits`, `trends`, `partnerships`, `eventTopics`), `title`, `summary`, `whyRelevant`, `themes` (short tags used by History), `company`, `amount`, `stage`, `investors`, `valuation`, `announcedAt`, `sources`. Unknown values are `null`. Items in `founders` also have a `founder` object {`id`, `name`, `role`, `company`, `background`, `achievement`, `inviteHook`, `suggestedTopic`, `profileUrl`, `sources`}; `id` must stay the same across days. Partnership items are ideas only.
+- **contentIdeas:** `items` [`id`, `title`, `angle`, `whyRelevant`, `themes`, `sources`, `draftPost`]. Drafts are suggestions to edit, never posted automatically.
+- **Outreach data is never stored in these files.** The tracker lives only in the browser (`localStorage` key `rippletalks:outreach:v1`). Use **Export backup** / **Import backup** (a JSON file) to keep a copy or move it to another browser; clearing browser data deletes it.
 
 ### Rules for whoever updates the file (people or the Grok routine)
 - **Never invent** posts, people, numbers, news or links. If something cannot be verified, leave it `null` (shown as Unavailable).
@@ -315,6 +325,7 @@ Times are stored in **ISO-8601 UTC** (ending in `Z`) and displayed in **Bogotá 
 - **If it succeeds:** replace `items`, set `status` to `live`, and set both `lastSuccessfulUpdate` and `lastAttemptAt` to now.
 - **After writing a new `dashboard.json`:** save the day's archive copy and update `data/history/index.json` (see section 3b).
 - Never put demo content in `dashboard.json`.
+- For `brief`, `radar` and `contentIdeas`: use only verified, linked sources; keep founder `id`s stable; add `themes` tags; never include outreach notes or contact details.
 
 ---
 

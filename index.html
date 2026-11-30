@@ -9,7 +9,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>RippleTalks – Founder &amp; Tech Intelligence Dashboard</title>
-  <meta name="description" content="Daily founder and technology intelligence for RippleTalks: trending tech topics, Y Combinator updates, potential guest founders and LinkedIn activity.">
+  <meta name="description" content="Daily founder and technology intelligence for RippleTalks: an executive brief, a startup and founder radar, trending tech topics, Y Combinator updates, potential guest founders, LinkedIn activity and content ideas.">
   <meta name="theme-color" content="#070707">
 
   <!-- Favicon: the small icon in the browser tab (downloaded from rippletalks.com, stored locally). -->
@@ -71,10 +71,16 @@
     <!-- Section navigation. On small screens it scrolls sideways. -->
     <nav class="section-nav" aria-label="Dashboard sections">
       <div class="container nav-inner">
+        <a href="#brief">Brief</a>
         <a href="#trending">Trending Topics</a>
         <a href="#ycombinator">Y Combinator</a>
         <a href="#founders">Guest Founders</a>
         <a href="#linkedin">LinkedIn Tracker</a>
+        <span class="nav-sep" aria-hidden="true"></span>
+        <a href="#radar">Radar</a>
+        <a href="#content-ideas">Content Ideas</a>
+        <a href="#outreach">Outreach</a>
+        <a href="#history">History</a>
       </div>
     </nav>
   </header>
@@ -83,7 +89,7 @@
     <section class="hero" aria-labelledby="page-title">
       <p class="eyebrow">Daily intelligence briefing</p>
       <h1 id="page-title">Founder &amp; Tech Intelligence <span class="gradient-text">Dashboard</span></h1>
-      <p class="lede">What tech founders are discussing, the latest from Y Combinator, founders worth considering for our February 2027 event, and recent LinkedIn activity, all with links to the original sources.</p>
+      <p class="lede">A daily executive brief, what tech founders are discussing, the latest from Y Combinator, a startup and founder radar, founders worth considering for our February 2027 event, LinkedIn activity and content ideas, all with links to the original sources.</p>
       <!-- Day picker: choose which day's briefing to look at.
            "Latest" = data/dashboard.json. A past day = data/history/YYYY-MM-DD.json. -->
       <div class="day-bar" id="day-bar" role="group" aria-label="Choose a briefing day">
@@ -114,6 +120,19 @@
     <section class="overview" aria-labelledby="overview-title">
       <h2 id="overview-title" class="visually-hidden">Overview</h2>
       <div id="summary-cards" class="summary-grid"></div>
+    </section>
+
+    <!-- Daily Intelligence Brief (drawn by js/intel.js from sections.brief) -->
+    <section id="brief" class="dash-section dash-section-brief" aria-labelledby="brief-title">
+      <header class="section-head">
+        <div>
+          <p class="section-number">BRIEF</p>
+          <h2 id="brief-title">Daily Intelligence Brief</h2>
+          <p class="section-desc">A short executive summary of what this briefing collected: key insights, emerging trends, business opportunities and three recommended actions for RippleTalks. Every point links to the item or source it is based on.</p>
+        </div>
+        <div class="section-status" data-status-for="brief"></div>
+      </header>
+      <div class="section-body" data-body-for="brief" aria-live="polite"></div>
     </section>
 
     <!-- 1. Trending topics -->
@@ -168,17 +187,79 @@
 
       <div class="section-body" data-body-for="linkedin" aria-live="polite"></div>
     </section>
+
+    <!-- 5. Startup & Founder Radar (js/intel.js, sections.radar) -->
+    <section id="radar" class="dash-section" aria-labelledby="radar-title">
+      <header class="section-head">
+        <div>
+          <p class="section-number">05</p>
+          <h2 id="radar-title">Startup &amp; Founder Radar</h2>
+          <p class="section-desc">Funding rounds, founders to watch, acquisitions and IPOs, tech trends, partnership ideas and event topics, each with why it matters to RippleTalks and its sources. Only verified items are listed, so some categories may be short.</p>
+        </div>
+        <div class="section-status" data-status-for="radar"></div>
+      </header>
+      <div class="section-body" data-body-for="radar" aria-live="polite"></div>
+    </section>
+
+    <!-- 6. LinkedIn Content Opportunities (js/intel.js, sections.contentIdeas) -->
+    <section id="content-ideas" class="dash-section" aria-labelledby="ideas-title">
+      <header class="section-head">
+        <div>
+          <p class="section-number">06</p>
+          <h2 id="ideas-title">LinkedIn Content Opportunities</h2>
+          <p class="section-desc">Three post ideas for Ricardo Garcia-Amaya and RippleTalks, based on current tech news and founder discussions. Each has an angle, why it is relevant, sources and an optional draft. Drafts are suggestions only: nothing is posted, and no LinkedIn account is used.</p>
+        </div>
+        <div class="section-status" data-status-for="contentIdeas"></div>
+      </header>
+      <div class="section-body" data-body-for="contentIdeas" aria-live="polite"></div>
+    </section>
+
+    <!-- 7. Founder Outreach Tracker (js/intel.js). Private: stored only in this browser. -->
+    <section id="outreach" class="dash-section is-persistent" aria-labelledby="outreach-title">
+      <header class="section-head">
+        <div>
+          <p class="section-number">07</p>
+          <h2 id="outreach-title">Founder Outreach Tracker</h2>
+          <p class="section-desc">Your shortlist of founders, with status, priority, notes and personalised invitation drafts.</p>
+        </div>
+        <div class="section-status"><span class="badge no-dot tone-neutral">Private · this browser only</span></div>
+      </header>
+      <div class="access-note privacy-note">
+        <h3>Saved only in this browser</h3>
+        <ul>
+          <li><strong>Private to this browser and device.</strong> The list, notes and drafts are never uploaded, never added to the public data files and not visible to anyone else who opens this website.</li>
+          <li><strong>Nothing is ever sent from this page.</strong> Drafts can only be copied. Review every draft before sending it yourself.</li>
+          <li><strong>Back it up.</strong> Clearing this browser's data deletes the tracker. Use "Export backup" to keep a copy, and "Import backup" to move it to another browser.</li>
+        </ul>
+      </div>
+      <div class="section-body" data-body-for="outreach" aria-live="polite"></div>
+    </section>
+
+    <!-- 8. Historical Intelligence (js/intel.js). Reads data/history/ only. -->
+    <section id="history" class="dash-section is-persistent" aria-labelledby="history-title">
+      <header class="section-head">
+        <div>
+          <p class="section-number">08</p>
+          <h2 id="history-title">Historical Intelligence</h2>
+          <p class="section-desc">Recurring themes, founders, radar items and topics across the saved daily briefings. Each day is stored separately and never overwritten. Days without a saved briefing are skipped, never filled in.</p>
+        </div>
+        <div class="section-status" data-status-for="history"></div>
+      </header>
+      <div class="section-body" data-body-for="history" aria-live="polite"></div>
+    </section>
   </main>
 
   <footer class="site-footer">
     <div class="container footer-inner">
       <p>All times are shown in Bogot&aacute; time (COT, UTC&minus;5).</p>
-      <p>Sources: posts on X and public news sources collected by Grok Bot, and a LinkedIn data file maintained by hand. This website contains no API keys and never contacts X or LinkedIn directly.</p>
+      <p>Sources: posts on X and public news sources collected by Grok Bot, and a LinkedIn data file maintained by hand. This website contains no API keys and never contacts X or LinkedIn directly. The outreach tracker is stored only in your browser and never sends messages.</p>
       <p class="footer-small">RippleTalks Founder &amp; Tech Intelligence Dashboard &middot; built as a learning project with Grok.</p>
     </div>
   </footer>
 
   <!-- All the logic lives in this file. "defer" means: run it after the page HTML has loaded. -->
   <script src="js/app.js" defer></script>
+  <!-- Intelligence features (brief, radar, content ideas, outreach tracker, history). -->
+  <script src="js/intel.js" defer></script>
 </body>
 </html>

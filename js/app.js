@@ -433,6 +433,7 @@ async function loadIndex() {
     state.history = { ...state.history, error: error.message || 'Unknown error.' };
   }
   updateDayBar();
+  if (typeof onHistoryIndexUpdated === 'function') onHistoryIndexUpdated();
 }
 
 function isSavedDay(date) {
@@ -563,6 +564,12 @@ function render(payload, { fromDemoFile, missingReason, archiveDate = null }) {
   renderSection('ycombinator', sections.ycombinator, renderYcCard);
   renderSection('founders', sections.founders, renderFounderCard);
   renderLinkedIn(sections.linkedin, { fromDemoFile });
+
+  // Intelligence sections (Brief, Radar, Content Ideas) live in js/intel.js.
+  // Files without them (for example the 29 Nov archive) still render; see intel.js.
+  if (typeof renderIntelSections === 'function') {
+    renderIntelSections(payload, { fromDemoFile, archiveDate, missingReason });
+  }
 }
 
 /** When there is no data at all (first load failed). */
@@ -731,7 +738,7 @@ function sourcesList(sources, s) {
   const list = Array.isArray(sources) ? sources.filter((x) => x && typeof x === 'object') : [];
   if (!list.length) return unavailableText('No sources listed');
   return el('ul', { className: 'mini-list' }, list.map((src) => {
-    const typeLabels = { x_post: 'Post on X', news: 'News article' }; // friendlier names for source types
+    const typeLabels = { x_post: 'Post on X', news: 'News article', press_release: 'Press release', official: 'Official page', linkedin_post: 'Public LinkedIn post' }; // friendlier names for source types
     const typeText = typeLabels[src.type] || src.type;
     const hint = [typeText, formatDate(src.publishedAt, { exampleDate: s.isDemo })].filter(hasText).join(' · ');
     return el('li', {},
@@ -864,7 +871,9 @@ function renderFounderCard(item, index, s) {
     field('Supporting sources', sourcesList(item.sources, s)),
     el('p', { className: 'state-text' },
       hasText(item.availabilityNote) ? item.availabilityNote
-        : 'Availability and willingness to attend have not been confirmed.'));
+        : 'Availability and willingness to attend have not been confirmed.'),
+    // "Add to outreach shortlist" (js/intel.js). Saved only in this browser.
+    typeof shortlistButtonForGuest === 'function' ? shortlistButtonForGuest(item, s) : null);
 }
 
 /* ----- Section 4: LinkedIn tracker ----- */
@@ -1014,6 +1023,7 @@ function setLoading(isLoading, { showSkeletons = false } = {}) {
       const status = document.querySelector(`[data-status-for="${key}"]`);
       status.replaceChildren(el('span', { className: 'badge tone-neutral' }, 'Loading…'));
     }
+    if (typeof intelSkeletons === 'function') intelSkeletons();
   }
 }
 
@@ -1138,6 +1148,7 @@ function init() {
     } else {
       showView({ kind: 'latest' }, { history: 'replace' });
     }
+    if (typeof onModeChanged === 'function') onModeChanged();
   });
 
   // Day picker controls.
@@ -1179,6 +1190,9 @@ function init() {
     }, { rootMargin: '-40% 0px -55% 0px' });
     document.querySelectorAll('.dash-section').forEach((section) => observer.observe(section));
   }
+
+  // Intelligence features (js/intel.js): outreach tracker, history, radar filters.
+  if (typeof initIntel === 'function') initIntel();
 
   // First load: the list of saved days, and either Latest or the day in the address bar.
   loadIndex();
