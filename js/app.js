@@ -900,7 +900,9 @@ function renderTracker(t, index) {
         el('span', {}, 'Last successful update: ', dateOrUnavailable(t.lastSuccessfulUpdate, { exampleDate: t.isDemo }, 'Never')),
         el('span', {}, 'Last attempt: ', dateOrUnavailable(t.lastAttemptAt, { exampleDate: t.isDemo }, 'None yet')))),
     trackerPanel(t),
-    sectionMessage(t),
+    // No empty "Awaiting first update" box for a tracker that has no posts yet;
+    // its status badge above already says so. Other notices still show.
+    (t.status === 'awaiting_first_update' && t.items.length === 0) ? null : sectionMessage(t),
     t.items.length ? postList(t) : null);
 }
 
