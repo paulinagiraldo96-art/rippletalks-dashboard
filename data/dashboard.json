@@ -633,7 +633,7 @@
           "lastSuccessfulUpdate": null,
           "lastAttemptAt": null,
           "accessMode": "manual",
-          "accessExplanation": "Still recorded by hand. LinkedIn is not scraped. The prepared Community Management API script is switched off; if it is ever turned on, it would update only this Company Page tracker.",
+          "accessExplanation": null,
           "source": {
             "name": "LinkedIn (manually recorded)",
             "method": "Posts are copied into this file by a person. LinkedIn is not scraped and no LinkedIn API is called.",
