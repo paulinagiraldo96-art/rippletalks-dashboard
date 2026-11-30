@@ -545,7 +545,16 @@ h3 .chip-count { margin-left: 10px; vertical-align: middle; font-weight: 500; co
 .li-metrics { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .li-metric-note { display: block; font-size: 0.68rem; margin-top: 2px; }
 .li-video { display: flex; flex-direction: column; gap: 8px; }
-.li-video-btn { align-self: flex-start; }
+.li-video-frame { width: 100%; max-width: 504px; }
+.li-video-poster {
+  width: 100%; height: 320px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px;
+  background: var(--surface-2); border: 1px solid var(--border-strong); border-radius: var(--radius-sm);
+  color: var(--paper); font: inherit; cursor: pointer;
+}
+.li-video-poster:hover { border-color: var(--paper); }
+.li-play { width: 64px; height: 64px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.6rem; background: var(--brand-gradient); color: #111; padding-left: 4px; }
+.li-poster-label { font-weight: 600; }
+.li-video .link-btn { align-self: flex-start; }
 .li-embed { width: 100%; max-width: 504px; height: 720px; border: 1px solid var(--border); border-radius: var(--radius-sm); background: #fff; }
 .li-details { font-size: 0.9rem; color: var(--muted); }
 .li-details summary { cursor: pointer; color: var(--paper); }

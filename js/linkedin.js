@@ -102,6 +102,7 @@ function renderLinkedInCard(item, index, s, stats) {
   const badges = [];
   if (row && row.isNew === true) badges.push(el('span', { className: 'badge tone-ok li-chip' }, 'New since last update'));
   if (hasText(item.category)) badges.push(el('span', { className: 'badge tone-neutral li-chip' }, item.category));
+  if (item.mediaType === 'video') badges.push(el('span', { className: 'badge tone-brand no-dot li-chip' }, '▶ Video'));
 
   const metricBox = (label, value, note) => el('div', { className: 'metric' },
     el('span', { className: 'metric-label' }, label),
@@ -144,24 +145,47 @@ function renderLinkedInCard(item, index, s, stats) {
       safeUrl(item.url) ? externalLink(item.url, 'View on LinkedIn ↗', 'link-btn') : field('Link', unavailableText())));
 }
 
-/** Video preview: LinkedIn's own embed, loaded only when asked for. */
+/**
+ * Video preview: LinkedIn's own embed (no Buffer media links are used).
+ * It loads by itself when the card scrolls near the screen; the play block can also be
+ * clicked to load it straight away. A "Watch video on LinkedIn" link is always shown too.
+ */
+let liVideoObserver = null;
+function liLoadEmbed(box) {
+  if (box.dataset.loaded === '1') return;
+  box.dataset.loaded = '1';
+  if (liVideoObserver) liVideoObserver.unobserve(box);
+  const frame = el('iframe', {
+    src: box.dataset.embed, title: 'LinkedIn post video preview', allowfullscreen: true,
+    referrerpolicy: 'strict-origin-when-cross-origin', className: 'li-embed',
+  });
+  box.replaceChildren(frame);
+}
 function liVideo(item) {
   if (item.mediaType !== 'video') return null;
   const embed = hasText(item.embedUrl) && String(item.embedUrl).startsWith(LI.embedPrefix) && safeUrl(item.embedUrl) ? item.embedUrl : null;
-  if (!embed) {
-    return safeUrl(item.url) ? el('div', { className: 'li-video' }, externalLink(item.url, '▶ Watch video on LinkedIn ↗', 'link-btn')) : null;
+  const watch = safeUrl(item.url) ? externalLink(item.url, '▶ Watch video on LinkedIn ↗', 'link-btn') : null;
+  if (!embed) return watch ? el('div', { className: 'li-video' }, watch) : null;
+
+  const frameBox = el('div', { className: 'li-video-frame', dataset: { embed } });
+  const play = el('button', { type: 'button', className: 'li-video-poster', 'aria-label': 'Play video preview' },
+    el('span', { className: 'li-play', 'aria-hidden': 'true' }, '▶'),
+    el('span', { className: 'li-poster-label' }, 'Video preview'),
+    el('span', { className: 'hint' }, 'Loads from LinkedIn'));
+  play.addEventListener('click', () => liLoadEmbed(frameBox));
+  frameBox.append(play);
+
+  if ('IntersectionObserver' in window) {
+    if (!liVideoObserver) {
+      liVideoObserver = new IntersectionObserver((entries) => {
+        for (const e of entries) if (e.isIntersecting) liLoadEmbed(e.target);
+      }, { rootMargin: '400px 0px' });
+    }
+    liVideoObserver.observe(frameBox);
+  } else {
+    liLoadEmbed(frameBox);
   }
-  const box = el('div', { className: 'li-video' });
-  const button = el('button', { type: 'button', className: 'btn li-video-btn' }, '▶ Show video preview');
-  button.addEventListener('click', () => {
-    const frame = el('iframe', {
-      src: embed, title: 'LinkedIn post video preview', loading: 'lazy', allowfullscreen: true,
-      referrerpolicy: 'strict-origin-when-cross-origin', className: 'li-embed',
-    });
-    box.replaceChildren(frame);
-  });
-  box.append(button);
-  return box;
+  return el('div', { className: 'li-video' }, frameBox, watch);
 }
 
 /** Layout used by older files that carry the post's own text (unchanged behaviour). */
