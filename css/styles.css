@@ -1,0 +1,405 @@
+/* =========================================================================
+   RippleTalks – Founder & Tech Intelligence Dashboard
+   styles.css: everything about how the page LOOKS (colours, spacing, layout).
+
+   Tip for beginners: values that repeat (colours, sizes) are stored once as
+   "CSS variables" in :root below, e.g. var(--paper). Change them here and the
+   whole page updates.
+   ========================================================================= */
+
+/* ---------- 1. Design tokens (brand colours from rippletalks.com) ---------- */
+:root {
+  --bg: #070707;                       /* page background */
+  --surface: #111111;                  /* cards */
+  --surface-2: #171717;                /* raised elements inside cards */
+  --border: rgba(247, 247, 244, 0.10);
+  --border-strong: rgba(247, 247, 244, 0.18);
+  --paper: #f7f7f4;                    /* main text */
+  --muted: rgba(247, 247, 244, 0.62);  /* secondary text */
+  --faint: rgba(247, 247, 244, 0.45);
+
+  /* Brand gradient: cream -> yellow -> pink -> lavender. Used as small accents only. */
+  --g1: #fffff6;
+  --g2: #fef9c3;
+  --g3: #fce7f3;
+  --g4: #e9d5ff;
+  --brand-gradient: linear-gradient(90deg, var(--g1), var(--g2) 33%, var(--g3) 66%, var(--g4));
+
+  /* Status colours */
+  --ok: #86efac;
+  --ok-bg: rgba(134, 239, 172, 0.10);
+  --warn: #fcd34d;
+  --warn-bg: rgba(252, 211, 77, 0.10);
+  --error: #fda4af;
+  --error-bg: rgba(253, 164, 175, 0.10);
+  --demo: #fef9c3;
+
+  --radius: 16px;
+  --radius-sm: 10px;
+  --shadow: 0 1px 0 rgba(255, 255, 255, 0.04) inset, 0 12px 32px rgba(0, 0, 0, 0.35);
+  --font: "Outfit", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --max-width: 1180px;
+}
+
+/* ---------- 2. Base / reset ---------- */
+*, *::before, *::after { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; scroll-padding-top: 130px; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--paper);
+  font-family: var(--font);
+  font-size: 16px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* A thin brand-gradient line at the very top of the page. */
+body::before {
+  content: "";
+  display: block;
+  height: 3px;
+  background: var(--brand-gradient);
+}
+
+h1, h2, h3, h4 { line-height: 1.2; margin: 0; font-weight: 600; letter-spacing: -0.01em; }
+p { margin: 0; }
+a { color: var(--paper); text-decoration-color: rgba(247, 247, 244, 0.35); text-underline-offset: 3px; }
+a:hover { text-decoration-color: var(--g4); }
+code { font-size: 0.88em; background: var(--surface-2); padding: 0.1em 0.4em; border-radius: 6px; border: 1px solid var(--border); }
+
+/* Clear keyboard focus outline (accessibility). */
+:focus-visible { outline: 2px solid var(--g4); outline-offset: 3px; border-radius: 6px; }
+
+.container { width: 100%; max-width: var(--max-width); margin: 0 auto; padding: 0 20px; }
+
+.visually-hidden {
+  position: absolute !important; width: 1px; height: 1px; overflow: hidden;
+  clip: rect(0 0 0 0); white-space: nowrap;
+}
+
+.skip-link { position: absolute; left: -999px; top: 8px; background: var(--paper); color: var(--bg); padding: 8px 14px; border-radius: 8px; z-index: 100; }
+.skip-link:focus { left: 12px; }
+
+/* ---------- 3. Demonstration banner (always visible while demo data is shown) ---------- */
+.demo-banner {
+  /* It sits inside the sticky header, so it stays visible while scrolling. */
+  display: flex; flex-wrap: wrap; gap: 6px 14px; justify-content: center; align-items: center;
+  padding: 10px 16px;
+  color: #111;
+  font-size: 0.92rem; text-align: center;
+  background: repeating-linear-gradient(-45deg, var(--demo), var(--demo) 14px, #fde68a 14px, #fde68a 28px);
+}
+.demo-banner strong { letter-spacing: 0.04em; }
+.demo-banner[hidden] { display: none; }
+
+/* ---------- 4. Header and navigation ---------- */
+.site-header {
+  position: sticky; top: 0; z-index: 50;
+  background: rgba(7, 7, 7, 0.86);
+  backdrop-filter: saturate(140%) blur(12px);
+  -webkit-backdrop-filter: saturate(140%) blur(12px);
+  border-bottom: 1px solid var(--border);
+}
+
+.header-inner { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-top: 14px; padding-bottom: 10px; }
+
+.brand { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+.brand-mark { width: 34px; height: 34px; border-radius: 9px; background: #000; padding: 3px; border: 1px solid var(--border); }
+.brand-text { display: flex; flex-direction: column; line-height: 1.15; }
+.brand-name { font-weight: 600; font-size: 1.05rem; }
+.brand-sub { font-size: 0.78rem; color: var(--muted); }
+
+.header-actions { display: flex; align-items: center; gap: 14px; }
+
+/* Buttons */
+.btn {
+  display: inline-flex; align-items: center; gap: 8px;
+  font: inherit; font-weight: 500; font-size: 0.95rem;
+  padding: 9px 16px; border-radius: 999px; cursor: pointer;
+  border: 1px solid var(--border-strong); background: var(--surface-2); color: var(--paper);
+  transition: transform 0.15s ease, background 0.15s ease;
+}
+.btn-primary { background: var(--paper); color: var(--bg); border-color: var(--paper); }
+.btn-primary:hover { background: var(--g2); }
+.btn:active { transform: translateY(1px); }
+.btn[disabled] { opacity: 0.65; cursor: progress; }
+.btn-icon { display: inline-block; font-size: 1.1rem; line-height: 1; }
+.btn.is-loading .btn-icon { animation: spin 0.9s linear infinite; }
+
+/* Demo toggle switch */
+.switch { display: inline-flex; align-items: center; gap: 8px; cursor: pointer; font-size: 0.9rem; color: var(--muted); user-select: none; }
+.switch input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.switch-track { width: 40px; height: 22px; border-radius: 999px; background: var(--surface-2); border: 1px solid var(--border-strong); position: relative; transition: background 0.2s ease; flex-shrink: 0; }
+.switch-thumb { position: absolute; top: 2px; left: 2px; width: 16px; height: 16px; border-radius: 50%; background: var(--muted); transition: transform 0.2s ease, background 0.2s ease; }
+.switch input:checked + .switch-track { background: var(--demo); border-color: var(--demo); }
+.switch input:checked + .switch-track .switch-thumb { transform: translateX(18px); background: #111; }
+.switch input:focus-visible + .switch-track { outline: 2px solid var(--g4); outline-offset: 3px; }
+
+.section-nav { border-top: 1px solid var(--border); }
+.nav-inner { display: flex; gap: 6px; overflow-x: auto; padding-top: 8px; padding-bottom: 8px; scrollbar-width: none; }
+.nav-inner::-webkit-scrollbar { display: none; }
+.nav-inner a {
+  flex-shrink: 0; text-decoration: none; color: var(--muted); font-size: 0.92rem;
+  padding: 6px 14px; border-radius: 999px; border: 1px solid transparent;
+}
+.nav-inner a:hover, .nav-inner a.is-active { color: var(--paper); border-color: var(--border-strong); background: var(--surface); }
+
+/* ---------- 5. Hero (page title area) ---------- */
+.hero { padding: 48px 0 28px; }
+.eyebrow { text-transform: uppercase; letter-spacing: 0.14em; font-size: 0.78rem; color: var(--muted); margin-bottom: 12px; }
+.hero h1 { font-size: clamp(1.9rem, 4.4vw, 3.1rem); font-weight: 600; max-width: 20ch; }
+.gradient-text { background: var(--brand-gradient); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.lede { margin-top: 14px; color: var(--muted); max-width: 64ch; font-size: 1.05rem; }
+.meta-row { display: flex; flex-wrap: wrap; gap: 8px 22px; margin-top: 20px; font-size: 0.88rem; color: var(--muted); }
+.meta-item strong { color: var(--paper); font-weight: 500; }
+
+/* ---------- 6. Notices (errors / information) ---------- */
+.notice {
+  display: flex; gap: 12px; align-items: flex-start;
+  border: 1px solid var(--border-strong); border-radius: var(--radius-sm);
+  padding: 14px 16px; margin-bottom: 22px; font-size: 0.95rem; background: var(--surface);
+}
+.notice[hidden] { display: none; }
+.notice.is-error { border-color: rgba(253, 164, 175, 0.45); background: var(--error-bg); }
+.notice.is-warn { border-color: rgba(252, 211, 77, 0.45); background: var(--warn-bg); }
+.notice-icon { font-size: 1.1rem; line-height: 1.4; }
+.notice-title { font-weight: 600; }
+.notice p + p { margin-top: 4px; }
+
+/* ---------- 7. Summary cards ---------- */
+.summary-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin-bottom: 18px; }
+.summary-card {
+  display: flex; flex-direction: column; gap: 10px;
+  text-decoration: none; padding: 18px; border-radius: var(--radius);
+  background: var(--surface); border: 1px solid var(--border); box-shadow: var(--shadow);
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+.summary-card:hover { border-color: var(--border-strong); transform: translateY(-2px); }
+.summary-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; }
+.summary-num { font-size: 0.78rem; color: var(--faint); letter-spacing: 0.1em; }
+.summary-title { font-weight: 600; font-size: 1.02rem; }
+.summary-count { font-size: 1.9rem; font-weight: 600; line-height: 1; }
+.summary-count small { font-size: 0.9rem; color: var(--muted); font-weight: 400; }
+.summary-meta { font-size: 0.82rem; color: var(--muted); }
+
+/* ---------- 8. Status badges ---------- */
+.badge {
+  display: inline-flex; align-items: center; gap: 6px;
+  font-size: 0.76rem; font-weight: 500; letter-spacing: 0.02em;
+  padding: 3px 10px; border-radius: 999px; border: 1px solid var(--border-strong);
+  white-space: nowrap; color: var(--paper); background: var(--surface-2);
+}
+.badge::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: currentColor; opacity: 0.9; }
+.badge.no-dot::before { display: none; }
+.badge.tone-ok { color: var(--ok); background: var(--ok-bg); border-color: rgba(134, 239, 172, 0.35); }
+.badge.tone-warn { color: var(--warn); background: var(--warn-bg); border-color: rgba(252, 211, 77, 0.35); }
+.badge.tone-error { color: var(--error); background: var(--error-bg); border-color: rgba(253, 164, 175, 0.35); }
+.badge.tone-demo { color: #111; background: var(--demo); border-color: var(--demo); font-weight: 600; }
+.badge.tone-neutral { color: var(--muted); }
+.badge.tone-brand { color: #111; background: var(--brand-gradient); border-color: transparent; }
+
+/* ---------- 9. Sections ---------- */
+.dash-section { padding: 36px 0 8px; border-top: 1px solid var(--border); margin-top: 26px; }
+.section-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 20px; margin-bottom: 20px; }
+.section-number { font-size: 0.8rem; color: var(--faint); letter-spacing: 0.14em; margin-bottom: 6px; }
+.section-head h2 { font-size: clamp(1.35rem, 2.6vw, 1.75rem); }
+.section-desc { margin-top: 8px; color: var(--muted); max-width: 70ch; }
+.section-status { display: flex; flex-direction: column; align-items: flex-end; gap: 6px; text-align: right; font-size: 0.82rem; color: var(--muted); flex-shrink: 0; }
+
+/* Grid of item cards inside a section */
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 16px; }
+
+/* ---------- 10. Item cards ---------- */
+.card {
+  position: relative; display: flex; flex-direction: column; gap: 14px;
+  padding: 20px; border-radius: var(--radius);
+  background: var(--surface); border: 1px solid var(--border); box-shadow: var(--shadow);
+  min-width: 0; /* stops long links from breaking the layout */
+}
+.card-head { display: flex; flex-direction: column; gap: 6px; align-items: flex-start; }
+.card h3 { font-size: 1.12rem; }
+.card-sub { color: var(--muted); font-size: 0.92rem; margin-top: 4px; }
+.card-rank { font-size: 0.8rem; color: var(--faint); letter-spacing: 0.1em; margin-bottom: 4px; }
+.card-date { font-size: 0.82rem; color: var(--muted); }
+.card-text { color: rgba(247, 247, 244, 0.86); overflow-wrap: anywhere; }
+.badge-row { display: flex; flex-wrap: wrap; gap: 6px; }
+.badge-row .badge { white-space: normal; max-width: 100%; } /* long labels wrap instead of overflowing */
+
+.field { display: flex; flex-direction: column; gap: 4px; }
+.field-label { font-size: 0.74rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--faint); }
+.field-value { font-size: 0.95rem; overflow-wrap: anywhere; }
+.unavailable { color: var(--warn); font-style: italic; }
+
+.mini-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+.mini-list li { font-size: 0.92rem; overflow-wrap: anywhere; }
+.mini-list .hint { display: block; color: var(--faint); font-size: 0.8rem; }
+
+.metrics { display: grid; grid-template-columns: repeat(auto-fit, minmax(78px, 1fr)); gap: 8px; }
+.metric { background: var(--surface-2); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 8px 10px; }
+.metric-label { display: block; font-size: 0.68rem; overflow-wrap: normal; word-break: keep-all; color: var(--faint); text-transform: uppercase; letter-spacing: 0.04em; }
+.metric-value { font-weight: 600; }
+.metric .unavailable { font-size: 0.85rem; }
+
+details { font-size: 0.92rem; color: var(--muted); }
+details summary { cursor: pointer; color: var(--paper); }
+details p { margin-top: 8px; white-space: pre-wrap; overflow-wrap: anywhere; }
+
+.card-actions { margin-top: auto; padding-top: 4px; display: flex; flex-wrap: wrap; gap: 10px; }
+.link-btn { display: inline-flex; align-items: center; gap: 6px; font-size: 0.9rem; font-weight: 500; text-decoration: none; padding: 7px 14px; border-radius: 999px; border: 1px solid var(--border-strong); }
+.link-btn:hover { background: var(--surface-2); }
+
+/* Demonstration ribbon on every demo card */
+.card.is-demo { border-color: rgba(254, 249, 195, 0.55); }
+.demo-ribbon {
+  align-self: flex-start;
+  font-size: 0.72rem; font-weight: 700; letter-spacing: 0.12em; color: #111;
+  padding: 3px 10px; border-radius: 6px;
+  background: repeating-linear-gradient(-45deg, var(--demo), var(--demo) 8px, #fde68a 8px, #fde68a 16px);
+}
+
+/* ---------- 11. Empty / unavailable / loading states ---------- */
+.state-box {
+  display: flex; gap: 16px; align-items: flex-start;
+  padding: 22px; border-radius: var(--radius);
+  border: 1px dashed var(--border-strong); background: rgba(17, 17, 17, 0.6);
+}
+.state-icon { font-size: 1.5rem; line-height: 1; width: 40px; height: 40px; border-radius: 12px; display: grid; place-items: center; background: var(--surface-2); flex-shrink: 0; }
+.state-title { font-weight: 600; margin-bottom: 4px; }
+.state-text { color: var(--muted); font-size: 0.95rem; }
+.state-text + .state-text { margin-top: 6px; }
+
+.skeleton-card { height: 190px; border-radius: var(--radius); border: 1px solid var(--border); background: linear-gradient(90deg, #101010 0%, #191919 50%, #101010 100%); background-size: 200% 100%; animation: shimmer 1.4s ease-in-out infinite; }
+
+/* ---------- 12. LinkedIn section extras ---------- */
+.access-note { border: 1px solid var(--border); border-left: 3px solid var(--g4); background: var(--surface); border-radius: var(--radius-sm); padding: 16px 18px; margin-bottom: 18px; }
+.access-note h3 { font-size: 0.98rem; margin-bottom: 8px; }
+.access-note ul { margin: 0; padding-left: 18px; color: var(--muted); font-size: 0.92rem; display: flex; flex-direction: column; gap: 6px; }
+.access-note strong { color: var(--paper); font-weight: 500; }
+
+.tracker-panel { display: grid; grid-template-columns: 2fr 1fr; gap: 16px; margin-bottom: 16px; }
+.tracker-box { padding: 18px; border-radius: var(--radius); border: 1px solid var(--border); background: var(--surface); display: flex; flex-direction: column; gap: 8px; }
+.tracker-big { font-size: 2rem; font-weight: 600; line-height: 1; }
+
+/* ---------- 13. Footer ---------- */
+.site-footer { margin-top: 56px; border-top: 1px solid var(--border); padding: 28px 0 40px; color: var(--muted); font-size: 0.88rem; }
+.footer-inner { display: flex; flex-direction: column; gap: 6px; }
+.footer-small { color: var(--faint); font-size: 0.8rem; }
+
+/* ---------- 14. Animations ---------- */
+@keyframes spin { to { transform: rotate(360deg); } }
+@keyframes shimmer { 0% { background-position: 200% 0; } 100% { background-position: -200% 0; } }
+
+/* Respect people who prefer less motion. */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+
+/* ---------- 15. Responsive (tablets and phones) ---------- */
+@media (max-width: 960px) {
+  .summary-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .tracker-panel { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 640px) {
+  .container { padding: 0 16px; }
+  .header-inner { flex-wrap: wrap; }
+  .brand-sub { display: none; }
+  .switch-label { font-size: 0.82rem; }
+  .btn { padding: 8px 14px; }
+  .hero { padding: 30px 0 20px; }
+  .summary-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .summary-top { flex-direction: column-reverse; align-items: flex-start; }
+  .summary-card .badge { white-space: normal; }
+  .summary-card { padding: 14px; }
+  .summary-count { font-size: 1.5rem; }
+  .section-head { flex-direction: column; gap: 12px; }
+  .section-status { align-items: flex-start; text-align: left; }
+  .card-grid { grid-template-columns: 1fr; }
+  .state-box { flex-direction: column; }
+}
+
+/* ---------- 16. Day picker and archive views ---------- */
+/* Banner shown in the sticky header while a saved (past) day is on screen. */
+.view-banner {
+  display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; justify-content: center;
+  padding: 9px 16px; font-size: 0.9rem; color: #111; text-align: center;
+  background: var(--brand-gradient);
+}
+.view-banner[hidden] { display: none; }
+.view-banner-text { display: flex; flex-wrap: wrap; gap: 4px 10px; justify-content: center; }
+.view-banner .btn-small { background: #111; color: var(--paper); border-color: #111; }
+
+.btn-small { padding: 6px 12px; font-size: 0.86rem; }
+.btn[disabled]:not(.is-loading) { cursor: not-allowed; opacity: 0.4; }
+
+.day-bar {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px;
+  margin-top: 22px; padding: 12px 14px;
+  border: 1px solid var(--border); border-radius: var(--radius-sm); background: var(--surface);
+  max-width: 100%;
+}
+.day-bar-label { font-size: 0.74rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--faint); }
+.day-bar-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; min-width: 0; }
+.day-bar-help { font-size: 0.85rem; color: var(--muted); flex-basis: 100%; }
+.day-bar.is-disabled { opacity: 0.55; }
+
+.day-input {
+  font: inherit; font-size: 0.92rem; color: var(--paper);
+  background: var(--surface-2); border: 1px solid var(--border-strong); border-radius: 999px;
+  padding: 5px 12px; min-width: 0; max-width: 100%;
+  color-scheme: dark; /* makes the browser's calendar popup dark too */
+}
+.day-input:disabled { opacity: 0.5; }
+.btn-latest[aria-pressed="true"] { background: var(--paper); color: var(--bg); border-color: var(--paper); }
+
+/* Empty state when no briefing was saved for the chosen day. */
+.day-empty { margin: 8px 0 18px; }
+.day-empty[hidden] { display: none; }
+.day-empty .state-box { flex-wrap: wrap; }
+.day-empty-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+body.is-empty-day .overview,
+body.is-empty-day .dash-section { display: none; }
+
+@media (max-width: 640px) {
+  .hide-xs { display: none; }
+  .day-bar { padding: 10px 12px; }
+}
+
+/* ---------- 17. LinkedIn trackers (one subsection per page or profile) ---------- */
+/* Each tracker is a quiet panel with a thin gradient line on the left. */
+.tracker {
+  position: relative;
+  padding: 20px 0 8px 18px;
+  margin-top: 8px;
+}
+.tracker + .tracker { margin-top: 28px; border-top: 1px solid var(--border); padding-top: 28px; }
+.tracker::before {
+  content: ""; position: absolute; left: 0; top: 20px; bottom: 8px; width: 3px;
+  border-radius: 3px; background: linear-gradient(180deg, var(--g1), var(--g2) 33%, var(--g3) 66%, var(--g4)); opacity: 0.8;
+}
+.tracker + .tracker::before { top: 28px; }
+.tracker-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; margin-bottom: 14px; }
+.tracker-head h3 { font-size: 1.2rem; }
+.tracker-head .card-rank { margin-bottom: 4px; }
+
+/* LinkedIn posts: one full-width column so long posts stay readable. */
+.card-grid.post-list { grid-template-columns: minmax(0, 1fr); max-width: 860px; }
+/* Keep the post's own line breaks and paragraphs. */
+.post-text { white-space: pre-wrap; line-height: 1.6; }
+
+/* Overview card: one small count per tracker instead of one big number. */
+.summary-count-split { font-size: 0.95rem; font-weight: 400; line-height: 1.4; color: var(--muted); }
+.summary-count-split strong { font-size: 1.25rem; font-weight: 600; color: var(--paper); }
+.summary-tracker { overflow-wrap: anywhere; }
+
+@media (max-width: 640px) {
+  .tracker { padding-left: 14px; }
+  .tracker-head { flex-direction: column; gap: 10px; }
+  .tracker-head .section-status { align-items: flex-start; text-align: left; }
+  .summary-count-split { font-size: 0.85rem; }
+  .summary-count-split strong { font-size: 1.05rem; }
+}

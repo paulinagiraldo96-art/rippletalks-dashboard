@@ -1,0 +1,80 @@
+# netlify.toml – settings Netlify reads when it publishes this site.
+# Lines starting with "#" are comments and are ignored.
+
+[build]
+  # The website files are in the main folder of the repository ("." means "this folder").
+  publish = "."
+  # No build command: this is plain HTML/CSS/JavaScript, nothing needs compiling.
+
+# ---------------------------------------------------------------------------
+# Caching rules ("headers"). They tell browsers and Netlify's CDN how long they
+# may keep a saved copy of each file.
+# ---------------------------------------------------------------------------
+
+# The page itself and the data files must always be re-checked,
+# so a new daily update shows up straight away (no stale data).
+[[headers]]
+  for = "/"
+  [headers.values]
+    Cache-Control = "no-cache"
+
+[[headers]]
+  for = "/index.html"
+  [headers.values]
+    Cache-Control = "no-cache"
+
+[[headers]]
+  for = "/data/*"
+  [headers.values]
+    Cache-Control = "no-cache"
+
+# The day archive (data/history/...) is already covered by "/data/*" above.
+# It is listed again here only to make that obvious.
+[[headers]]
+  for = "/data/history/*"
+  [headers.values]
+    Cache-Control = "no-cache"
+
+# CSS and JavaScript keep the same file names after every change,
+# so browsers must check for a new version (they still reuse it when unchanged).
+[[headers]]
+  for = "/css/*"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
+
+[[headers]]
+  for = "/js/*"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
+
+# Images rarely change, so they can be cached for a week.
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
+
+# Basic security settings for every page.
+# The Content-Security-Policy only allows the page to load our own files plus Google Fonts,
+# and only allows data requests to our own site (so the browser can never call X or LinkedIn).
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    X-Frame-Options = "DENY"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Content-Security-Policy = "default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'"
+
+# ---------------------------------------------------------------------------
+# FUTURE IDEA (not active): a Netlify Scheduled Function could run once a day,
+# for example to check that data/dashboard.json is not too old.
+# It is NOT used now. The daily data update is done by a Grok Bot routine that
+# commits a new data/dashboard.json to GitHub, and Netlify then republishes the site.
+# Netlify Scheduled Functions are limited to about 30 seconds per run and would need
+# the paid X API to read X themselves, so we do not use them for collecting data.
+#
+# [functions]
+#   directory = "netlify/functions"
+#
+# [functions."check-data-age"]
+#   schedule = "@daily"
+# ---------------------------------------------------------------------------

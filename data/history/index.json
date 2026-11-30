@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "timeZone": "America/Bogota",
+  "note": "List of saved daily briefings. Each entry's file is an exact copy of data/dashboard.json from the last successful update on that Bogota calendar day. Only days with a saved file are listed.",
+  "days": [
+    {
+      "date": "2026-11-29",
+      "file": "2026-11-29.json",
+      "generatedAt": "2026-11-29T20:58:27Z"
+    }
+  ]
+}
